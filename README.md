@@ -5,10 +5,11 @@ BUUURT — Environnement de recette et de validation des fonctionnalités.
 
 | Commit source de buuurt-maquettes | Version |
 | --- | --- |
+| [c3de61d226bb1eee2e9c3984d76ee85483e9911c](https://github.com/ccam22430/buuurt-maquettes/commit/c3de61d226bb1eee2e9c3984d76ee85483e9911c) | COM-PUB-SPON-001, carte commerciale continue et 27 territoires sélectionnables |
 | [ed9e7335d0fea9fbefb56b2858de278d39f8b6ed](https://github.com/ccam22430/buuurt-maquettes/commit/ed9e7335d0fea9fbefb56b2858de278d39f8b6ed) | COM-PUB-SPON-001, quinze territoires municipaux au 1ᵉʳ janvier 2009 |
 | [36d413f9ae0f9269f624a803e6fd6272f2a7a77c](https://github.com/ccam22430/buuurt-maquettes/commit/36d413f9ae0f9269f624a803e6fd6272f2a7a77c) | COM-PUB-SPON-001, référence Dolores et comparaison BRT |
 
-Le dépôt contient la version statique de recette. Les contours Amsterdam 2009 sont des données publiques de la Ville d’Amsterdam sous CC0 1.0. Les jeux CBS/PDOK sont conservés pour la recette géographique et les calculs internes. L’adresse publique Dolores sert de référence de démonstration sans affiliation client ou partenaire.
+Le dépôt contient la version statique de recette. Les contours Amsterdam 2009 sont des données publiques de la Ville d’Amsterdam sous CC0 1.0. Le référentiel commercial dérive des données municipales et des divisions CBS 2009. La couche bleue utilise le CBS Bestand Bodemgebruik 2010. Les deux sources CBS/PDOK sont attribuées sous CC BY 4.0. L’adresse publique Dolores sert de référence de démonstration sans affiliation client ou partenaire.
 
 - [Bibliothèque](revue/index.html)
 - [COM-PUB-SPON-001](revue/com-pub-spon-001.html?lang=fr)
