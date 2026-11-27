@@ -1,2 +1,21 @@
 # buuurt-recette
 BUUURT — Environnement de recette et de validation des fonctionnalités.
+
+## Publication de recette
+
+| Commit source de buuurt-maquettes | Version |
+| --- | --- |
+| [36d413f9ae0f9269f624a803e6fd6272f2a7a77c](https://github.com/ccam22430/buuurt-maquettes/commit/36d413f9ae0f9269f624a803e6fd6272f2a7a77c) | COM-PUB-SPON-001, référence Dolores et comparaison BRT |
+
+Le dépôt contient la version statique de recette. Les territoires sont des données publiques CBS/PDOK. L’adresse publique Dolores sert de référence de démonstration sans affiliation client ou partenaire.
+
+- [Bibliothèque](revue/index.html)
+- [COM-PUB-SPON-001](revue/com-pub-spon-001.html?lang=fr)
+- [Mode avec rues](revue/com-pub-spon-001.html?lang=fr&reference=streets)
+
+## Mettre à jour une recette
+
+1. Dans une copie de travail de `ccam22430/buuurt-maquettes`, sélectionner le commit source approuvé pour la recette et exécuter `./scripts/package-sponsor-review.sh /tmp/buuurt-recette.zip`.
+2. Contrôler l’archive et publier uniquement les données publiques ou fictives autorisées. Comparer la nouvelle liste des fichiers avec la précédente pour supprimer les anciens fichiers statiques qui auraient été retirés du paquet.
+3. Extraire le paquet à la racine de `main` de ce dépôt de recette. Conserver ce README et l’index racine, puis ajouter une ligne au tableau avec le commit source complet. Valider le diff et pousser `main` normalement.
+4. GitHub Pages doit publier depuis **Settings → Pages → Deploy from a branch → main → / (root)**. Dès que le déploiement est terminé, contrôler l’index, les modes cartographiques, le chargement du GeoJSON et le passage aux forfaits sur l’URL Pages.
