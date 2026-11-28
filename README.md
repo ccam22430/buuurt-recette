@@ -5,6 +5,7 @@ BUUURT — Environnement de recette et de validation des fonctionnalités.
 
 | Commit source de buuurt-maquettes | Version |
 | --- | --- |
+| [eb7cc23fec0886af7f313f073645a3038dd501c7](https://github.com/ccam22430/buuurt-maquettes/commit/eb7cc23fec0886af7f313f073645a3038dd501c7) | COM-PUB-SPON-001 harmonisé et COM-PUB-SPON-002 expérimental · Amsterdam gebied/wijk |
 | [c3de61d226bb1eee2e9c3984d76ee85483e9911c](https://github.com/ccam22430/buuurt-maquettes/commit/c3de61d226bb1eee2e9c3984d76ee85483e9911c) | COM-PUB-SPON-001, carte commerciale continue et 27 territoires sélectionnables |
 | [ed9e7335d0fea9fbefb56b2858de278d39f8b6ed](https://github.com/ccam22430/buuurt-maquettes/commit/ed9e7335d0fea9fbefb56b2858de278d39f8b6ed) | COM-PUB-SPON-001, quinze territoires municipaux au 1ᵉʳ janvier 2009 |
 | [36d413f9ae0f9269f624a803e6fd6272f2a7a77c](https://github.com/ccam22430/buuurt-maquettes/commit/36d413f9ae0f9269f624a803e6fd6272f2a7a77c) | COM-PUB-SPON-001, référence Dolores et comparaison BRT |
@@ -13,6 +14,7 @@ Le dépôt contient la version statique de recette. Les contours Amsterdam 2009 
 
 - [Bibliothèque](revue/index.html)
 - [COM-PUB-SPON-001](revue/com-pub-spon-001.html?lang=fr)
+- [COM-PUB-SPON-002 · Expérimentation](revue/com-pub-spon-002.html?lang=fr)
 - [Mode avec rues](revue/com-pub-spon-001.html?lang=fr&reference=streets)
 
 ## Mettre à jour une recette
