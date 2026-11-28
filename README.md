@@ -5,6 +5,7 @@ BUUURT — Environnement de recette et de validation des fonctionnalités.
 
 | Commit source de buuurt-maquettes | Version |
 | --- | --- |
+| [1e0d16e](https://github.com/ccam22430/buuurt-maquettes/commit/1e0d16e) | COM-PUB-SPON-003 · Couverture cartographique régionale |
 | [cc3e214](https://github.com/ccam22430/buuurt-maquettes/commit/cc3e214) | COM-PUB-SPON-003 · Rayons géodésiques urbains et ruraux |
 | [9c1a52c](https://github.com/ccam22430/buuurt-maquettes/commit/9c1a52c) | COM-PUB-SPON-003 · Rendu interpolé des isochrones |
 | [473ee9142f1e84834febbd429986798c80873e5e](https://github.com/ccam22430/buuurt-maquettes/commit/473ee9142f1e84834febbd429986798c80873e5e) | COM-PUB-SPON-003 · Accessibilité à vélo et extensions orange sur décision administrative |
