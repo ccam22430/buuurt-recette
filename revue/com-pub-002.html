@@ -276,7 +276,7 @@ document.querySelectorAll(".screen").forEach(screen=>{
  const budgetHint=document.createElement("p");budgetHint.className="status-message";budgetHint.textContent={fr:"Budgets indicatifs : les tarifs définitifs seront ajustés selon les données du quartier pilote.",nl:"Indicatieve budgetten: de definitieve tarieven worden afgestemd op de gegevens van de pilotbuurt.",en:"Indicative budgets: final pricing will be calibrated using pilot neighbourhood data."}[lang];screen.querySelector(".budget-options").after(budgetHint);
  action.addEventListener("click",()=>{
   if(selectedMode()==="free"){showFreeConfirmation();confirmation.querySelector("h1").focus();return;}
-  const destination = new URL("com-pub-spon-001.html", location.href);
+  const destination = new URL("com-pub-spon-003.html", location.href);
   destination.search = location.search;
   destination.searchParams.delete("etape");
   destination.searchParams.set("lang", lang);
