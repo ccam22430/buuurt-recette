@@ -5,6 +5,7 @@ BUUURT — Environnement de recette et de validation des fonctionnalités.
 
 | Commit source de buuurt-maquettes | Version |
 | --- | --- |
+| [0810bc8d3c2d5318c9cf48906370469c687f7cff](https://github.com/ccam22430/buuurt-maquettes/commit/0810bc8d3c2d5318c9cf48906370469c687f7cff) | COM-PUB-SPON-003 · Acceptation conditionnelle GEO et preuves agrégées TOP10NL/BAG |
 | [3e530ef49ea128b41b01782023eb42fdc8fda029](https://github.com/ccam22430/buuurt-maquettes/commit/3e530ef49ea128b41b01782023eb42fdc8fda029) | Budget flexible, capacité et suivi commercial V1 |
 | [cfc0a77c38d1590f1f3f79ada5affe2e4481686c](https://github.com/ccam22430/buuurt-maquettes/commit/cfc0a77c38d1590f1f3f79ada5affe2e4481686c) | Demandes d’extension · commerçant, administration et notifications |
 | [d4cd3689be9f1fedab707b84336ee3cdde8b63ff](https://github.com/ccam22430/buuurt-maquettes/commit/d4cd3689be9f1fedab707b84336ee3cdde8b63ff) | COM-PUB-SPON-003 · consignes et contrôle des zones avant Budget |
@@ -20,6 +21,8 @@ BUUURT — Environnement de recette et de validation des fonctionnalités.
 Le dépôt contient la version statique de recette. Les contours Amsterdam 2009 sont des données publiques de la Ville d’Amsterdam sous CC0 1.0. Le référentiel commercial dérive des données municipales et des divisions CBS 2009. La couche bleue utilise le CBS Bestand Bodemgebruik 2010. Les deux sources CBS/PDOK sont attribuées sous CC BY 4.0. L’adresse publique Dolores sert de référence de démonstration sans affiliation client ou partenaire.
 
 - [Bibliothèque](revue/index.html)
+- [Extension GEO · sélectionner Landlust et envoyer la demande](revue/com-pub-spon-003.html?lang=fr&ad=demo-ad-001&v=geo-auto-1)
+- [Super Admin · prévisualisation GEO](revue/adm-geo-003.html?lang=fr&v=geo-auto-1)
 - [Budget flexible · démarrer par le choix du territoire](revue/com-pub-spon-003.html?lang=fr&ad=demo-budget-v1)
 - [Paramètres commerciaux · Super Admin](revue/com-pub-spon-commercial.html?lang=fr&view=settings&role=admin)
 - [Campagnes · suivi commerçant](revue/com-pub-spon-commercial.html?lang=fr)
@@ -37,3 +40,5 @@ Le dépôt contient la version statique de recette. Les contours Amsterdam 2009 
 2. Contrôler l’archive et publier uniquement les données publiques ou fictives autorisées. Comparer la nouvelle liste des fichiers avec la précédente pour supprimer les anciens fichiers statiques qui auraient été retirés du paquet.
 3. Extraire le paquet à la racine de `main` de ce dépôt de recette. Conserver ce README et l’index racine, puis ajouter une ligne au tableau avec le commit source complet. Valider le diff et pousser `main` normalement.
 4. GitHub Pages doit publier depuis **Settings → Pages → Deploy from a branch → main → / (root)**. Dès que le déploiement est terminé, contrôler l’index, les modes cartographiques, le chargement du GeoJSON et le passage aux forfaits sur l’URL Pages.
+
+Les preuves d’accessibilité sont des agrégats dérivés de Kadaster TOP10NL (CC BY 4.0) et de la BAG (CC0). Aucune adresse résidentielle individuelle n’est publiée. La méthode et la calibration sont dans le dépôt source.
