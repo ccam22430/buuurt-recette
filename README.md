@@ -5,6 +5,7 @@ BUUURT — Environnement de recette et de validation des fonctionnalités.
 
 | Commit source de buuurt-maquettes | Version |
 | --- | --- |
+| [3e530ef49ea128b41b01782023eb42fdc8fda029](https://github.com/ccam22430/buuurt-maquettes/commit/3e530ef49ea128b41b01782023eb42fdc8fda029) | Budget flexible, capacité et suivi commercial V1 |
 | [cfc0a77c38d1590f1f3f79ada5affe2e4481686c](https://github.com/ccam22430/buuurt-maquettes/commit/cfc0a77c38d1590f1f3f79ada5affe2e4481686c) | Demandes d’extension · commerçant, administration et notifications |
 | [d4cd3689be9f1fedab707b84336ee3cdde8b63ff](https://github.com/ccam22430/buuurt-maquettes/commit/d4cd3689be9f1fedab707b84336ee3cdde8b63ff) | COM-PUB-SPON-003 · consignes et contrôle des zones avant Budget |
 | [d10961adf958ff96118541649e9b45ed49f70fa8](https://github.com/ccam22430/buuurt-maquettes/commit/d10961adf958ff96118541649e9b45ed49f70fa8) | COM-PUB-SPON-003 · page mobile de demande d’extension |
@@ -19,6 +20,9 @@ BUUURT — Environnement de recette et de validation des fonctionnalités.
 Le dépôt contient la version statique de recette. Les contours Amsterdam 2009 sont des données publiques de la Ville d’Amsterdam sous CC0 1.0. Le référentiel commercial dérive des données municipales et des divisions CBS 2009. La couche bleue utilise le CBS Bestand Bodemgebruik 2010. Les deux sources CBS/PDOK sont attribuées sous CC BY 4.0. L’adresse publique Dolores sert de référence de démonstration sans affiliation client ou partenaire.
 
 - [Bibliothèque](revue/index.html)
+- [Budget flexible · démarrer par le choix du territoire](revue/com-pub-spon-003.html?lang=fr&ad=demo-budget-v1)
+- [Paramètres commerciaux · Super Admin](revue/com-pub-spon-commercial.html?lang=fr&view=settings&role=admin)
+- [Campagnes · suivi commerçant](revue/com-pub-spon-commercial.html?lang=fr)
 - [COM-PUB-SPON-001](revue/com-pub-spon-001.html?lang=fr)
 - [COM-PUB-SPON-002 · Expérimentation](revue/com-pub-spon-002.html?lang=fr)
 - [COM-PUB-SPON-003 · Ciblage à vélo](revue/com-pub-spon-003.html?lang=fr&v=cfc0a77)
