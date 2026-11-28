@@ -5,6 +5,7 @@ BUUURT — Environnement de recette et de validation des fonctionnalités.
 
 | Commit source de buuurt-maquettes | Version |
 | --- | --- |
+| [cfc0a77c38d1590f1f3f79ada5affe2e4481686c](https://github.com/ccam22430/buuurt-maquettes/commit/cfc0a77c38d1590f1f3f79ada5affe2e4481686c) | Demandes d’extension · commerçant, administration et notifications |
 | [d4cd3689be9f1fedab707b84336ee3cdde8b63ff](https://github.com/ccam22430/buuurt-maquettes/commit/d4cd3689be9f1fedab707b84336ee3cdde8b63ff) | COM-PUB-SPON-003 · consignes et contrôle des zones avant Budget |
 | [d10961adf958ff96118541649e9b45ed49f70fa8](https://github.com/ccam22430/buuurt-maquettes/commit/d10961adf958ff96118541649e9b45ed49f70fa8) | COM-PUB-SPON-003 · page mobile de demande d’extension |
 | [60a810f7accf782ae1099a71ec145c1d1ba5931f](https://github.com/ccam22430/buuurt-maquettes/commit/60a810f7accf782ae1099a71ec145c1d1ba5931f) | COM-PUB-SPON-003 · formulaire d’extension adapté au clavier mobile |
@@ -20,8 +21,10 @@ Le dépôt contient la version statique de recette. Les contours Amsterdam 2009 
 - [Bibliothèque](revue/index.html)
 - [COM-PUB-SPON-001](revue/com-pub-spon-001.html?lang=fr)
 - [COM-PUB-SPON-002 · Expérimentation](revue/com-pub-spon-002.html?lang=fr)
-- [COM-PUB-SPON-003 · Ciblage à vélo](revue/com-pub-spon-003.html?lang=fr&v=d4cd368)
+- [COM-PUB-SPON-003 · Ciblage à vélo](revue/com-pub-spon-003.html?lang=fr&v=cfc0a77)
 - [ADM-GEO-003 · Paramètres géographiques](revue/adm-geo-003.html?lang=fr)
+- [Demandes d’extension · Suivi commerçant](revue/com-pub-spon-requests.html?lang=fr)
+- [Demandes d’extension · Administration](revue/com-pub-spon-requests.html?lang=fr&role=admin)
 - [Mode avec rues](revue/com-pub-spon-001.html?lang=fr&reference=streets)
 
 ## Mettre à jour une recette
