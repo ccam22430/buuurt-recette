@@ -1,0 +1,19 @@
+/* BUUURT — common mobile review shell, reference COM-PUB-002 */
+html{box-sizing:border-box}
+body{background:#f4f2f3;margin:0 auto;padding:18px 10px 40px}
+body .screen{width:100%;max-width:430px;margin-inline:auto}
+body .phone{box-sizing:border-box;width:100%;max-width:430px;min-height:820px;margin-inline:auto;border:8px solid #19191d;border-radius:39px;background:#fff;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 32px #00000012}
+body .phone>.status{height:32px;flex:none;padding:8px 20px 0;display:flex;justify-content:space-between;font-size:12px;font-weight:750}
+body .phone:not(:has(>.status))::before{content:"9:41                                             ▰ ▰ ▰";white-space:pre;display:block;height:32px;flex:none;padding:8px 20px 0;font-size:12px;font-weight:750;box-sizing:border-box}
+body .phone>:is(.head,.header){flex:none;min-height:76px;padding:0 15px;box-sizing:border-box}
+body .phone>:is(.main,.body,.content){width:100%;max-width:none;min-width:0;margin:0;padding:17px 17px 24px;flex:1}
+body .phone .levels-layout{display:block}
+body .phone #district-list{max-height:395px}
+body .phone .map-wrap:not(.is-expanded) .map{height:clamp(355px,46dvh,440px)}
+body .phone .map-wrap.is-expanded .map{height:100%}
+body .phone #category-editor:not([hidden]){display:block}
+body .phone .visual-card{width:100%;max-width:100%;margin-inline:auto}
+body .phone :is(input,textarea,select,fieldset){max-width:100%;min-width:0}
+body .phone .campaign-legend{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media(max-width:430px){body{padding:10px 6px 28px}body .phone{border-width:6px;border-radius:33px}body .phone>:is(.main,.body,.content){padding:16px 15px 22px}}
+@media(max-width:360px){body .phone>:is(.main,.body,.content){padding-inline:10px}body .phone .campaign-legend{grid-template-columns:minmax(0,1fr)}}
