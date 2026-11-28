@@ -5,6 +5,7 @@ BUUURT — Environnement de recette et de validation des fonctionnalités.
 
 | Commit source de buuurt-maquettes | Version |
 | --- | --- |
+| [c78444f0cc31503bbf3eb17f243321a5b5513170](https://github.com/ccam22430/buuurt-maquettes/commit/c78444f0cc31503bbf3eb17f243321a5b5513170) | COM-PUB-SPON-003 et ADM-GEO-003 · ciblage à vélo et réglages globaux |
 | [eb7cc23fec0886af7f313f073645a3038dd501c7](https://github.com/ccam22430/buuurt-maquettes/commit/eb7cc23fec0886af7f313f073645a3038dd501c7) | COM-PUB-SPON-001 harmonisé et COM-PUB-SPON-002 expérimental · Amsterdam gebied/wijk |
 | [c3de61d226bb1eee2e9c3984d76ee85483e9911c](https://github.com/ccam22430/buuurt-maquettes/commit/c3de61d226bb1eee2e9c3984d76ee85483e9911c) | COM-PUB-SPON-001, carte commerciale continue et 27 territoires sélectionnables |
 | [ed9e7335d0fea9fbefb56b2858de278d39f8b6ed](https://github.com/ccam22430/buuurt-maquettes/commit/ed9e7335d0fea9fbefb56b2858de278d39f8b6ed) | COM-PUB-SPON-001, quinze territoires municipaux au 1ᵉʳ janvier 2009 |
@@ -15,6 +16,8 @@ Le dépôt contient la version statique de recette. Les contours Amsterdam 2009 
 - [Bibliothèque](revue/index.html)
 - [COM-PUB-SPON-001](revue/com-pub-spon-001.html?lang=fr)
 - [COM-PUB-SPON-002 · Expérimentation](revue/com-pub-spon-002.html?lang=fr)
+- [COM-PUB-SPON-003 · Ciblage à vélo](revue/com-pub-spon-003.html?lang=fr)
+- [ADM-GEO-003 · Paramètres géographiques](revue/adm-geo-003.html?lang=fr)
 - [Mode avec rues](revue/com-pub-spon-001.html?lang=fr&reference=streets)
 
 ## Mettre à jour une recette
