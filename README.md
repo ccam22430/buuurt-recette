@@ -5,6 +5,7 @@ BUUURT — Environnement de recette et de validation des fonctionnalités.
 
 | Commit source de buuurt-maquettes | Version |
 | --- | --- |
+| [cc3e214](https://github.com/ccam22430/buuurt-maquettes/commit/cc3e214) | COM-PUB-SPON-003 · Rayons géodésiques urbains et ruraux |
 | [9c1a52c](https://github.com/ccam22430/buuurt-maquettes/commit/9c1a52c) | COM-PUB-SPON-003 · Rendu interpolé des isochrones |
 | [473ee9142f1e84834febbd429986798c80873e5e](https://github.com/ccam22430/buuurt-maquettes/commit/473ee9142f1e84834febbd429986798c80873e5e) | COM-PUB-SPON-003 · Accessibilité à vélo et extensions orange sur décision administrative |
 | [0810bc8d3c2d5318c9cf48906370469c687f7cff](https://github.com/ccam22430/buuurt-maquettes/commit/0810bc8d3c2d5318c9cf48906370469c687f7cff) | COM-PUB-SPON-003 · Acceptation conditionnelle GEO et preuves agrégées TOP10NL/BAG |
@@ -23,14 +24,14 @@ BUUURT — Environnement de recette et de validation des fonctionnalités.
 Le dépôt contient la version statique de recette. Les contours Amsterdam 2009 sont des données publiques de la Ville d’Amsterdam sous CC0 1.0. Le référentiel commercial dérive des données municipales et des divisions CBS 2009. La couche bleue utilise le CBS Bestand Bodemgebruik 2010. Les deux sources CBS/PDOK sont attribuées sous CC BY 4.0. L’adresse publique Dolores sert de référence de démonstration sans affiliation client ou partenaire.
 
 - [Bibliothèque](revue/index.html)
-- [Carte GEO · zones accessibles et demande sur la partie grise](revue/com-pub-spon-003.html?lang=fr&ad=demo-ad-001&v=contours-1)
+- [Carte GEO · zones accessibles et demande sur la partie grise](revue/com-pub-spon-003.html?lang=fr&ad=demo-ad-001&v=radius-1)
 - [Super Admin · prévisualisation GEO](revue/adm-geo-003.html?lang=fr&v=geo-auto-1)
 - [Budget flexible · démarrer par le choix du territoire](revue/com-pub-spon-003.html?lang=fr&ad=demo-budget-v1)
 - [Paramètres commerciaux · Super Admin](revue/com-pub-spon-commercial.html?lang=fr&view=settings&role=admin)
 - [Campagnes · suivi commerçant](revue/com-pub-spon-commercial.html?lang=fr)
 - [COM-PUB-SPON-001](revue/com-pub-spon-001.html?lang=fr)
 - [COM-PUB-SPON-002 · Expérimentation](revue/com-pub-spon-002.html?lang=fr)
-- [COM-PUB-SPON-003 · Ciblage à vélo](revue/com-pub-spon-003.html?lang=fr&v=cfc0a77)
+- [COM-PUB-SPON-003 · Ciblage à vol d’oiseau](revue/com-pub-spon-003.html?lang=fr&v=cfc0a77)
 - [ADM-GEO-003 · Paramètres géographiques](revue/adm-geo-003.html?lang=fr)
 - [Demandes d’extension · Suivi commerçant](revue/com-pub-spon-requests.html?lang=fr)
 - [Demandes d’extension · Administration](revue/com-pub-spon-requests.html?lang=fr&role=admin)
