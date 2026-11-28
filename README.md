@@ -5,6 +5,7 @@ BUUURT — Environnement de recette et de validation des fonctionnalités.
 
 | Commit source de buuurt-maquettes | Version |
 | --- | --- |
+| [0784db9c9000c176b738fa73bd7f55e6ab527eb9](https://github.com/ccam22430/buuurt-maquettes/commit/0784db9c9000c176b738fa73bd7f55e6ab527eb9) | COM-PUB-SPON-003 · sélection directe et tactile des secteurs jaunes |
 | [c78444f0cc31503bbf3eb17f243321a5b5513170](https://github.com/ccam22430/buuurt-maquettes/commit/c78444f0cc31503bbf3eb17f243321a5b5513170) | COM-PUB-SPON-003 et ADM-GEO-003 · ciblage à vélo et réglages globaux |
 | [eb7cc23fec0886af7f313f073645a3038dd501c7](https://github.com/ccam22430/buuurt-maquettes/commit/eb7cc23fec0886af7f313f073645a3038dd501c7) | COM-PUB-SPON-001 harmonisé et COM-PUB-SPON-002 expérimental · Amsterdam gebied/wijk |
 | [c3de61d226bb1eee2e9c3984d76ee85483e9911c](https://github.com/ccam22430/buuurt-maquettes/commit/c3de61d226bb1eee2e9c3984d76ee85483e9911c) | COM-PUB-SPON-001, carte commerciale continue et 27 territoires sélectionnables |
