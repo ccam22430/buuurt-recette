@@ -5,6 +5,7 @@ BUUURT — Environnement de recette et de validation des fonctionnalités.
 
 - [Démarrer le parcours en français](gov-2026-001/revue/com-ins-001.html#fr-MER-REG-001)
 - [Commit source, rapport et preuves](https://github.com/ccam22430/buuurt-maquettes/tree/224deb0742018ab42d37719ecd7bc3e7282fa021/diagnostics/gov-2026-001-followup)
+- [Horaires groupés et preuves de recette](https://github.com/ccam22430/buuurt-maquettes/tree/bccc545b15c052e2f679d26da6e38e3f63c8e08d/diagnostics/grouped-opening-hours)
 - [Manifeste de la version isolée](gov-2026-001/release.json)
 
 ## Publication de recette

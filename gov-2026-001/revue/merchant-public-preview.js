@@ -63,14 +63,10 @@ window.mountMerchantPublicPreview = (root,demo) => {
       const heading=document.createElement("strong");
       heading.textContent=labels[2];
       data.append(heading);
-      about.days.forEach((day,i)=>{
-        if (!day.status) return;
+      for (let i=0;i<7;i++) {
         const weekday=new Intl.DateTimeFormat(lang,{weekday:"long",timeZone:"UTC"}).format(new Date(Date.UTC(2026,0,5+i)));
-        let value=day.status==="closed"?labels[3]:(day.slots || []).map(slot=>slot.join("–")).join(" · ");
-        if (day.status==="open" && day.frequency==="fortnightly" && day.first) value+=" · "+labels[4]+" · "+day.first;
-        if (day.status==="open" && day.frequency==="monthly") value+=" · "+labels[5]+" · "+labels[6].split("|")[Number(day.ordinal||1)-1];
-        line(weekday,value);
-      });
+        line(weekday,merchantHours.summary(about.days[i],lang));
+      }
     }
     data.hidden=!data.childElementCount;
   };

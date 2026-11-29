@@ -40,13 +40,7 @@ window.merchantRegistration = (() => {
     return Object.keys(issues).filter(key=>issues[key]);
   }
   function basicValid(state, point) { return basicIssues(state,point).length===0; }
-  function dayIssue(day) {
-    if (!["open","closed"].includes(day?.status)) return "day";
-    if (day.status==="open" && (!day.slots?.length ||
-        day.slots.some(([start,end])=>!start || !end || start>=end) ||
-        (day.frequency==="fortnightly" && !day.first))) return "hours";
-    return "";
-  }
+  const {dayIssue} = merchantHours;
   function aboutChecks(state) {
     const days = Array.isArray(state.days) ? state.days : [];
     const email = String(state.privateEmail || "").trim();
@@ -55,7 +49,7 @@ window.merchantRegistration = (() => {
       phone: Boolean(merchantContact.phone(state.phone,state.phoneCountry)),
       emailRequired: Boolean(email), emailValid: Boolean(merchantContact.email(email)),
       description: Boolean(state.desc?.trim()) && state.desc.length <= 120,
-      hours: !days.some(day=>dayIssue(day)==="hours")
+      hours: !days.some(day=>dayIssue(day)==="hours") && merchantHours.conflicts(days).size===0
     };
   }
   function progress() {
