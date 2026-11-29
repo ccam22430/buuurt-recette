@@ -80,7 +80,17 @@ body [data-band="extended"] { --band: #ff9f43; }
   background: transparent;
   clip-path: circle(calc(var(--selection-point-size) / 2));
 }
-.map-label-layout .radius-choice.is-selection-point span { visibility: hidden; }
+/* The selected symbol is one graphic. The point hides the complete selected symbol. */
+.map-label-layout .radius-checked-icon { display: none; }
+.map-label-layout .radius-choice.is-selected:not(.is-selection-point) { border-color: transparent; }
+.map-label-layout .radius-choice.is-selected:not(.is-selection-point) .radius-checked-icon {
+  display: block;
+  position: absolute;
+  inset: -2px;
+  width: 24px;
+  height: 24px;
+}
+.map-label-layout .district-marker > [data-selected]::after { content: none; }
 .map-label-layout .radius-choice.is-selection-point::after {
   content: "";
   grid-area: 1 / 1;

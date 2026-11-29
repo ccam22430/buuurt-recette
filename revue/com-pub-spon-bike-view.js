@@ -123,7 +123,7 @@ function createBikeMap(data, fixture, onChoose) {
   const map = L.map("campaign-map", {zoomControl: false, doubleClickZoom: !onChoose, minZoom: 10, maxZoom: 19, zoomSnap: .25});
   let center = data.times.profiles[fixture].center;
   const enhanced = typeof createMapLabelLayout === "function";
-  let defaultZoom;
+
   const recenter = () => {
     const {x,y} = map.getSize();
     const preferred = enhanced && onChoose ? 14 : x < 550 ? 13.5 : 14;
@@ -138,7 +138,7 @@ function createBikeMap(data, fixture, onChoose) {
     const height = 2 * Math.max(...extents.map(point => Math.abs(point.y)));
     const scale = Math.min(1,(x-20)/width,(y-34)/height);
     const zoom = Math.floor((preferred + Math.log2(scale))*4)/4;
-    defaultZoom = Math.max(map.getMinZoom(),zoom);
+    const defaultZoom = Math.max(map.getMinZoom(),zoom);
     map.setView(center, defaultZoom, {animate:false});
   };
   recenter();
@@ -215,13 +215,16 @@ function createBikeMap(data, fixture, onChoose) {
     });
     const label = document.createElement("span");
     label.textContent = feature.properties.buurtnaam;
-    const check = document.createElement("span");
-    check.className = "territory-check";
-    check.textContent = "✓";
-    check.ariaHidden = "true";
-    check.hidden = true;
     const content = document.createElement("div");
-    content.append(label, check);
+    content.append(label);
+    const check = enhanced ? null : document.createElement("span");
+    if (check) {
+      check.className = "territory-check";
+      check.textContent = "✓";
+      check.ariaHidden = "true";
+      check.hidden = true;
+      content.append(check);
+    }
     const marker = L.marker(feature.properties.label, {
       icon: L.divIcon({className: "district-marker bike-label", html: content, iconSize: [0, 0]}),
       keyboard: false, pane: "tooltipPane", interactive: false
@@ -254,7 +257,9 @@ function createBikeMap(data, fixture, onChoose) {
       if (onChoose && category !== "home") {
         const position = radiusLabelPoint(layer.feature.geometry);
         if (position) {
-          const indicator = L.marker(position, {icon:L.divIcon({className:"radius-choice",html:"<span>✓</span>",
+          const indicator = L.marker(position, {icon:L.divIcon({className:"radius-choice",html:enhanced ?
+            '<svg class="radius-checked-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="#e90049"/><path d="m7.5 12 3 3 6-6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>' :
+            "<span>✓</span>",
             iconSize:[24,24],iconAnchor:[12,12]}), keyboard:false})
             .on("click", event => {
               L.DomEvent.stopPropagation(event.originalEvent);
@@ -400,13 +405,12 @@ function createBikeMap(data, fixture, onChoose) {
       const distance = item => map.distance(center,item.feature.properties.label);
       const entries = isOverview() ? [] : showAreas ? [...areaLabels] : [...labels.values()];
       for (const entry of labels.values()) {
-        entry.check.hidden = true;
         if (showAreas || isOverview()) entry.label.hidden = true;
       }
       entries.sort((a,b) => rank(a)-rank(b) || distance(a)-distance(b));
       circles.sort((a,b) => Number(b.selected)-Number(a.selected) || a.rank-b.rank ||
         map.distance(center,a.anchor)-map.distance(center,b.anchor));
-      layoutLabels(entries,circles,isOverview(),map.getZoom() < defaultZoom,contextLabels);
+      layoutLabels(entries,circles,isOverview(),contextLabels);
       return;
     }
     access.eachLayer(layer => {

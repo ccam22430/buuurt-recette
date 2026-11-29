@@ -77,7 +77,7 @@ function createMapLabelLayout(map, frame, pin) {
     return result;
   }
 
-  return function layout(entries, circles, overview, zoomedOut, contextLabels) {
+  return function layout(entries, circles, overview, contextLabels) {
     const view = map.getContainer().getBoundingClientRect();
     const screen = map.getSize();
     const occupied = [pin.getElement(),frame.querySelector(".map-tools"),map.getContainer().querySelector(".leaflet-control-attribution")]
@@ -170,9 +170,9 @@ function createMapLabelLayout(map, frame, pin) {
     const points = [];
     for (const {feature, marker, anchor, selected, territory} of circles) {
       const element = marker.getElement();
-      const allowPoint = selected && zoomedOut;
+      const allowPoint = selected;
       if (overview && !allowPoint) {
-        element.style.visibility = "hidden";
+        element.hidden = true;
         continue;
       }
       const parts = mapLabelFootprint(map,feature.geometry);
@@ -184,7 +184,7 @@ function createMapLabelLayout(map, frame, pin) {
         continue;
       }
       element.classList.remove("is-selection-point");
-      element.style.visibility = placed ? "" : "hidden";
+      element.hidden = !placed;
       if (placed) {
         occupied.push(placed.rect);
         marker.setLatLng(map.containerPointToLatLng(placed.point));
@@ -194,13 +194,13 @@ function createMapLabelLayout(map, frame, pin) {
       const r = element.getBoundingClientRect();
       occupied.push({left:r.left-view.left,right:r.right-view.left,top:r.top-view.top,bottom:r.bottom-view.top});
     }
-    const diameter = Math.min(12, 5 + Math.max(0,map.getZoom()-map.getMinZoom())*1.5);
-    const sizes = diameter > 5 ? [diameter, 5] : [5];
+    const diameter = Math.min(12, 6 + Math.max(0,map.getZoom()-map.getMinZoom())*1.5);
+    const sizes = diameter > 6 ? [diameter, 6] : [6];
     const options = sizes.map(size => ({size,width:size+2,height:size+2}));
     for (const {element,marker,parts,origin,candidates,territory} of points) {
       const placed = find(candidates,options) || find(sample(parts,origin,2),options) ||
         find(sample(mapLabelFootprint(map,territory),origin,2),options);
-      element.style.visibility = placed ? "" : "hidden";
+      element.hidden = !placed;
       if (!placed) continue;
       occupied.push(placed.rect);
       element.classList.add("is-selection-point");
