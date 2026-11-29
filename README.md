@@ -1,6 +1,12 @@
 # buuurt-recette
 BUUURT — Environnement de recette et de validation des fonctionnalités.
 
+## Inscription commerçant — GOV-2026-001
+
+- [Démarrer le parcours en français](gov-2026-001/revue/com-ins-001.html#fr-MER-REG-001)
+- [Commit source, rapport et preuves](https://github.com/ccam22430/buuurt-maquettes/tree/837c212e4f4b68b4cd4a85e39a112da789bc7acd/diagnostics/gov-2026-001)
+- [Manifeste de la version isolée](gov-2026-001/release.json)
+
 ## Publication de recette
 
 | Commit source de buuurt-maquettes | Version |
