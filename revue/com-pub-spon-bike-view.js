@@ -264,7 +264,26 @@ function createBikeMap(data, fixture, onChoose) {
             iconSize:[24,24],iconAnchor:[12,12]}), keyboard:false})
             .on("click", event => {
               L.DomEvent.stopPropagation(event.originalEvent);
-              if (!gestureMoved && !isOverview()) onChoose(labels.get(id).polygon.feature, category);
+              if (gestureMoved) return;
+              let target = layer;
+              if (indicator.getElement().classList.contains("is-selection-point")) {
+                // Touch targets can overlap at a wide zoom. Choose the closest visible center.
+                const point = map.mouseEventToContainerPoint(event.originalEvent);
+                let distance = Infinity;
+                access.eachLayer(candidate => {
+                  const icon = candidate.indicator?.getElement();
+                  if (!icon || icon.hidden) return;
+                  const center = map.latLngToContainerPoint(candidate.indicator.getLatLng());
+                  if (Math.abs(point.x-center.x) > 12 || Math.abs(point.y-center.y) > 12) return;
+                  const separation = point.distanceTo(center);
+                  if (separation < distance) {
+                    target = candidate;
+                    distance = separation;
+                  }
+                });
+              }
+              const choice = target.feature.properties;
+              onChoose(labels.get(choice.id).polygon.feature,choice.category);
             });
           indicators.addLayer(indicator);
           layer.indicator = indicator;
@@ -273,7 +292,7 @@ function createBikeMap(data, fixture, onChoose) {
       }
       layer.on("click", event => {
         L.DomEvent.stopPropagation(event.originalEvent);
-        if (gestureMoved || isOverview()) return;
+        if (gestureMoved || (isOverview() && category === "home")) return;
         if (category === "home") showFreeAreaNotice();
         else onChoose?.(labels.get(id).polygon.feature, category);
       });
@@ -457,7 +476,6 @@ function createBikeMap(data, fixture, onChoose) {
         layer.indicator?.getElement()?.classList.toggle("is-selected", checked);
         layer.getElement().setAttribute("data-selected", String(checked));
       });
-      if (enhanced) requestLayout();
       return;
     }
     for (const [id, entry] of labels) {

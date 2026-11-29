@@ -168,27 +168,20 @@ function createMapLabelLayout(map, frame, pin) {
       marker.setLatLng(map.containerPointToLatLng(placed.point));
     }
     const points = [];
-    for (const {feature, marker, anchor, selected, territory} of circles) {
+    for (const {feature, marker, anchor, territory} of circles) {
       const element = marker.getElement();
-      const allowPoint = selected;
-      if (overview && !allowPoint) {
-        element.hidden = true;
-        continue;
-      }
       const parts = mapLabelFootprint(map,feature.geometry);
       const origin = map.latLngToContainerPoint(anchor);
       const candidates = sample(parts,origin,6);
       const placed = overview ? null : find(candidates,[{width:28,height:28}]);
-      if (!placed && allowPoint) {
+      if (!placed) {
         points.push({element,marker,parts,origin,candidates,territory});
         continue;
       }
       element.classList.remove("is-selection-point");
-      element.hidden = !placed;
-      if (placed) {
-        occupied.push(placed.rect);
-        marker.setLatLng(map.containerPointToLatLng(placed.point));
-      }
+      element.hidden = false;
+      occupied.push(placed.rect);
+      marker.setLatLng(map.containerPointToLatLng(placed.point));
     }
     for (const element of contextLabels) {
       const r = element.getBoundingClientRect();

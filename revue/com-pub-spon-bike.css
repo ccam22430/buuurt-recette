@@ -78,7 +78,6 @@ body [data-band="extended"] { --band: #ff9f43; }
 .map-label-layout .radius-choice.is-selection-point {
   border-color: transparent;
   background: transparent;
-  clip-path: circle(calc(var(--selection-point-size) / 2));
 }
 /* The selected symbol is one graphic. The point hides the complete selected symbol. */
 .map-label-layout .radius-checked-icon { display: none; }
@@ -100,6 +99,13 @@ body [data-band="extended"] { --band: #ff9f43; }
   width: var(--selection-point-size);
   height: var(--selection-point-size);
   border-radius: 50%;
+  box-sizing: border-box;
+  border: 1px solid #362446;
+  background: #fff;
+  pointer-events: none;
+}
+.map-label-layout .radius-choice.is-selection-point.is-selected::after {
+  border-color: #FB0153;
   background: #FB0153;
 }
 
