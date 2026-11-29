@@ -61,3 +61,16 @@ body [data-band="extended"] { --band: #ff9f43; }
   white-space: nowrap;
   text-shadow: 0 0 4px white, 0 0 4px white;
 }
+
+.map-label-layout .bike-label.area-name {
+  background: none;
+  border: 0;
+}
+.map-label-layout .bike-label > div > span:not(.territory-check) {
+  color: #0b0b0b;
+  font: 700 12px/14px Nunito, sans-serif;
+  white-space: pre;
+  max-width: none;
+  text-shadow: 0 0 2px #fff, 0 0 2px #fff;
+}
+.map-label-layout .radius-choice { box-sizing: border-box; }

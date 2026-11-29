@@ -122,7 +122,23 @@ function createBikeMap(data, fixture, onChoose) {
   const frame = bikeElement("map-frame");
   const map = L.map("campaign-map", {zoomControl: false, doubleClickZoom: !onChoose, minZoom: 10, maxZoom: 19, zoomSnap: .25});
   let center = data.times.profiles[fixture].center;
-  const recenter = () => map.setView(center, map.getSize().x < 550 ? 13.5 : 14, {animate: false});
+  const enhanced = typeof createMapLabelLayout === "function";
+  const recenter = () => {
+    const {x,y} = map.getSize();
+    const preferred = enhanced && onChoose ? 14 : x < 550 ? 13.5 : 14;
+    if (!enhanced || !onChoose) {
+      map.setView(center, preferred, {animate:false});
+      return;
+    }
+    const free = radiusSettings(localStorage, "amsterdam", fixture).local;
+    const origin = map.project(center, preferred);
+    const extents = radiusCircle(center, free)[0].map(([lon,lat]) => map.project([lat,lon], preferred).subtract(origin));
+    const width = 2 * Math.max(...extents.map(point => Math.abs(point.x)));
+    const height = 2 * Math.max(...extents.map(point => Math.abs(point.y)));
+    const scale = Math.min(1,(x-20)/width,(y-34)/height);
+    const zoom = Math.floor((preferred + Math.log2(scale))*4)/4;
+    map.setView(center, Math.max(map.getMinZoom(),zoom), {animate:false});
+  };
   recenter();
   const image = '<svg viewBox="0 0 28 36" aria-hidden="true"><path fill="#126c39" stroke="white" stroke-width="2" d="M14 34C10 29 1 19 1 14a13 13 0 0 1 26 0c0 5-9 15-13 20Z"/><path stroke="white" fill="none" stroke-width="1.5" d="M8 13h12v8H8z M7 13l2-5h10l2 5m-9 8v-5h4v5"/></svg>';
   const pin = L.marker(center, {interactive: false, keyboard: false,
@@ -131,6 +147,8 @@ function createBikeMap(data, fixture, onChoose) {
   const fills = Object.fromEntries([...document.querySelectorAll(".campaign-legend [data-band]")].map(
     item => [item.dataset.band, getComputedStyle(item).getPropertyValue("--band").trim()]));
   map.attributionControl.addAttribution('<a href="https://maps.amsterdam.nl/gebiedsindeling/">Amsterdam · CC0</a>');
+  const layoutLabels = enhanced && createMapLabelLayout(map,frame,pin);
+  if (enhanced) frame.classList.add("map-label-layout");
   let bands = {};
   let contextReady = false;
   const isOverview = () => contextReady && map.getZoom() < 11.75;
@@ -202,11 +220,11 @@ function createBikeMap(data, fixture, onChoose) {
     check.hidden = true;
     const content = document.createElement("div");
     content.append(label, check);
-    L.marker(feature.properties.label, {
+    const marker = L.marker(feature.properties.label, {
       icon: L.divIcon({className: "district-marker bike-label", html: content, iconSize: [0, 0]}),
       keyboard: false, pane: "tooltipPane", interactive: false
     }).addTo(map);
-    labels.set(feature.id, {polygon, label, check, selected: false});
+    labels.set(feature.id, {polygon, label, check, marker, feature, selected: false});
   }}).addTo(map);
   const accessPane = map.createPane("networkAccess");
   accessPane.style.zIndex = "403";
@@ -242,6 +260,7 @@ function createBikeMap(data, fixture, onChoose) {
             });
           indicators.addLayer(indicator);
           layer.indicator = indicator;
+          layer.indicatorAnchor = position;
         }
       }
       layer.on("click", event => {
@@ -251,16 +270,27 @@ function createBikeMap(data, fixture, onChoose) {
         else onChoose?.(labels.get(id).polygon.feature, category);
       });
     });
-    placeLabels();
+    requestLayout();
   }
   const areaPane = map.createPane("areaOutlines");
   areaPane.style.zIndex = "410";
   areaPane.style.pointerEvents = "none";
   const overlays = L.layerGroup([L.geoJSON(data.areas, {pane: "areaOutlines", interactive: false, smoothFactor: 0,
     style: {className: "area-outline", color: "#463365", weight: 4, opacity: 1, fill: false}})]);
+  const areaLabels = [];
   const names = data.areas.features.map(feature => {
     const name = document.createElement("span");
     name.textContent = feature.properties.buurtnaam;
+    if (enhanced) {
+      const content = document.createElement("div");
+      content.append(name);
+      const marker = L.marker(feature.properties.label, {
+        icon:L.divIcon({className:"district-marker bike-label area-name",html:content,iconSize:[0,0]}),
+        pane:"tooltipPane",interactive:false,keyboard:false
+      });
+      areaLabels.push({feature,marker,label:name});
+      return marker;
+    }
     return L.tooltip({permanent: true, interactive: false, className: "area-name", direction: "center"})
       .setLatLng(feature.properties.label).setContent(name);
   });
@@ -283,7 +313,7 @@ function createBikeMap(data, fixture, onChoose) {
     boundaries.setStyle({opacity: overview || areaView ? 0 : 1});
     bikeElement("areas").ariaPressed = String(areaView);
     bikeElement("wijken").ariaPressed = String(!overview && !areaView);
-    placeLabels();
+    requestLayout();
   }
 
   async function loadContext() {
@@ -313,10 +343,22 @@ function createBikeMap(data, fixture, onChoose) {
     updateDetail();
   }
 
+  const requestLayout = (() => {
+    let pending;
+    return () => {
+      if (!enhanced) return placeLabels();
+      if (pending) return;
+      pending = requestAnimationFrame(() => {
+        pending = null;
+        placeLabels();
+      });
+    };
+  })();
+
   function placeLabels() {
     const view = map.getContainer().getBoundingClientRect();
     const occupied = [pin.getElement().getBoundingClientRect(), frame.querySelector(".map-tools").getBoundingClientRect()];
-    if (map.hasLayer(overlays)) {
+    if (!enhanced && map.hasLayer(overlays)) {
       for (const name of names) occupied.push(name.getElement().getBoundingClientRect());
     }
     const overlap = (a, b) => a.left < b.right + 3 && a.right > b.left - 3 &&
@@ -329,6 +371,38 @@ function createBikeMap(data, fixture, onChoose) {
         if (occupied.some(other => overlap(box, other))) element.style.visibility = "hidden";
         else occupied.push(box);
       });
+    }
+    if (enhanced) {
+      const showAreas = map.hasLayer(overlays);
+      const priority = new Map();
+      const circles = [];
+      access.eachLayer(layer => {
+        const {id,category} = layer.feature.properties;
+        const rank = {home:0,direct:1,extended:2}[category];
+        priority.set(id,Math.min(priority.get(id) ?? 3,rank));
+        if (layer.indicator) {
+          if (isOverview()) layer.indicator.getElement().style.visibility = "hidden";
+          else circles.push({feature:layer.feature,marker:layer.indicator,anchor:layer.indicatorAnchor,
+            rank,selected:layer.getElement().dataset.selected === "true"});
+        }
+      });
+      const areaRank = new Map();
+      for (const {feature} of labels.values()) {
+        const parent = feature.properties.parent;
+        areaRank.set(parent,Math.min(areaRank.get(parent) ?? 3,priority.get(feature.id) ?? 3));
+      }
+      const rank = item => (showAreas ? areaRank : priority).get(item.feature.id) ?? 3;
+      const distance = item => map.distance(center,item.feature.properties.label);
+      const entries = isOverview() ? [] : showAreas ? [...areaLabels] : [...labels.values()];
+      for (const entry of labels.values()) {
+        entry.check.hidden = true;
+        if (showAreas || isOverview()) entry.label.hidden = true;
+      }
+      entries.sort((a,b) => rank(a)-rank(b) || distance(a)-distance(b));
+      circles.sort((a,b) => Number(b.selected)-Number(a.selected) || a.rank-b.rank ||
+        map.distance(center,a.anchor)-map.distance(center,b.anchor));
+      layoutLabels(entries,circles);
+      return;
     }
     access.eachLayer(layer => {
       const marker = layer.indicator?.getElement();
@@ -374,6 +448,7 @@ function createBikeMap(data, fixture, onChoose) {
         layer.indicator?.getElement()?.classList.toggle("is-selected", checked);
         layer.getElement().setAttribute("data-selected", String(checked));
       });
+      if (enhanced) requestLayout();
       return;
     }
     for (const [id, entry] of labels) {
@@ -383,7 +458,7 @@ function createBikeMap(data, fixture, onChoose) {
       entry.polygon.setStyle({color: checked ? "#362446" : "white", weight: checked ? 5 : 2});
       if (checked) entry.polygon.bringToFront();
     }
-    placeLabels();
+    requestLayout();
   }
 
   function draw(newBands) {
@@ -393,7 +468,7 @@ function createBikeMap(data, fixture, onChoose) {
       polygon.getElement().dataset.wijk = id;
       polygon.getElement().classList.toggle("is-action", Boolean(onChoose || bands[id] === "home"));
     }
-    placeLabels();
+    requestLayout();
   }
 
   function setOverlay(visible) {
@@ -417,11 +492,11 @@ function createBikeMap(data, fixture, onChoose) {
   document.addEventListener("keydown", event => {
     if (event.key === "Escape" && !document.querySelector("dialog[open]") && frame.classList.contains("is-expanded")) fullscreen();
   });
-  map.on("moveend resize", placeLabels);
+  map.on("moveend resize", requestLayout);
   map.on("zoomend", updateDetail);
   if (onChoose && new URL(location.href).pathname.endsWith("/com-pub-spon-003.html")) loadContext().catch(() => {});
   new ResizeObserver(() => map.invalidateSize()).observe(map.getContainer());
-  document.fonts.ready.then(placeLabels);
+  document.fonts.ready.then(requestLayout);
   return {draw, drawNetwork, setSelection, highlight(id) {
     const entry = labels.get(id);
     if (!entry) return;

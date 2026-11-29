@@ -46,3 +46,7 @@ Le dépôt contient la version statique de recette. Les contours Amsterdam 2009 
 4. GitHub Pages doit publier depuis **Settings → Pages → Deploy from a branch → main → / (root)**. Dès que le déploiement est terminé, contrôler l’index, les modes cartographiques, le chargement du GeoJSON et le passage aux forfaits sur l’URL Pages.
 
 Les preuves d’accessibilité sont des agrégats dérivés de Kadaster TOP10NL (CC BY 4.0) et de la BAG (CC0). Aucune adresse résidentielle individuelle n’est publiée. La méthode et la calibration sont dans le dépôt source.
+
+### Lisibilité mobile de COM-PUB-SPON-003
+
+[Journal technique et captures avant/après](diagnostics/map-label-layout/README.md).
