@@ -39,10 +39,10 @@ function createMapLabelLayout(map, frame, pin) {
   const canvas = document.createElement("canvas").getContext("2d");
   const measurements = new Map();
   document.fonts.ready.then(() => measurements.clear());
-  function variants(label) {
-    const cached = measurements.get(label);
-    if (cached) return cached;
-    canvas.font = "700 12px Nunito, sans-serif";
+
+  function measure(label) {
+    if (measurements.has(label)) return measurements.get(label);
+    canvas.font = "700 100px Nunito, sans-serif";
     const words = label.split(/\s+/);
     const choices = [[label]];
     for (let first = 1; first < words.length; first++) {
@@ -51,8 +51,12 @@ function createMapLabelLayout(map, frame, pin) {
         choices.push([words.slice(0,first).join(" "), words.slice(first,second).join(" "), words.slice(second).join(" ")]);
       }
     }
-    const result = choices.map(lines => ({lines, width:Math.ceil(Math.max(...lines.map(line => canvas.measureText(line).width)))+4,
-      height:lines.length * 14 + 4})).sort((a,b) => a.lines.length-b.lines.length || a.width-b.width);
+    const result = {
+      variants: choices.map(lines => ({lines, width:Math.max(...lines.map(line => canvas.measureText(line).width))/100}))
+        .sort((a,b) => a.lines.length-b.lines.length || a.width-b.width),
+      // Stop only when the actual font's lowercase ink would be subpixel.
+      pixelSize: 100 / canvas.measureText("x").actualBoundingBoxAscent
+    };
     measurements.set(label,result);
     return result;
   }
@@ -65,45 +69,95 @@ function createMapLabelLayout(map, frame, pin) {
         const r = element.getBoundingClientRect();
         return {left:r.left-view.left, right:r.right-view.left, top:r.top-view.top, bottom:r.bottom-view.top};
       });
-    function find(parts, anchor, options) {
+    const zoomSize = Math.min(24,12 * 2 ** ((map.getZoom()-13.75)/3));
+
+    function sample(parts, anchor, step) {
       const candidates = [];
-      for (const {bounds} of parts) {
-        const x0 = Math.max(0,bounds.min.x), x1 = Math.min(screen.x,bounds.max.x);
-        const y0 = Math.max(0,bounds.min.y), y1 = Math.min(screen.y,bounds.max.y);
-        if (x1-x0 < 12 || y1-y0 < 12) continue;
-        candidates.push(L.point((x0+x1)/2,(y0+y1)/2));
-        for (let y=y0+5; y<y1; y+=8) for (let x=x0+5; x<x1; x+=8) candidates.push(L.point(x,y));
+      for (const part of parts) {
+        const {bounds} = part;
+        const x0 = Math.max(2,bounds.min.x), x1 = Math.min(screen.x-2,bounds.max.x);
+        const y0 = Math.max(2,bounds.min.y), y1 = Math.min(screen.y-2,bounds.max.y);
+        if (x1 <= x0 || y1 <= y0) continue;
+        const ys = [(y0+y1)/2];
+        for (let y=y0+step/2; y<y1; y+=step) ys.push(y);
+        for (const y of ys) {
+          const intersections = [];
+          for (const {start:a,end:b} of part.edges) {
+            if ((a.y>y) !== (b.y>y)) intersections.push(a.x + (y-a.y)*(b.x-a.x)/(b.y-a.y));
+          }
+          intersections.sort((a,b)=>a-b);
+          for (let i=1; i<intersections.length; i+=2) {
+            const left = Math.max(x0,intersections[i-1]), right = Math.min(x1,intersections[i]);
+            if (right <= left) continue;
+            candidates.push({part,point:L.point((left+right)/2,y)});
+            for (let x=left+step/2; x<right; x+=step) candidates.push({part,point:L.point(x,y)});
+          }
+        }
+        candidates.push({part,point:anchor});
       }
-      if (!candidates.length) return null;
-      candidates.push(anchor);
-      candidates.sort((a,b)=>a.distanceTo(anchor)-b.distanceTo(anchor));
+      return candidates.sort((a,b)=>a.point.distanceTo(anchor)-b.point.distanceTo(anchor));
+    }
+
+    function find(candidates, options) {
       for (const option of options) {
-        for (const point of candidates) {
+        for (const {point,part} of candidates) {
           const rect = {left:point.x-option.width/2,right:point.x+option.width/2,
             top:point.y-option.height/2,bottom:point.y+option.height/2};
           if (rect.left < 2 || rect.top < 2 || rect.right > screen.x-2 || rect.bottom > screen.y-2 ||
               occupied.some(r=>rect.left<r.right+2 && rect.right>r.left-2 && rect.top<r.bottom+2 && rect.bottom>r.top-2)) continue;
-          if (!parts.some(part=>mapLabelContains(part,rect))) continue;
-          occupied.push(rect);
-          return {point,option};
+          if (mapLabelContains(part,rect)) return {point,option,rect};
         }
       }
       return null;
     }
+
     for (const {feature, marker, label} of entries) {
-      const placed = find(mapLabelFootprint(map,feature.geometry), map.latLngToContainerPoint(feature.properties.label),
-        variants(feature.properties.buurtnaam));
+      const parts = mapLabelFootprint(map,feature.geometry);
+      const anchor = map.latLngToContainerPoint(feature.properties.label);
+      const measured = measure(feature.properties.buurtnaam);
+      const atSize = (candidates,size) => find(candidates, measured.variants.map(({lines,width}) => ({
+        lines, width:Math.ceil(width*size)+3, height:lines.length*size*1.16+3
+      })));
+      let candidates = sample(parts,anchor,6);
+      let placed = atSize(candidates,zoomSize);
+      let size = zoomSize;
+      if (!placed) {
+        let low = measured.pixelSize, high = zoomSize;
+        placed = atSize(candidates,low);
+        if (!placed && candidates.length) {
+          candidates = sample(parts,anchor,2);
+          placed = atSize(candidates,low);
+        }
+        if (placed) {
+          while (high-low > .25) {
+            const mid = (low+high)/2;
+            const fit = atSize(candidates,mid);
+            if (fit) {
+              low = mid;
+              placed = fit;
+            } else high = mid;
+          }
+        }
+        size = low;
+      }
       label.hidden = !placed;
       if (!placed) continue;
+      occupied.push(placed.rect);
+      label.style.fontSize = size+"px";
+      label.style.lineHeight = "1.16";
       const text = placed.option.lines.join("\n");
       if (label.textContent !== text) label.textContent = text;
       marker.setLatLng(map.containerPointToLatLng(placed.point));
     }
     for (const {feature, marker, anchor} of circles) {
       const element = marker.getElement();
-      const placed = find(mapLabelFootprint(map,feature.geometry),map.latLngToContainerPoint(anchor),[{width:28,height:28}]);
+      const candidates = sample(mapLabelFootprint(map,feature.geometry),map.latLngToContainerPoint(anchor),6);
+      const placed = find(candidates,[{width:28,height:28}]);
       element.style.visibility = placed ? "" : "hidden";
-      if (placed) marker.setLatLng(map.containerPointToLatLng(placed.point));
+      if (placed) {
+        occupied.push(placed.rect);
+        marker.setLatLng(map.containerPointToLatLng(placed.point));
+      }
     }
   };
 }

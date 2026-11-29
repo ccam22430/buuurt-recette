@@ -20,3 +20,11 @@ All captures use the Dolores fixture and the same recipe shell. The layout is de
 ## Browser verification
 
 Chromium passed at all six sizes in the table. The scenario exercised the two map levels, zoom, fullscreen, recentering and the Budget round trip with selection retained. Visible names stayed at 12 CSS pixels. An independent browser test computed the geographic rectangle from each visible DOM label and subtracted its official polygon using polygon-clipping. It found no escaping label rectangle or overlap with another label, visible circle, store marker or map control in the Dolores, pilot, border and canal fixtures, across the initial view, zoom, pan, area mode and landscape resize. The initial 1 km radius fit all four fixture frames at 390 × 844. Additional names became visible on zoom when the territory remained in the frame.
+
+## Adaptive lettering follow-up
+
+The fixed 12 px setting and sparse grid of candidate centres excluded names even where a smaller label would fit. The official GeoJSON contains a nonempty name for all 110 wijken and 25 gebieden. The adaptive layout now searches inside scanline spans, refines the candidate spacing when necessary, and fits each label independently. The font grows with the map zoom, while geometric constraints can reduce its size for smaller portions. Its lower stopping point depends on the actual rasterized ink height of Nunito rather than a preset font size. The three-line wrapping, full-rectangle geographic test and collision exclusions remain in force.
+
+At the same opening camera, the Dolores fixture now displays 20, 20, 21, 20, 21 and 21 names at the six widths listed above. [Adaptive opening at 390 × 844](adaptive-390.png) improves on the four names in the previous revision. At close zoom some territories leave the frame, so the total number of labels can drop even as text grows. Narrow visible fragments can still lack room. The search approximates the best fit among sampled interior positions.
+
+Chromium verified progressive size changes, zoom in/out, recentering, fullscreen, map levels, selection persistence and the Budget round trip. Separate checks used the real official polygons and actual DOM text boxes across four shop fixtures. These tests used browser emulation for mobile, with no physical phone.
