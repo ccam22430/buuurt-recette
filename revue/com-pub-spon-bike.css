@@ -74,3 +74,21 @@ body [data-band="extended"] { --band: #ff9f43; }
   text-shadow: 0 0 2px #fff, 0 0 2px #fff;
 }
 .map-label-layout .radius-choice { box-sizing: border-box; }
+
+.map-label-layout .radius-choice.is-selection-point {
+  border-color: transparent;
+  background: transparent;
+  clip-path: circle(calc(var(--selection-point-size) / 2));
+}
+.map-label-layout .radius-choice.is-selection-point span { visibility: hidden; }
+.map-label-layout .radius-choice.is-selection-point::after {
+  content: "";
+  grid-area: 1 / 1;
+  position: absolute;
+  inset: 50% auto auto 50%;
+  translate: -50% -50%;
+  width: var(--selection-point-size);
+  height: var(--selection-point-size);
+  border-radius: 50%;
+  background: #FB0153;
+}

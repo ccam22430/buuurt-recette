@@ -35,6 +35,22 @@ function mapLabelContains(part, rect) {
   return inside;
 }
 
+function mapSelectionPointContains(part, {x,y}, radius) {
+  const {bounds,edges} = part;
+  if (x-radius < bounds.min.x || y-radius < bounds.min.y ||
+      x+radius > bounds.max.x || y+radius > bounds.max.y) return false;
+  let inside = false;
+  for (const {start:a,end:b,left,right,top,bottom} of edges) {
+    const dx = b.x-a.x, dy = b.y-a.y;
+    if ((a.y > y) !== (b.y > y) && x < a.x + (y-a.y)*dx/dy) inside = !inside;
+    if (right < x-radius || left > x+radius || bottom < y-radius || top > y+radius) continue;
+    const length = dx*dx + dy*dy;
+    const t = length ? Math.min(1,Math.max(0,((x-a.x)*dx+(y-a.y)*dy)/length)) : 0;
+    if ((x-a.x-t*dx)**2 + (y-a.y-t*dy)**2 < radius**2) return false;
+  }
+  return inside;
+}
+
 function createMapLabelLayout(map, frame, pin) {
   const canvas = document.createElement("canvas").getContext("2d");
   const measurements = new Map();
@@ -61,7 +77,7 @@ function createMapLabelLayout(map, frame, pin) {
     return result;
   }
 
-  return function layout(entries, circles) {
+  return function layout(entries, circles, overview, zoomedOut, contextLabels) {
     const view = map.getContainer().getBoundingClientRect();
     const screen = map.getSize();
     const occupied = [pin.getElement(),frame.querySelector(".map-tools"),map.getContainer().querySelector(".leaflet-control-attribution")]
@@ -105,7 +121,9 @@ function createMapLabelLayout(map, frame, pin) {
             top:point.y-option.height/2,bottom:point.y+option.height/2};
           if (rect.left < 2 || rect.top < 2 || rect.right > screen.x-2 || rect.bottom > screen.y-2 ||
               occupied.some(r=>rect.left<r.right+2 && rect.right>r.left-2 && rect.top<r.bottom+2 && rect.bottom>r.top-2)) continue;
-          if (mapLabelContains(part,rect)) return {point,option,rect};
+          const fits = option.size === undefined ? mapLabelContains(part,rect) :
+            mapSelectionPointContains(part,point,option.width/2);
+          if (fits) return {point,option,rect};
         }
       }
       return null;
@@ -149,15 +167,45 @@ function createMapLabelLayout(map, frame, pin) {
       if (label.textContent !== text) label.textContent = text;
       marker.setLatLng(map.containerPointToLatLng(placed.point));
     }
-    for (const {feature, marker, anchor} of circles) {
+    const points = [];
+    for (const {feature, marker, anchor, selected, territory} of circles) {
       const element = marker.getElement();
-      const candidates = sample(mapLabelFootprint(map,feature.geometry),map.latLngToContainerPoint(anchor),6);
-      const placed = find(candidates,[{width:28,height:28}]);
+      const allowPoint = selected && zoomedOut;
+      if (overview && !allowPoint) {
+        element.style.visibility = "hidden";
+        continue;
+      }
+      const parts = mapLabelFootprint(map,feature.geometry);
+      const origin = map.latLngToContainerPoint(anchor);
+      const candidates = sample(parts,origin,6);
+      const placed = overview ? null : find(candidates,[{width:28,height:28}]);
+      if (!placed && allowPoint) {
+        points.push({element,marker,parts,origin,candidates,territory});
+        continue;
+      }
+      element.classList.remove("is-selection-point");
       element.style.visibility = placed ? "" : "hidden";
       if (placed) {
         occupied.push(placed.rect);
         marker.setLatLng(map.containerPointToLatLng(placed.point));
       }
+    }
+    for (const element of contextLabels) {
+      const r = element.getBoundingClientRect();
+      occupied.push({left:r.left-view.left,right:r.right-view.left,top:r.top-view.top,bottom:r.bottom-view.top});
+    }
+    const diameter = Math.min(12, 5 + Math.max(0,map.getZoom()-map.getMinZoom())*1.5);
+    const sizes = diameter > 5 ? [diameter, 5] : [5];
+    const options = sizes.map(size => ({size,width:size+2,height:size+2}));
+    for (const {element,marker,parts,origin,candidates,territory} of points) {
+      const placed = find(candidates,options) || find(sample(parts,origin,2),options) ||
+        find(sample(mapLabelFootprint(map,territory),origin,2),options);
+      element.style.visibility = placed ? "" : "hidden";
+      if (!placed) continue;
+      occupied.push(placed.rect);
+      element.classList.add("is-selection-point");
+      element.style.setProperty("--selection-point-size",placed.option.size+"px");
+      marker.setLatLng(map.containerPointToLatLng(placed.point));
     }
   };
 }

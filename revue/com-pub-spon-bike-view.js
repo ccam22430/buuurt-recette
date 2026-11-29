@@ -123,6 +123,7 @@ function createBikeMap(data, fixture, onChoose) {
   const map = L.map("campaign-map", {zoomControl: false, doubleClickZoom: !onChoose, minZoom: 10, maxZoom: 19, zoomSnap: .25});
   let center = data.times.profiles[fixture].center;
   const enhanced = typeof createMapLabelLayout === "function";
+  let defaultZoom;
   const recenter = () => {
     const {x,y} = map.getSize();
     const preferred = enhanced && onChoose ? 14 : x < 550 ? 13.5 : 14;
@@ -137,7 +138,8 @@ function createBikeMap(data, fixture, onChoose) {
     const height = 2 * Math.max(...extents.map(point => Math.abs(point.y)));
     const scale = Math.min(1,(x-20)/width,(y-34)/height);
     const zoom = Math.floor((preferred + Math.log2(scale))*4)/4;
-    map.setView(center, Math.max(map.getMinZoom(),zoom), {animate:false});
+    defaultZoom = Math.max(map.getMinZoom(),zoom);
+    map.setView(center, defaultZoom, {animate:false});
   };
   recenter();
   const image = '<svg viewBox="0 0 28 36" aria-hidden="true"><path fill="#126c39" stroke="white" stroke-width="2" d="M14 34C10 29 1 19 1 14a13 13 0 0 1 26 0c0 5-9 15-13 20Z"/><path stroke="white" fill="none" stroke-width="1.5" d="M8 13h12v8H8z M7 13l2-5h10l2 5m-9 8v-5h4v5"/></svg>';
@@ -363,13 +365,17 @@ function createBikeMap(data, fixture, onChoose) {
     }
     const overlap = (a, b) => a.left < b.right + 3 && a.right > b.left - 3 &&
       a.top < b.bottom + 3 && a.bottom > b.top - 3;
+    const contextLabels = [];
     if (municipalityNames && map.hasLayer(municipalityNames)) {
       municipalityNames.eachLayer(layer => {
         const element = layer.getElement();
         element.style.visibility = "";
         const box = element.getBoundingClientRect();
         if (occupied.some(other => overlap(box, other))) element.style.visibility = "hidden";
-        else occupied.push(box);
+        else {
+          occupied.push(box);
+          contextLabels.push(element);
+        }
       });
     }
     if (enhanced) {
@@ -381,9 +387,8 @@ function createBikeMap(data, fixture, onChoose) {
         const rank = {home:0,direct:1,extended:2}[category];
         priority.set(id,Math.min(priority.get(id) ?? 3,rank));
         if (layer.indicator) {
-          if (isOverview()) layer.indicator.getElement().style.visibility = "hidden";
-          else circles.push({feature:layer.feature,marker:layer.indicator,anchor:layer.indicatorAnchor,
-            rank,selected:layer.getElement().dataset.selected === "true"});
+          circles.push({feature:layer.feature,marker:layer.indicator,anchor:layer.indicatorAnchor,
+            territory:labels.get(id).feature.geometry,rank,selected:layer.getElement().dataset.selected === "true"});
         }
       });
       const areaRank = new Map();
@@ -401,7 +406,7 @@ function createBikeMap(data, fixture, onChoose) {
       entries.sort((a,b) => rank(a)-rank(b) || distance(a)-distance(b));
       circles.sort((a,b) => Number(b.selected)-Number(a.selected) || a.rank-b.rank ||
         map.distance(center,a.anchor)-map.distance(center,b.anchor));
-      layoutLabels(entries,circles);
+      layoutLabels(entries,circles,isOverview(),map.getZoom() < defaultZoom,contextLabels);
       return;
     }
     access.eachLayer(layer => {
