@@ -1,6 +1,7 @@
 {
   "review": "GOV-2026-001",
-  "sourceCommit": "837c212e4f4b68b4cd4a85e39a112da789bc7acd",
+  "sourceCommit": "8f123fda0a40885fd086ddabf7d5c8dffae509dd",
   "entry": "revue/com-ins-001.html#fr-MER-REG-001",
-  "report": "https://github.com/ccam22430/buuurt-maquettes/tree/837c212e4f4b68b4cd4a85e39a112da789bc7acd/diagnostics/gov-2026-001"
+  "report": "https://github.com/ccam22430/buuurt-maquettes/tree/8f123fda0a40885fd086ddabf7d5c8dffae509dd/diagnostics/gov-2026-001-followup",
+  "sponsorBaseline": "1cf1cae11e0e2c9bd9c2a5047e574133d97acdd2"
 }

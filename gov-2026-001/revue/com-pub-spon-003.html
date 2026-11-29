@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="nl" data-buuurt-font="nunito"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>BUUURT — COM-PUB-SPON-003 — Ciblage par rayon</title><link rel="stylesheet" href="buuurt-theme.css"><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""><link rel="stylesheet" href="com-pub-spon-map.css?v=commercial-v1"><link rel="stylesheet" href="com-pub-spon-territory.css?v=typography-2"><link rel="stylesheet" href="com-pub-spon-levels.css?v=1"><link rel="stylesheet" href="com-pub-spon-bike.css?v=white-selection-points-1"><link rel="stylesheet" href="com-pub-spon-extension.css?v=3"><style>.territory-back{display:inline-flex;align-items:center;justify-content:flex-start;gap:6px;min-height:44px;padding:0 4px;margin:0 0 8px;border:0;border-radius:4px;background:transparent;color:#a30136;text-decoration:none;font-weight:700;width:auto;max-width:100%}.territory-back:focus-visible{outline:2px solid currentColor;outline-offset:2px}</style><link rel="stylesheet" href="buuurt-mobile-review.css?v=1"></head><body>
+<div class="phone"><header class="head"><button type="button" aria-label="Menu" id="menu" aria-haspopup="dialog">☰</button><img class="official-logo" src="data/buuurt-sponsor-logo.jpg" alt="BUUURT — logo officiel" style="width:145px;height:67px;object-fit:contain;max-width:calc(100% - 110px)"><div style="display:flex;align-items:center;gap:5px"><select id="lang" aria-label="Langue / Taal / Language" style="width:65px;border:0;background:white;font-weight:800"><option value="fr">🌐 FR</option><option value="nl">🌐 NL</option><option value="en">🌐 EN</option></select><button aria-label="Notifications" id="bell" style="position:relative;font-size:19px">♧<span class="count" style="position:absolute;right:-4px;top:-5px;background:#19161b;color:white;border-radius:12px;font-size:10px;padding:1px 4px">1</span></button></div></header>
+<dialog id="campaign-menu" class="buuurt-official-modal" aria-labelledby="menu-heading">
+ <h2 id="menu-heading">Menu BUUURT</h2>
+ <nav><p><a id="extension-requests" href="com-pub-spon-requests.html" data-t="mine"></a></p><p><a href="index.html" id="review-link" data-t="library">Maquettes BUUURT</a></p><p><a href="com-pub-002.html#fr-MER-PUB-002" id="choice-link" data-t="choice">Choix du mode de publication</a></p></nav>
+ <form method="dialog"><button id="close-menu" data-t="close">Fermer</button></form>
+</dialog>
+<main class="body">
+<a class="back territory-back" id="territory-back" href="com-pub-002.html#fr-MER-PUB-002"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6M9 12h12"/></svg><span data-t="back">Terug</span></a>
+
+<p class="campaign-name" data-t="campaign"></p>
+<ol class="campaign-steps">
+<li><span aria-hidden="true">1</span><b data-t="postStep"></b></li>
+<li aria-current="step"><span aria-hidden="true">2</span><b data-t="territoryStep"></b></li>
+<li><span aria-hidden="true">3</span><b data-t="budgetStep"></b></li>
+<li><span aria-hidden="true">4</span><b data-t="reviewStep"></b></li>
+</ol>
+<h1 id="territory-title" data-t="title"></h1>
+<p class="intro instruction" data-t="territoryIntro"></p>
+<p class="intro" data-t="territoryAction"></p>
+<dialog id="territory-price-reassurance" aria-labelledby="territory-price-start" aria-describedby="territory-price-choice territory-price-explanation territory-price-next" style="box-sizing:border-box;width:min(380px,calc(100% - 32px));max-height:calc(100dvh - 32px);overflow:auto;border:0;border-radius:20px;padding:24px;background:white;color:#19161b;box-shadow:0 12px 48px #0003;line-height:1.45">
+<p id="territory-price-start" style="font-size:24px;font-weight:800;color:#a30136;margin:0 0 14px"></p>
+<p id="territory-price-choice" style="font-weight:750;margin:0 0 12px"></p>
+<p id="territory-price-explanation" style="margin:0 0 12px"></p>
+<p id="territory-price-next" style="margin:0 0 20px"></p>
+<form method="dialog" style="margin:0"><label style="display:flex;align-items:center;gap:10px;min-height:44px;margin:0 0 12px;font-size:14px;cursor:pointer"><input type="checkbox" id="territory-price-skip" style="width:19px;height:19px;flex:none;accent-color:#fb0153;margin:0"><span id="territory-price-skip-label"></span></label><button type="submit" class="cta" id="territory-price-confirm" autofocus style="width:100%;border-radius:24px;min-height:48px"></button></form>
+</dialog><style>#territory-price-reassurance::backdrop{background:#0007}</style>
+<div class="level-switch" role="group" aria-label="Niveau géographique">
+<button type="button" id="wijken" data-t="wijken" aria-pressed="true"></button>
+<button type="button" id="areas" data-t="areas" aria-pressed="false"></button>
+</div>
+<p id="fixture-note" class="bike-note" hidden></p>
+<p id="campaign-lock" class="bike-note" data-t="locked" hidden></p>
+<p id="map-status" role="status"></p>
+<div class="levels-layout">
+<div>
+<div class="map-wrap" id="map-frame">
+<div id="campaign-map" class="map" role="region" aria-labelledby="territory-title"></div>
+<div class="map-tools">
+<button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+<button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+<button type="button" id="recenter" data-t="recenter"></button>
+<button type="button" id="fullscreen" data-t="fullscreen" aria-pressed="false"></button>
+</div></div>
+<ul class="campaign-legend">
+<li data-band="home" data-t="legendHome"></li><li data-band="direct" data-t="legendDirect"></li>
+<li id="network-orange" data-band="extended" hidden></li><li data-band="other" data-t="legendOther"></li>
+</ul>
+</div>
+<section id="zone-list" aria-labelledby="list-title">
+<h2 id="list-title" data-t="list"></h2>
+<p id="network-advice" hidden></p><p id="radius-legacy" hidden></p><div id="district-list"></div>
+</section>
+</div>
+<p id="territory-count" role="status"></p>
+<p id="territory-required" data-t="territoryRequired"></p>
+<p id="message" role="status"></p>
+<nav class="step-actions">
+
+<button type="button" class="cta" id="continue" disabled><span data-t="next"></span> <span aria-hidden="true">→</span></button>
+</nav>
+<dialog id="extension-dialog" aria-labelledby="extension-title">
+<form id="extension-form">
+<header class="extension-header">
+<h2 id="extension-title" data-t="extensionTitle"></h2>
+<button type="submit" formmethod="dialog" formnovalidate class="extension-close" id="extension-close" autofocus>
+<span aria-hidden="true">×</span>
+</button>
+</header>
+<div class="extension-content">
+<p><strong id="district-name"></strong></p>
+<p class="extension-explain" data-t="explain"></p>
+<label for="reason" data-t="why"></label>
+<textarea required id="reason" rows="4" maxlength="1000"></textarea>
+<p data-t="free"></p>
+</div>
+<footer class="extension-actions">
+<button type="submit" class="cta" data-t="extensionSend"></button>
+<button type="submit" formmethod="dialog" formnovalidate class="dialog-back" data-t="extensionCancel"></button>
+</footer>
+</form>
+</dialog>
+</main></div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+<script src="com-pub-spon-geography.js?v=bike-1"></script><script src="com-pub-spon-draft.js"></script><script src="com-pub-spon-copy.js?v=typography"></script><script src="merchant-activity-catalog.js"></script><script src="merchant-registration-location.js"></script><script src="merchant-confirmed-profile.js"></script><script src="merchant-sponsored-profile.js"></script><script src="com-pub-spon-bike-model.js?v=portions-1"></script><script src="vendor/polygon-clipping-0.15.7.js"></script><script src="buuurt-radius.js?v=1"></script><script src="buuurt-extension-store.js?v=registered-1-radius-1"></script><script src="buuurt-extension-copy.js?v=commercial-v1"></script><script src="buuurt-map-labels.js?v=white-selection-points-1"></script><script src="com-pub-spon-bike-view.js?v=white-selection-points-1"></script><script src="com-pub-spon-bike.js?v=registered-1-legend-orange-1"></script><script src="buuurt-shared-header.js?v=extension-1"></script><script>(function(){const a=document.getElementById("territory-back"),select=document.getElementById("lang");function sync(){const current=new URL(location.href);const registered=current.searchParams.get("registered");const u=new URL(registered?"creer-offre-preview.html":"com-pub-002.html",location.href);if(registered){u.searchParams.set("registered",registered);u.searchParams.set("resume","1");}for(const key of ["ad","fixture","v"])if(current.searchParams.has(key))u.searchParams.set(key,current.searchParams.get(key));const lang=["fr","nl","en"].includes(select.value)?select.value:"nl";u.searchParams.set("lang",lang);u.hash=lang+"-MER-PUB-002";a.href=u.href;a.querySelector("span").textContent={fr:"Retour",nl:"Terug",en:"Back"}[lang];}sync();select.addEventListener("change",sync);window.addEventListener("pageshow",sync);})();</script><script id="territory-price-copy">(()=>{const l=document.getElementById("lang"),box=document.getElementById("territory-price-reassurance");const words={fr:["Tarification","À partir de 15 €","Sélectionnez autant de zones jaunes que vous le souhaitez, sans supplément.","Vous payez uniquement pour le nombre d’affichages à l’écran de votre annonce, et non pour le nombre de quartiers sélectionnés.","Vous choisirez votre budget à l’étape suivante."],nl:["Tarieven","Vanaf € 15","Selecteer zoveel gele gebieden als je wilt, zonder extra kosten.","Je betaalt alleen voor het aantal keren dat je advertentie op het scherm wordt getoond, niet voor het aantal geselecteerde wijken.","In de volgende stap kies je je budget."],en:["Pricing","From €15","Select as many yellow areas as you like, at no extra cost.","You only pay for the number of times your ad is displayed on screen, not for the number of neighborhoods selected.","You will choose your budget in the next step."]};const skip=document.getElementById("territory-price-skip"),key="buuurt-review:territory-price-dismissed:v1";function render(){const w=words[l.value]||words.nl;document.getElementById("territory-price-skip-label").textContent={fr:"Ne plus afficher ce message",nl:"Dit bericht niet meer tonen",en:"Do not show this message again"}[l.value]||"Dit bericht niet meer tonen";document.getElementById("territory-price-confirm").textContent={fr:"J’ai compris",nl:"Ik begrijp het",en:"Got it"}[l.value]||"Ik begrijp het";["start","choice","explanation","next"].forEach((id,i)=>document.getElementById("territory-price-"+id).textContent=w[i+1])}render();l.addEventListener("change",render);window.addEventListener("pageshow",render);box.querySelector("form").addEventListener("submit",()=>{if(skip.checked){try{localStorage.setItem(key,"1")}catch{}}});let dismissed=false;try{dismissed=localStorage.getItem(key)==="1"}catch{}if(!dismissed)box.showModal()})();</script></body></html>

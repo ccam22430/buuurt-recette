@@ -1,0 +1,94 @@
+#extension-dialog {
+  inline-size: min(450px, calc(100% - 32px));
+  max-inline-size: 100%;
+  max-block-size: none;
+  padding: 0;
+  overflow: hidden;
+}
+#extension-dialog #extension-form {
+  display: flex;
+  flex-direction: column;
+  max-block-size: calc(100dvh - 24px);
+}
+#extension-dialog .extension-header,
+#extension-dialog .extension-actions {
+  display: flex;
+  flex-wrap: wrap;
+  flex: none;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px 16px;
+}
+#extension-dialog .extension-header h2 { flex: 1; min-inline-size: 0; margin: 0; }
+#extension-dialog .extension-close {
+  inline-size: 44px;
+  block-size: 44px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  background: white;
+  color: var(--ink);
+  font-size: 24px;
+  cursor: pointer;
+}
+#extension-dialog .extension-content {
+  min-block-size: 0;
+  padding: 0 16px;
+  overflow: auto;
+  overscroll-behavior: contain;
+  overflow-wrap: anywhere;
+}
+#extension-dialog .extension-content p { margin-block: 0 12px; }
+#extension-dialog #reason {
+  display: block;
+  max-inline-size: 100%;
+  margin-block: 6px 12px;
+  font-size: 16px;
+  resize: vertical;
+}
+#extension-dialog .extension-actions { border-top: 1px solid var(--line); }
+#extension-dialog .extension-actions button { margin: 0; }
+
+.extension-page {
+  inline-size: 100%;
+  max-inline-size: 480px;
+  margin-inline: auto;
+  padding: 16px 16px 24px;
+  padding: 16px max(16px, env(safe-area-inset-right, 0px)) max(24px, env(safe-area-inset-bottom, 0px)) max(16px, env(safe-area-inset-left, 0px));
+  overflow-wrap: anywhere;
+}
+.extension-page .back { margin-block-end: 16px; }
+.extension-page #district-name { margin-block: 12px 20px; }
+.extension-page form { display: grid; gap: 12px; }
+.extension-page textarea {
+  min-inline-size: 0;
+  inline-size: 100%;
+  max-inline-size: 100%;
+  min-block-size: 112px;
+  padding: 10px 12px;
+  font-size: 16px;
+  line-height: 1.4;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  resize: vertical;
+}
+.extension-page .cta { justify-self: stretch; }
+.extension-page #extension-status:empty { display: none; }
+
+.extension-page form[hidden] { display: none; }
+.extension-request .head {
+  padding-block-start: max(8px, env(safe-area-inset-top, 0px));
+  padding-inline: max(16px, env(safe-area-inset-left, 0px)) max(16px, env(safe-area-inset-right, 0px));
+}
+.extension-request .buuurt-official-head .buuurt-official-language #lang {
+  font-size: 16px !important;
+}
+.extension-explain { white-space: pre-line; }
+.extension-page select, .extension-page input { font-size: 16px; }
+.requests-page { overflow-wrap: anywhere; }
+.requests-page ul, .requests-page ol { padding-inline-start: 22px; }
+.requests-page li { margin-block: 8px; }
+.requests-page #request-action { display: grid; gap: 8px; margin-block: 20px; }
+.requests-page :is(textarea, select, input) { max-inline-size: 100%; min-inline-size: 0; font-size: 16px; }
+.requests-page textarea { width: 100%; }
+.requests-page .back { margin-block-end: 12px; }

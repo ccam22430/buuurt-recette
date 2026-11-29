@@ -1,0 +1,119 @@
+.campaign-legend { grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); }
+.bike-note { color: #534c56; font-size: 13px; }
+.territory-outline { cursor: default; }
+.territory-outline.is-action { cursor: pointer; }
+.area-name { background: #fffef5; color: #33284a; border: 1px solid #514268; font-weight: 800; }
+.area-name::before { display: none; }
+#district-list .zone-row > .zone-swatch { flex: 0 0 9px; }
+#district-list .zone-row > .zone-check { flex: 0 0 16px; }
+#district-list summary { font-weight: 700; }
+.geo-settings { display: grid; gap: 12px; margin-block: 16px; }
+.geo-settings label { display: grid; grid-template-columns: 1fr auto; gap: 4px 12px; }
+.geo-settings input { grid-column: 1 / -1; width: 100%; accent-color: var(--buuurt-pink); }
+.geo-settings select { max-width: 100%; }
+.geo-settings output { font-weight: 800; color: var(--buuurt-pink-dark); }
+.admin-actions { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
+.admin-actions button { margin: 0; }
+#geo-history { padding-inline-start: 22px; font-size: 13px; max-height: 320px; overflow: auto; overflow-wrap: anywhere; }
+#geo-history li { margin-bottom: 8px; }
+#map-status { white-space: pre-wrap; }
+[hidden] { display: none !important; }
+.geo-settings label:has(select) { grid-template-columns: minmax(0, 1fr); }
+.geo-settings select { width: 100%; min-height: 44px; }
+.bike-label, .bike-label *, .area-name { pointer-events: none; }
+.bike-label > div { display: contents; }
+.bike-label > div > span {
+  inset: 0 auto auto 0;
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: max-content;
+  max-width: 132px;
+  color: #121212;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.1;
+  text-align: center;
+  text-shadow: 0 0 2px white;
+}
+.bike-label .territory-check {
+  color: #362446;
+  font-size: 17px;
+  font-weight: 800;
+}
+@media (min-width: 600px) {
+  .bike-label > div > span:not(.territory-check) { font-size: 12px; }
+}
+
+body [data-band="extended"] { --band: #ff9f43; }
+
+.radius-choice { border:2px solid #362446; border-radius:50%; background:#fff; color:#fff;
+  display:grid; place-items:center; font-weight:900; }
+.radius-choice span { visibility:hidden; }
+.radius-choice.is-selected { border-color:#e90049; background:#e90049; }
+.radius-choice.is-selected span { visibility:visible; }
+
+.context-town-label {
+  font: 800 12px/1.25 Nunito, sans-serif;
+  color: #263343;
+  background: transparent;
+  border: 0;
+  box-shadow: none;
+  white-space: nowrap;
+  text-shadow: 0 0 4px white, 0 0 4px white;
+}
+
+.map-label-layout .bike-label.area-name {
+  background: none;
+  border: 0;
+}
+.map-label-layout .bike-label > div > span:not(.territory-check) {
+  color: #0b0b0b;
+  font: 700 12px/14px Nunito, sans-serif;
+  white-space: pre;
+  max-width: none;
+  text-shadow: 0 0 2px #fff, 0 0 2px #fff;
+}
+.map-label-layout .radius-choice { box-sizing: border-box; }
+
+.map-label-layout .radius-choice.is-selection-point {
+  border-color: transparent;
+  background: transparent;
+}
+/* The selected symbol is one graphic. The point hides the complete selected symbol. */
+.map-label-layout .radius-checked-icon { display: none; }
+.map-label-layout .radius-choice.is-selected:not(.is-selection-point) { border-color: transparent; }
+.map-label-layout .radius-choice.is-selected:not(.is-selection-point) .radius-checked-icon {
+  display: block;
+  position: absolute;
+  inset: -2px;
+  width: 24px;
+  height: 24px;
+}
+.map-label-layout .district-marker > [data-selected]::after { content: none; }
+.map-label-layout .radius-choice.is-selection-point::after {
+  content: "";
+  grid-area: 1 / 1;
+  position: absolute;
+  inset: 50% auto auto 50%;
+  translate: -50% -50%;
+  width: var(--selection-point-size);
+  height: var(--selection-point-size);
+  border-radius: 50%;
+  box-sizing: border-box;
+  border: 1px solid #362446;
+  background: #fff;
+  pointer-events: none;
+}
+.map-label-layout .radius-choice.is-selection-point.is-selected::after {
+  border-color: #FB0153;
+  background: #FB0153;
+}
+
+.map-label-layout.is-expanded > .level-switch {
+  position: absolute;
+  inset: max(9px, env(safe-area-inset-top)) 62px auto max(9px, env(safe-area-inset-left));
+  z-index: 500;
+  width: fit-content;
+  max-width: calc(100% - 71px);
+  margin: 0;
+}

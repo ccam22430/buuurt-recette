@@ -6,7 +6,8 @@ window.merchantRegistration = (() => {
   const demo = url.searchParams.get("demo") === "1";
   const language = () => /^(nl|en|fr)-MER-REG-00[1-5]$/.exec(location.hash.slice(1))?.[1] || "nl";
   const keys = {basic:"buuurt-registration-draft", about:"buuurt-registration-presentation",
-    progress:"buuurt-registration-progress:v1", media:"buuurt-media-draft-id", introduction:"buuurt-merchant-introduction"};
+    progress:"buuurt-registration-progress:v1", media:"buuurt-media-draft-id", introduction:"buuurt-merchant-introduction", confirmed:"buuurt-confirmed-profile"};
+  const draftKey = kind => keys[kind] + (demo ? "-demo" : "");
   function read(key) {
     try { return JSON.parse(sessionStorage.getItem(key)) || {}; } catch { return {}; }
   }
@@ -167,6 +168,7 @@ window.merchantRegistration = (() => {
       const target = Number(new URL(link.href).pathname.match(/com-ins-00([1-5])\.html$/)?.[1]);
       if (step === 4 && target === 5) {
         if (!mark(4)) event.preventDefault();
+        else if (window.merchantConfirmedProfile) merchantConfirmedProfile.confirm(window.merchantRegistration);
       }
       if (step !== 2 || !target) return;
       event.preventDefault();
@@ -196,5 +198,5 @@ window.merchantRegistration = (() => {
   });
   window.addEventListener("hashchange",()=>{document.documentElement.lang=language();});
   document.documentElement.lang=language();
-  return {basicIssues,basicValid,dayIssue,aboutChecks,changed,mark,demo};
+  return {basicIssues,basicValid,dayIssue,aboutChecks,changed,mark,demo,draftKey};
 })();
