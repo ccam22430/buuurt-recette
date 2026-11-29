@@ -18,6 +18,12 @@ window.merchantLocation = (() => {
       postcode:row.postcode,city:row.woonplaatsnaam,row
     }));
   }
+  function matchesSuggestion(candidate,street,city) {
+    const query=merchantActivities.normalize(street).split(" ").filter(Boolean);
+    const words=merchantActivities.normalize(candidate.street).split(" ");
+    return query.length>0 && (!city || normalize(city)===normalize(candidate.city)) &&
+      words.some((_,start)=>query.every((part,index)=>words[start+index]?.startsWith(part)));
+  }
   async function geography(candidate,source) {
     const row=candidate.row;
     const point=/^POINT\(([-\d.]+) ([-\d.]+)\)$/.exec(row.centroide_ll || "");
@@ -61,5 +67,5 @@ window.merchantLocation = (() => {
     const exact=rows.filter(row=>addressKey(row)===addressKey(state));
     return exact.length===1 ? geography(exact[0],"pdok-bag-address") : null;
   }
-  return {lookup,resolve,geography,addressKey};
+  return {lookup,resolve,geography,addressKey,matchesSuggestion};
 })();

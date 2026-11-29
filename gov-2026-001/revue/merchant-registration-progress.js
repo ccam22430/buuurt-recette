@@ -146,13 +146,15 @@ window.merchantRegistration = (() => {
         bar.after(contactStatus);
         merchantEmailPanel.mount(contactStatus,screen.lang);
       }
-      if (step === 5) {
-        const back = document.createElement("a");
-        back.className = "registration-confirm-back";
-        back.href = route(4,screen.lang);
-        back.textContent = "← " + {fr:"Retour",nl:"Terug",en:"Back"}[screen.lang];
-        screen.querySelector(".reg").prepend(back);
-      }
+      const form = screen.querySelector(".reg");
+      const back = form.querySelector(".buuurt-ins-back,.reg-back,h2 > a[aria-label]") || document.createElement("a");
+      back.className = "registration-confirm-back";
+      if (step === 5) back.href = url.searchParams.get("dashboard")==="1"
+        ? route(5,screen.lang) : route(4,screen.lang);
+      const backLabel = {fr:"Retour",nl:"Terug",en:"Back"}[screen.lang];
+      back.setAttribute("aria-label",backLabel);
+      back.textContent = "← " + backLabel;
+      form.prepend(back);
       for (const link of screen.querySelectorAll('a[href^="com-ins-00"]')) {
         const destination = new URL(link.href);
         if (demo) {
