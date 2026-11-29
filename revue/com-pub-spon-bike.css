@@ -102,3 +102,12 @@ body [data-band="extended"] { --band: #ff9f43; }
   border-radius: 50%;
   background: #FB0153;
 }
+
+.map-label-layout.is-expanded > .level-switch {
+  position: absolute;
+  inset: max(9px, env(safe-area-inset-top)) 62px auto max(9px, env(safe-area-inset-left));
+  z-index: 500;
+  width: fit-content;
+  max-width: calc(100% - 71px);
+  margin: 0;
+}

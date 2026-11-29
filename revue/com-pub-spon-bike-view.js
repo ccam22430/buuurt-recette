@@ -153,7 +153,8 @@ function createBikeMap(data, fixture, onChoose) {
   if (enhanced) frame.classList.add("map-label-layout");
   let bands = {};
   let contextReady = false;
-  const isOverview = () => contextReady && map.getZoom() < 11.75;
+  let explicitAreas = null;
+  const isOverview = () => explicitAreas === null && contextReady && map.getZoom() < 11.75;
   // Leaflet suppresses drag clicks, but a browser can still synthesize a click after a pinch.
   const pointers = new Map();
   let gestureMoved = false;
@@ -303,11 +304,10 @@ function createBikeMap(data, fixture, onChoose) {
   });
   for (const label of names) overlays.addLayer(label);
 
-  let explicitAreas = false;
   let municipalityNames;
   function updateDetail() {
     const overview = isOverview();
-    const areaView = !overview && (explicitAreas || (contextReady && map.getZoom() < 13));
+    const areaView = !overview && (explicitAreas ?? (contextReady && map.getZoom() < 13));
     if (areaView !== map.hasLayer(overlays)) {
       if (areaView) overlays.addTo(map);
       else overlays.remove();
@@ -482,12 +482,18 @@ function createBikeMap(data, fixture, onChoose) {
 
   function setOverlay(visible) {
     explicitAreas = visible;
-    if (contextReady && map.getZoom() < 13) map.setZoom(13);
     updateDetail();
   }
+  const levelSwitch = enhanced ? bikeElement("wijken").parentElement : null;
+  const levelSwitchHome = levelSwitch?.parentElement;
+  const levelSwitchNext = levelSwitch?.nextSibling;
   function fullscreen() {
     const expanded = frame.classList.toggle("is-expanded");
     document.body.classList.toggle("map-expanded", expanded);
+    if (levelSwitch) {
+      if (expanded) frame.append(levelSwitch);
+      else levelSwitchHome.insertBefore(levelSwitch,levelSwitchNext);
+    }
     bikeElement("fullscreen").ariaPressed = String(expanded);
     bikeElement("fullscreen").textContent = expanded ? bikeWords().exit : bikeWords().fullscreen;
     map.invalidateSize();

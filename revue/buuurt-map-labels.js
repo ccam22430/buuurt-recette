@@ -80,7 +80,7 @@ function createMapLabelLayout(map, frame, pin) {
   return function layout(entries, circles, overview, contextLabels) {
     const view = map.getContainer().getBoundingClientRect();
     const screen = map.getSize();
-    const occupied = [pin.getElement(),frame.querySelector(".map-tools"),map.getContainer().querySelector(".leaflet-control-attribution")]
+    const occupied = [pin.getElement(),frame.querySelector(".map-tools"),frame.querySelector(":scope > .level-switch"),map.getContainer().querySelector(".leaflet-control-attribution")]
       .filter(Boolean).map(element => {
         const r = element.getBoundingClientRect();
         return {left:r.left-view.left, right:r.right-view.left, top:r.top-view.top, bottom:r.bottom-view.top};
