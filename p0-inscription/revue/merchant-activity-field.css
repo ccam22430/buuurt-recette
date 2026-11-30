@@ -1,0 +1,27 @@
+.activity-field [hidden] { display: none !important; }
+.activity-suggestions, .activity-custom {
+  display: grid;
+  gap: 4px;
+  margin-top: 4px;
+  padding: 4px;
+  border: 1px solid #dbd5d8;
+  border-radius: 10px;
+  background: white;
+  overflow-wrap: anywhere;
+}
+.activity-suggestions { max-height: 220px; overflow: auto; }
+.activity-field button {
+  min-height: 44px;
+  padding: 6px 8px;
+  text-align: start;
+  border: 1px solid #e8dce2;
+  border-radius: 7px;
+  background: #fff;
+  color: #2c2228;
+  font: inherit;
+  cursor: pointer;
+}
+.activity-field button:disabled { opacity: .55; cursor: default; }
+.activity-field button :is(strong,small) { display: block; }
+.activity-field button small { color: #534951; }
+.activity-custom p { margin: 3px 5px; font-size: 13px; }
