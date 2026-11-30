@@ -1,0 +1,31 @@
+.merchant-phone { position: relative; display: grid; grid-template-columns: max-content minmax(0,1fr); gap: 6px; }
+.merchant-phone .merchant-country-toggle,  .reg .merchant-phone > input {
+  height: 44px; margin: 0; min-width: 0; box-sizing: border-box; border: 1px solid #bbb; border-radius: 9px; background: white;
+}
+.merchant-phone .merchant-country-toggle {
+  display: flex; align-items: center; gap: 6px; padding: 0 8px; font: inherit; color: inherit; cursor: pointer; white-space: nowrap;
+}
+.merchant-phone .merchant-country-toggle::after {
+  content: ""; width: 7px; height: 7px; border: solid currentColor; border-width: 0 1.5px 1.5px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.merchant-phone-flag { width: 20px; height: 15px; border-radius: 2px; object-fit: cover; flex: none; }
+.merchant-country-panel { grid-column: 1 / -1; min-width: 0; }
+.merchant-country-panel[hidden] { display: none; }
+.reg .merchant-phone > input { grid-area: 1 / 2; }
+.merchant-country-panel input { width: 100%; margin-bottom: 4px; font-size: 16px; }
+.merchant-country-options { max-height: 220px; overflow: auto; }
+.merchant-country-options button { width: 100%; display: flex; align-items: center; gap: 8px; text-align: start; }
+.merchant-country-options button, .merchant-email-panel button {
+  min-height: 44px; padding: 6px 9px; border: 1px solid #ddcdd6; border-radius: 8px;
+  background: white; color: #8d0032; font: 700 14px Nunito,sans-serif; overflow-wrap: anywhere; cursor: pointer;
+}
+.merchant-email-panel { display: grid; gap: 4px; margin: 5px 0; padding: 6px 10px; background: #fff3f7; border-radius: 8px; }
+.merchant-email-panel:empty, .merchant-email-panel[hidden] { display: none; }
+.merchant-email-panel p { margin: 0; font-size: 13px; overflow-wrap: anywhere; }
+.merchant-email-receipt { display: grid; gap: 6px; padding: 8px; background: white; border-radius: 8px; }
+.merchant-email-panel label { display: grid; }
+.merchant-email-panel input { width: 100%; min-width: 0; font-size: 16px; }
+.merchant-contact-error { color: #a30136; }
+.reg .merchant-phone > input { width: 100%; box-sizing: border-box; font-size: 16px; }
+.merchant-phone .merchant-country-toggle:focus-visible, .merchant-email-panel button:focus-visible { outline: 2px solid #a30136; }

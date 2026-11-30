@@ -1,0 +1,3 @@
+:is(.screen, #auth-preview) [aria-invalid="true"] { border-color: #c30043 !important; box-shadow: inset 0 0 0 1px #c30043; }
+:is(.screen, #auth-preview) .merchant-field-error { display: block; color: #a30037; margin: 3px 0 7px; font-size: 13px; font-weight: 700; }
+:is(.screen, #auth-preview) .merchant-field-error[hidden] { display: none; }
