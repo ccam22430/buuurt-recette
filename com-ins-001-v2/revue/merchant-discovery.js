@@ -53,7 +53,12 @@ window.mountMerchantDiscovery = ({views, state, saved, refresh, activityFields, 
     return {shops:fixtures.filter(shop => closeMatch(normalize(query), normalize(shop.name)))};
   }
 
-  if (new URLSearchParams(location.search).has("edit") || saved.discoveryStarted || state.name || state.market || state.street || state.activityQuery || state.activityId) return;
+  const editing = new URLSearchParams(location.search).has("edit");
+  const hasDraft = saved.discoveryStarted || state.name || state.market || state.street || state.activityQuery || state.activityId;
+  if (editing || (!v2 && hasDraft)) return;
+  let editorReturn = saved.discoveryReturn === "website" || saved.discovery?.source === "website-fixture" ? "website" : "name";
+  if (v2 && hasDraft) mode = "editor";
+
   let query = "";
   let detail = "";
   let results = [];
@@ -84,8 +89,13 @@ window.mountMerchantDiscovery = ({views, state, saved, refresh, activityFields, 
   function reveal(shop, manualNotice = false) {
     request++;
     pending?.abort();
+    if (v2) {
+      editorReturn = mode;
+      saved.discoveryReturn = editorReturn;
+      mode = "editor";
+    }
     saved.discoveryStarted = true;
-    state.name = shop?.name || query.trim();
+    if (shop || !v2 || !state.name) state.name = shop?.name || query.trim();
     if (shop) {
       const fields = {};
       for (const key of ["name", "street", "number", "postcode", "city"]) {
@@ -107,19 +117,23 @@ window.mountMerchantDiscovery = ({views, state, saved, refresh, activityFields, 
       updateGeography();
     }
     for (const {form, editor, heading, words, websiteForm} of controls) {
-      form.remove();
-      websiteForm?.remove();
-      editor.hidden = false;
+      if (!v2) {
+        form.remove();
+        editor.hidden = false;
+      }
+      heading.parentElement.querySelector("[data-no-match-notice]")?.remove();
       if (shop) heading.textContent = words[11];
       if (manualNotice) {
         const notice = document.createElement("p");
         notice.className = "discovery-status";
+        notice.dataset.noMatchNotice = "";
         notice.dataset.state = "empty";
         notice.setAttribute("role", "status");
         notice.textContent = words[6];
         heading.after(notice);
       }
     }
+    if (v2) render();
     activityFields.forEach(sync => sync());
     refresh();
     const active = views.find(view => view.getClientRects().length);
@@ -133,10 +147,13 @@ window.mountMerchantDiscovery = ({views, state, saved, refresh, activityFields, 
   }
 
   function render() {
-    for (const {words, input, filter, status, list, submit, attribution, lang, form, websiteForm, nameMessage} of controls) {
+    for (const {words, input, filter, status, list, submit, attribution, lang, form, editor, websiteForm, nameMessage} of controls) {
       if (v2) {
         form.hidden = mode !== "name";
         websiteForm.hidden = mode !== "website";
+        editor.hidden = mode !== "editor";
+        const notice = editor.parentElement.querySelector("[data-no-match-notice]");
+        if (notice) notice.hidden = mode !== "editor";
         nameMessage.textContent = websiteFallback ? websiteCopy[lang][4] : "";
       }
       if (input.value !== query) input.value = query;
@@ -148,7 +165,6 @@ window.mountMerchantDiscovery = ({views, state, saved, refresh, activityFields, 
         results:placesFixture ? fixtureCopy[lang][3] : results.length > 1 ? words[8] : words[10]
       })[phase] || "";
       if (limited) status.textContent = internalCopy[lang][1];
-      if (v2 && phase === "website-results") status.textContent = fixtureCopy[lang][3];
       if (attribution) attribution.hidden = phase !== "results";
       submit.disabled = phase === "loading";
       list.replaceChildren();
@@ -268,6 +284,22 @@ window.mountMerchantDiscovery = ({views, state, saved, refresh, activityFields, 
       back.onclick = () => { mode = "website"; render(); };
     }
     controls.push({form, editor, heading, words, input, filter, status, list, submit, attribution, lang:view.lang, websiteForm, nameMessage});
+    if (v2) {
+      view.addEventListener("click", event => {
+        if (!event.target.closest(".registration-confirm-back") || mode === "website" ||
+            event.button !== 0 || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        request++;
+        pending?.abort();
+        if (phase === "loading") phase = "";
+        mode = mode === "editor" ? editorReturn : "website";
+        render();
+        const title = (mode === "website" ? websiteForm : form).querySelector("h2");
+        title.tabIndex = -1;
+        title.focus({preventScroll:true});
+        title.scrollIntoView({block:"start"});
+      });
+    }
     input.oninput = () => {
       query = input.value;
       request++;

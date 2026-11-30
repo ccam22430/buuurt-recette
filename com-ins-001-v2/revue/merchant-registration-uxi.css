@@ -141,4 +141,4 @@ body.registration-uxi {
   margin-bottom: 4px;
   font-size: 23px;
 }
-.registration-uxi .reg .merchant-discovery[hidden] { display: none; }
+.registration-uxi .reg :is(.merchant-discovery, .merchant-discovery-editor, [data-no-match-notice])[hidden] { display: none; }

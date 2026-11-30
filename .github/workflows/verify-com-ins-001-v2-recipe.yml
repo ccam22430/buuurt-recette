@@ -24,7 +24,7 @@ jobs:
             sleep 8
           done
           test "$ready" = 1
-          for page in index.html revue/com-ins-{001,002,003,004,005}.html revue/merchant-discovery-places-fixture.js revue/merchant-registration-uxi.css; do
+          for page in index.html revue/com-ins-{001,002,003,004,005}.html revue/merchant-discovery-places-fixture.js revue/merchant-discovery.js revue/merchant-registration-uxi.css; do
             curl --silent --show-error --fail --max-time 12 "$base/$page" -o /tmp/recipe-response
             cmp /tmp/recipe-response "com-ins-001-v2/$page"
             echo "HTTPS 200, exact bytes: $page"
