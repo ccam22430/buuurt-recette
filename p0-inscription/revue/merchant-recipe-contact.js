@@ -44,9 +44,9 @@ window.merchantRecipeContact = (() => {
         for (const editor of editors.values()) if (editor.site !== site) editor.site.value = site.value;
         save();
       };
-      const exceptions = append(view.querySelector(".hours").parentElement, "section");
+      const exceptions = append(view.querySelector(".hours").parentElement, "details");
       exceptions.dataset.specialHours = "";
-      append(exceptions, "h4", t[1]);
+      append(exceptions, "summary", t[1]);
       const list = append(exceptions, "div");
       const add = append(exceptions, "button", t[2]);
       add.type = "button";
@@ -100,6 +100,7 @@ window.merchantRecipeContact = (() => {
       state.specialHours.forEach((record, i) => {
         if (!invalid && (!record.date || used.has(record.date) ||
             (!record.closed && (!record.open || !record.close || record.open >= record.close)))) {
+          list.closest("details").open = true;
           invalid = list.children[i].querySelector("input");
         }
         used.add(record.date);

@@ -112,7 +112,7 @@ window.mountMerchantDiscovery = ({views, state, saved, refresh, activityFields, 
         id:shop.id, retrievedAt:retrievedAt || new Date().toISOString(), status:"confirmed", fields
       };
       if (internal) saved.discovery.sourceDetails = {
-        location:shop.location, phone:shop.phone, website:shop.website, email:shop.email, hours:shop.hours, ...(placesFixture ? {specialHours:shop.specialHours} : {})
+        location:shop.location, phone:shop.phone, website:shop.website, email:shop.email, hours:shop.hours, ...(placesFixture ? {specialHours:shop.specialHours, description:shop.description} : {})
       };
       updateGeography();
     }
@@ -233,7 +233,7 @@ window.mountMerchantDiscovery = ({views, state, saved, refresh, activityFields, 
           const found = await window.searchPlacesFixture(reference.name, reference.street);
           if (!found.shops.length) throw Error("Website unavailable");
           // Use the known fictitious domain only for the corresponding fixture.
-          reveal({...found.shops[0], source:"website-fixture", website:"https://" + domain});
+          reveal({...found.shops[0], source:"website-fixture", website:"https://" + domain, description:reference.description});
         } catch {
           websiteFallback = true;
           mode = "name";

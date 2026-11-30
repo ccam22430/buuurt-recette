@@ -21,6 +21,9 @@ window.mountGroupedHours = (views,state,save,afterSave) => {
     const c=copy[view.lang], labels=c[1].split(" ");
     const isClosed=draft.status==="closed";
     const remaining=state.days.filter(day=>!day.status).length;
+    const visibleDays=state.days.map((day,i)=>Boolean(day.status) &&
+      (!state.discoveryPrefill || state.hoursEdited?.includes(i) ||
+       JSON.stringify(day)!==JSON.stringify(state.discoveryPrefill.days?.[i])));
     panels.get(view).innerHTML=
       '<p>'+c[2]+'</p><div class="hours-picker" role="group" aria-label="'+c[2]+'">'+c[0].split(" ").map((name,i)=>
         '<button type="button" data-hour-action="toggle" data-index="'+i+'" aria-label="'+labels[i]+'" aria-pressed="'+selected.has(i)+'">'+name+'</button>').join("")+'</div>'+
@@ -35,8 +38,8 @@ window.mountGroupedHours = (views,state,save,afterSave) => {
         (draft.frequency==="monthly"?'<label>'+c[19]+'<select data-hour-field="ordinal">'+options([1,2,3,4,5].map(i=>[String(i),String(i)]),draft.ordinal)+'</select></label>':"")+'</details>')+
       '<button type="button" class="hours-save" data-hour-action="save">'+c[8]+'</button>'+
       '<p role="status" class="hours-result"'+(outcome!==null && outcome!==14?' data-hours-error="true"':'')+'>'+(outcome===null?"":c[outcome])+'</p>'+
-      '<p class="hours-remaining">'+c[9]+' : <strong>'+remaining+'</strong></p><ol class="hours-summary">'+labels.map((name,i)=>
-        '<li><strong>'+name+'</strong><span></span><button type="button" data-hour-action="edit" data-index="'+i+'">'+c[10]+'</button></li>').join("")+'</ol>';
+      '<p class="hours-remaining"'+(visibleDays.some(Boolean)?'':' hidden')+'>'+c[9]+' : <strong>'+remaining+'</strong></p><ol class="hours-summary"'+(visibleDays.some(Boolean)?'':' hidden')+'>'+labels.map((name,i)=>
+        '<li'+(visibleDays[i]?'':' hidden')+'><strong>'+name+'</strong><span></span><button type="button" data-hour-action="edit" data-index="'+i+'">'+c[10]+'</button></li>').join("")+'</ol>';
     panels.get(view).querySelectorAll(".hours-summary li").forEach((row,i)=>{
       row.querySelector("span").textContent=merchantHours.summary(state.days[i],view.lang);
       row.querySelector("button").setAttribute("aria-label",c[10]+" "+labels[i]);
@@ -106,7 +109,13 @@ window.mountGroupedHours = (views,state,save,afterSave) => {
       if (!button) return;
       const action=button.dataset.hourAction, i=Number(button.dataset.index);
       outcome=null;
-      if (action==="toggle") selected.has(i)?selected.delete(i):selected.add(i);
+      if (action==="toggle") {
+        if (!selected.size && !state.hoursDraft && state.discoveryPrefill?.days?.[i]?.status) {
+          draft={...initial(),...structuredClone(state.days[i])};
+          if (!draft.slots.length) draft.slots=initial().slots;
+        }
+        selected.has(i)?selected.delete(i):selected.add(i);
+      }
       if (action==="edit") {
         selected.clear();selected.add(i);
         const day=state.days[i];

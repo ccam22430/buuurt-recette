@@ -36,8 +36,8 @@ if (typeof module === "object") module.exports = {searchPlacesFixture};
 else {
   window.searchPlacesFixture = searchPlacesFixture;
   window.merchantWebsiteFixtures = Object.freeze({
-    "korenaar.example.test":{name:"Bakkerij De Korenaar",street:"Jan Evertsenstraat"},
-    "juliette.example.test":{name:"Café Juliette",street:"Dam"}
+    "korenaar.example.test":{name:"Bakkerij De Korenaar",street:"Jan Evertsenstraat",description:"La boulangerie De Korenaar propose des pains au levain et des baguettes."},
+    "juliette.example.test":{name:"Café Juliette",street:"Dam",description:"Le Café Juliette sert du café et des boissons chaudes."}
   });
 }
 })();
