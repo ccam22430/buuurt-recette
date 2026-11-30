@@ -1,0 +1,24 @@
+[
+  {
+    "id": "juliette",
+    "name": "Café Juliette",
+    "street": "Dam",
+    "number": "1",
+    "postcode": "1012 JS",
+    "city": "Amsterdam",
+    "activity": "cafe"
+  },
+  {
+    "id": "korenaar-amsterdam",
+    "name": "Bakkerij De Korenaar",
+    "street": "Jan Evertsenstraat",
+    "city": "Amsterdam",
+    "activity": "bakery"
+  },
+  {
+    "id": "korenaar-graft",
+    "name": "Bakkerij De Korenaar",
+    "city": "Graft",
+    "activity": "bakery"
+  }
+]
