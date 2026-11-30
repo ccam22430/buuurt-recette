@@ -2,6 +2,7 @@
 window.merchantMedia = (() => {
   const params = new URLSearchParams(location.search);
   const demoRegistration = (/com-ins-00[1-5]\.html$/.test(location.pathname) && params.get("demo")==="1") ||
+    (location.pathname.endsWith("/com-pub-003.html") && params.has("profile-media") && params.get("demo")==="1") ||
     (location.pathname.endsWith("/hab-fiche-001.html") && params.get("registration-preview")==="demo");
   const idKey = demoRegistration ? 'buuurt-media-demo-id' : 'buuurt-media-draft-id';
   let id;
@@ -35,15 +36,15 @@ window.merchantMedia = (() => {
     });
   }
   const pending = new Map();
-  function update(kind,operation) {
-    const task = (pending.get(kind) || Promise.resolve()).catch(() => {}).then(() => access(kind,'readwrite',operation));
+  function update(kind,operation,prepare=()=>{}) {
+    const task = (pending.get(kind) || Promise.resolve()).catch(() => {}).then(prepare).then(() => access(kind,'readwrite',operation));
     pending.set(kind,task);
     return task;
   }
   return {
     settled: () => Promise.all(pending.values()),
     get: kind => access(kind, 'readonly', (store, key) => store.get(key)),
-    set: (kind, image) => update(kind, (store, key) => store.put(image, key)),
+    set: (kind, image, prepare) => update(kind, (store, key) => store.put(image, key),prepare),
     remove: kind => update(kind, (store, key) => store.delete(key))
   };
 })();

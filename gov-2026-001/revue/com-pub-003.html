@@ -110,8 +110,18 @@ section[lang=nl] .arrival .copy.nl,section[lang=en] .arrival .copy.en,section[la
 <button class="photo-choice" type="button" data-use hidden>Use this image</button>
 </section>
 <section class="photo-panel" data-library-panel hidden aria-label="Browse the BUUURT library"><div class="photo-library" data-library-grid></div></section>
-<p class="photo-feedback" data-feedback role="status" hidden></p><p class="advice"><span aria-hidden="true">ⓘ</span>Tip: a clear, bright photo attracts more visits.</p><button class="next" type="button" data-next>Continue →</button></main></div></article><script>
+<p class="photo-feedback" data-feedback role="status" hidden></p><p class="advice"><span aria-hidden="true">ⓘ</span>Tip: a clear, bright photo attracts more visits.</p><button class="next" type="button" data-next>Continue →</button></main></div></article><script src="merchant-activity-catalog.js?v=1"></script><script src="merchant-media.js?v=3"></script><script src="merchant-profile-visuals.js?v=1"></script><script>
 const photoCopy={"fr":{"ai":"Générer une image par IA","note":"Démo avec des visuels préparés. Deux essais par annonce.","theme":"Thème de l’image","themes":["Peinture","Outillage","Quincaillerie"],"go":"Générer","again":"Générer une autre image","use":"Utiliser cette image","formats":["Grand format","Petit format"],"library":"Voir la bibliothèque BUUURT","wait":"Préparation de l’aperçu…","limit":"Deux essais utilisés. Vous pouvez choisir une photo dans la bibliothèque.","error":"Impossible de charger cette photo. Essayez une autre image.","selected":"Image sélectionnée","available":"Image prête à prévisualiser"},"nl":{"ai":"Een afbeelding maken met AI","note":"Demo met voorbereide beelden. Twee pogingen per bericht.","theme":"Thema van de afbeelding","themes":["Verf","Gereedschap","IJzerwaren"],"go":"Genereren","again":"Nog een afbeelding maken","use":"Deze afbeelding gebruiken","formats":["Groot formaat","Klein formaat"],"library":"Bekijk de BUUURT-bibliotheek","wait":"Voorbeeld wordt voorbereid…","limit":"Twee pogingen gebruikt. Kies een foto uit de bibliotheek.","error":"Deze foto kon niet worden geladen. Probeer een andere afbeelding.","selected":"Afbeelding geselecteerd","available":"Afbeelding klaar om te bekijken"},"en":{"ai":"Generate an image with AI","note":"Demo with prepared images. Two attempts per announcement.","theme":"Image theme","themes":["Paint","Tools","Hardware"],"go":"Generate","again":"Generate another image","use":"Use this image","formats":["Large format","Small format"],"library":"Browse the BUUURT library","wait":"Preparing the preview…","limit":"Two attempts used. You can choose a photo from the library.","error":"This photo could not be loaded. Try another image.","selected":"Image selected","available":"Image ready to preview"}};
+const photoParams=new URLSearchParams(location.search);
+const profileKind=["logo","cover"].includes(photoParams.get("profile-media"))?photoParams.get("profile-media"):"";
+const profileDemo=photoParams.get("demo")==="1";
+const profileBasic=profileKind?merchantProfileVisuals.basic(profileDemo):null;
+function profileBack(lang) {
+ const params=new URLSearchParams();
+ if(profileDemo)params.set("demo","1");
+ if(photoParams.get("profile-edit")==="1")params.set("edit","media");
+ return "com-ins-002.html"+(params.size?"?"+params:"")+"#"+lang+"-MER-REG-002";
+}
 const photoAssets=["mer-pub-003-shop.jpg","mer-pub-003-paint.jpg","mer-pub-003-tools.jpg","mer-pub-003-hardware.jpg","mer-pub-003-paint-alt.jpg","mer-pub-003-tools-alt.jpg","mer-pub-003-hardware-alt.jpg"];
 const photoKey="buuurt-merchant-preview-photo";
 const attemptKey="buuurt-merchant-preview-attempts";
@@ -119,19 +129,19 @@ const readSession=key=>{try{return sessionStorage.getItem(key)}catch{return null
 const writeSession=(key,value)=>{try{sessionStorage.setItem(key,value)}catch{}};
 const galleryKey="buuurt-merchant-photo-gallery";
 const galleryCopy={"fr":["Ajouter une ou plusieurs photos","Photos","Couverture","Définir comme couverture","Retirer la photo","Télécharger des images","Cinq photos maximum. Retire une photo pour en ajouter.","Impossible d’enregistrer les photos dans cette session.","Cette photo est déjà ajoutée."],"nl":["Een of meer foto’s toevoegen","Foto’s","Omslagfoto","Instellen als omslagfoto","Foto verwijderen","Afbeeldingen uploaden","Maximaal vijf foto’s. Verwijder een foto om er een toe te voegen.","De foto’s konden niet worden opgeslagen.","Deze foto is al toegevoegd."],"en":["Add one or more photos","Photos","Cover photo","Set as cover photo","Remove photo","Upload images","Five photos maximum. Remove a photo to add another.","Could not save photos in this session.","This photo has already been added."]};
-const defaultPhoto=photoAssets[0];
-const legacyPhoto=readSession(photoKey);
+const defaultPhoto=profileKind?merchantProfileVisuals.defaults(profileBasic)[profileKind]:photoAssets[0];
+const legacyPhoto=profileKind?null:readSession(photoKey);
 let gallery={photos:legacyPhoto?[{src:legacyPhoto,original:legacyPhoto.startsWith("data:image/jpeg;")?legacyPhoto:null}]:[],cover:0,active:0};
 try{
- const saved=JSON.parse(readSession(galleryKey));
+ const saved=profileKind?null:JSON.parse(readSession(galleryKey));
  if(saved&&Array.isArray(saved.photos))gallery=saved;
 }catch{}
 let selectedPhoto=gallery.photos[gallery.active]?.src||defaultPhoto;
 let originalPhoto=gallery.photos[gallery.active]?.original||null;
-let importing=false;
+let importing=Boolean(profileKind);
 let retouchedPhoto=null;
 let photoSelectionVersion=0;
-let attempts=Number(readSession(attemptKey))||0;
+let attempts=profileKind?0:Number(readSession(attemptKey))||0;
 let previousTheme=-1;
 let imagePrompt="";
 const promptErrors={"fr":"Saisis une description de 1 à 12 mots.","nl":"Schrijf een beschrijving van 1 tot 12 woorden.","en":"Enter a description of 1 to 12 words."};
@@ -154,7 +164,7 @@ function renderGallery(){
 }
 
 function saveGallery(next,view){
- try{sessionStorage.setItem(galleryKey,JSON.stringify(next))}
+ try{if(!profileKind)sessionStorage.setItem(galleryKey,JSON.stringify(next))}
  catch{view.notice(7);return false}
  gallery=next;
  renderGallery();
@@ -162,6 +172,7 @@ function saveGallery(next,view){
 }
 
 function addPhotos(entries,view){
+ if(profileKind) return entries.length?saveGallery({photos:[entries.at(-1)],active:0,cover:0},view):false;
  const photos=[...gallery.photos];
  for(const entry of entries){
   if(photos.some(photo=>photo.src===entry.src||(entry.original&&photo.original===entry.original))){
@@ -279,6 +290,25 @@ document.querySelectorAll(".photo-step").forEach(root=>{
  const ai=find("ai"),library=find("library"),aiPanel=find("ai-panel"),libraryPanel=find("library-panel");
  let candidate;
  img.src=selectedPhoto;
+ if(profileKind) {
+  const labels={
+   fr:["Logo du commerce","Photo de couverture","Enregistrer le visuel","Simulation IA avec les visuels génériques BUUURT. Les retouches sont effectuées localement.","Visuel personnalisé","Visuel BUUURT par défaut"],
+   nl:["Bedrijfslogo","Omslagfoto","Afbeelding opslaan","AI-simulatie met generieke BUUURT-beelden. Retouches gebeuren lokaal.","Eigen beeld","Standaardbeeld van BUUURT"],
+   en:["Business logo","Cover photo","Save image","AI simulation uses BUUURT generic images. Retouching runs locally.","Custom image","BUUURT default image"]
+  }[lang];
+  root.querySelector(".buuurt-standard-back").href=profileBack(lang);
+  const title=root.querySelector("h3");
+  if(title) title.textContent=labels[Number(profileKind==="cover")];
+  find("next").textContent=labels[2];
+  const description=document.createElement("p");
+  description.className="photo-feedback";
+  description.textContent=labels[3];
+  aiPanel.prepend(description);
+  root.dataset.profileCustom=labels[4];
+  root.dataset.profileDefault=labels[5];
+  root.querySelectorAll("[data-file]").forEach(input=>input.multiple=false);
+  library.hidden=true;
+ }
  const retouch=find("retouch"),retouchPanel=find("retouch-panel");
  const retouchOptions=[...root.querySelectorAll("[data-retouch-option]")];
  const words=galleryCopy[lang];
@@ -339,17 +369,18 @@ document.querySelectorAll(".photo-step").forEach(root=>{
   control.addEventListener("change",saveFraming);
  });
  find("framing-save").onclick=()=>{
-  if(saveFraming())framingStatus.textContent=framingStatus.dataset.saved;
+  if(!profileKind && saveFraming())framingStatus.textContent=framingStatus.dataset.saved;
  };
 
  function render(){
-  renderFraming();
+  if(profileKind) framing.hidden=true;
+  else renderFraming();
   img.src=selectedPhoto;
   retouch.hidden=!originalPhoto;
   closeRetouch();
   thumbnails.replaceChildren();
   const count=gallery.photos.length;
-  find("photo-count").textContent=words[1]+" · "+count+"/5";
+  find("photo-count").textContent=profileKind?(count?root.dataset.profileCustom:root.dataset.profileDefault):words[1]+" · "+count+"/5";
   cover.hidden=count<2||gallery.active===gallery.cover;
   reset.hidden=count===0;
   root.querySelectorAll("[data-file]").forEach(input=>input.disabled=importing||count>=5);
@@ -416,7 +447,7 @@ document.querySelectorAll(".photo-step").forEach(root=>{
     retouchPixels(version,look==="sharp"?5:1);
     if(look==="bright"||look==="warm")applyRetouchLook(version,look);
     context.putImageData(version,0,0);
-    return canvas.toDataURL("image/jpeg",0.9);
+    return canvas.toDataURL(profileKind==="logo"?"image/png":"image/jpeg",0.9);
    });
    retouchOptions.forEach((button,index)=>button.querySelector("img").src=variants[index]);
    retouchOptions.forEach((button,index)=>button.setAttribute("aria-pressed",String(variants[index]===selectedPhoto)));
@@ -461,7 +492,9 @@ document.querySelectorAll(".photo-step").forEach(root=>{
   }
   prompt.removeAttribute("aria-invalid");
   const index=demoImageIndex(description);
-  const source=photoAssets[1+index+(previousTheme===index?3:0)];
+  const match=profileKind && merchantActivities.search(description,lang)[0];
+  const source=profileKind?merchantProfileVisuals.defaults(match?{category:match.category,activityId:match.id}:profileBasic)[profileKind]:
+    photoAssets[1+index+(previousTheme===index?3:0)];
   pending=true;
   candidate=null;
   result.hidden=true;
@@ -473,7 +506,7 @@ document.querySelectorAll(".photo-step").forEach(root=>{
    pending=false;
    previousTheme=index;
    attempts++;
-   writeSession(attemptKey,String(attempts));
+   if(!profileKind)writeSession(attemptKey,String(attempts));
    candidate=source;
    result.querySelectorAll("img").forEach(image=>image.src=source);
    result.hidden=false;
@@ -490,7 +523,7 @@ document.querySelectorAll(".photo-step").forEach(root=>{
   photo.src=source;
  };
  use.onclick=()=>{if(candidate&&addPhotos([{src:candidate,original:candidate}],view)){toggle(aiPanel);ai.focus()}};
- copy.themes.forEach((label,index)=>{
+ if(!profileKind) copy.themes.forEach((label,index)=>{
   const button=document.createElement("button");
   const thumbnail=document.createElement("img");
   button.type="button";
@@ -502,7 +535,7 @@ document.querySelectorAll(".photo-step").forEach(root=>{
  });
  root.querySelectorAll("[data-file]").forEach(input=>input.onchange=async()=>{
   if(importing)return;
-  const files=[...input.files],room=5-gallery.photos.length;
+  const files=[...input.files],room=profileKind?1:5-gallery.photos.length;
   input.value="";
   if(!files.length)return;
   importing=true;
@@ -518,7 +551,7 @@ document.querySelectorAll(".photo-step").forEach(root=>{
     canvas.width=Math.max(1,Math.round(image.naturalWidth*scale));
     canvas.height=Math.max(1,Math.round(image.naturalHeight*scale));
     canvas.getContext("2d").drawImage(image,0,0,canvas.width,canvas.height);
-    const src=canvas.toDataURL("image/jpeg",0.8);
+    const src=canvas.toDataURL(profileKind==="logo"?"image/png":"image/jpeg",0.8);
     return {src,original:src};
    }finally{URL.revokeObjectURL(url)}
   }));
@@ -535,12 +568,36 @@ document.querySelectorAll(".photo-step").forEach(root=>{
   const cover=gallery.cover===index?0:gallery.cover-(gallery.cover>index?1:0);
   saveGallery({photos,cover,active:Math.max(0,Math.min(index,photos.length-1))},view);
  };
- find("next").onclick=()=>{
+ find("next").onclick=async()=>{
+  if(profileKind) {
+   if (importing || pending) return;
+   importing=true;
+   renderGallery();
+   try {
+    const photo=gallery.photos[gallery.active];
+    if(photo) {
+      await merchantProfileVisuals.set(profileKind,await merchantProfileVisuals.fileFromSource(photo.src));
+    } else await merchantMedia.remove(profileKind);
+    location.assign(profileBack(lang));
+   } catch (error) {
+    console.error(error);
+    importing=false;
+    renderGallery();
+    feedback.hidden=false;
+    feedback.textContent=copy.error;
+   }
+   return;
+  }
   if(importing||!saveFraming()||!saveGallery(gallery,view))return;
-  const lang=root.closest("article").lang;
   const anchor=lang==="fr"?"fr-COM-PUB-APE-001":lang+"-MER-PUB-PRV-001";
   if(new URLSearchParams(location.search).get("edit")==="1"){location.href="creer-offre-preview.html?v=universal-3&resume=1&lang="+lang;return;}
   location.href="com-pub-apercu-001.html?v=universal-3&from=photo"+(new URLSearchParams(location.search).get("from")==="offer"?"&type=offer":"")+"#"+anchor;
  };
 });
+if(profileKind) merchantMedia.get(profileKind).then(async file=>{
+ if(!file)return;
+ const src=URL.createObjectURL(file);
+ await merchantProfileVisuals.decode(src);
+ gallery={photos:[{src,original:src}],cover:0,active:0};
+}).catch(()=>{}).finally(()=>{importing=false;renderGallery();});
 </script><script src="buuurt-theme.js"></script><script src="buuurt-review-tools.js"></script><script src="buuurt-shared-header.js"></script></body></html>

@@ -21,9 +21,7 @@ window.mountMerchantPublicPreview = (root,demo) => {
   data.className="tile";
   identity.after(data);
   for (const [kind,target] of [["cover",cover],["logo",logo]]) {
-    merchantMedia.get(kind).then(file=>{
-      if (!file) return;
-      const src=URL.createObjectURL(file);
+    merchantProfileVisuals.resolve(kind,basic).then(({src})=>{
       if (kind==="cover") target.src=src;
       else {
         const img=document.createElement("img");

@@ -162,17 +162,20 @@ window.merchantRegistration = (() => {
       const screen = link?.closest(".screen");
       if (!screen || event.defaultPrevented || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
       const target = Number(new URL(link.href).pathname.match(/com-ins-00([1-5])\.html$/)?.[1]);
-      if (step === 4 && target === 5) {
-        if (!mark(4)) event.preventDefault();
-        else if (window.merchantConfirmedProfile) merchantConfirmedProfile.confirm(window.merchantRegistration);
-      }
-      if (step !== 2 || !target) return;
+      const confirm = step === 4 && target === 5;
+      if (!confirm && (step !== 2 || !target)) return;
       event.preventDefault();
       if (link.dataset.saving) return;
       link.dataset.saving = "1";
       try {
-        await window.merchantMedia.settled();
-        if (!link.matches(".reg > a.button") || mark(2)) location.assign(link.href);
+        await window.merchantMedia.settled().catch(()=>{});
+        const next = confirm || link.matches(".reg > a.button");
+        if (next && !(await merchantProfileVisuals.validate(merchantProfileVisuals.basic(demo)))) throw Error("visuals");
+        if (confirm) {
+          if (!mark(4)) return;
+          if (window.merchantConfirmedProfile) merchantConfirmedProfile.confirm(window.merchantRegistration);
+        } else if (next && !mark(2)) return;
+        location.assign(link.href);
       } catch {
         let message = screen.querySelector(".registration-media-error");
         if (!message) {
