@@ -1,0 +1,85 @@
+@import url("https://fonts.googleapis.com/css2?family=Outfit&family=Space+Grotesk&family=Bricolage+Grotesque&family=Plus+Jakarta+Sans&family=Sora&family=Manrope&family=Urbanist&family=DM+Sans&family=Rubik&family=Syne&family=Archivo+Black&family=Fraunces&family=Nunito&family=Inter&display=swap");
+
+:root {
+  --buuurt-font: "Inter", system-ui, sans-serif;
+  --buuurt-pink: #FB0153;
+  --buuurt-pink-dark: color-mix(in srgb, var(--buuurt-pink) 65%, black);
+  --buuurt-pink-tint: color-mix(in srgb, var(--buuurt-pink) 7%, white);
+  --buuurt-pink-badge: color-mix(in srgb, var(--buuurt-pink) 12%, white);
+  --buuurt-pink-border: color-mix(in srgb, var(--buuurt-pink) 32%, white);
+}
+html[data-buuurt-font="dm-sans"] { --buuurt-font: "DM Sans", system-ui, sans-serif; }
+html[data-buuurt-font="nunito"] { --buuurt-font: "Nunito", system-ui, sans-serif; }
+body, button, input, select, textarea { font-family: var(--buuurt-font) !important; }
+:where(a, button, input, select, textarea):focus-visible {
+  outline: 2px solid var(--buuurt-pink-dark);
+  outline-offset: 2px;
+}
+.buuurt-font-picker { display:flex; align-items:center; gap:8px; flex-wrap:wrap; max-width:460px; margin:0 auto; padding:8px 14px; background:#f7f5f6; color:#19161b; font-size:12px; }
+.buuurt-font-picker button { color:#19161b; border:1px solid #e1d8dd; border-radius:8px; background:white; padding:4px 8px; font-size:12px; cursor:pointer; }
+.buuurt-font-picker button[aria-pressed="true"] { background:var(--buuurt-pink-tint); border-color:var(--buuurt-pink-dark); font-weight:750; }
+
+/* Shared typography review, all mockups using the theme */
+html[data-buuurt-font="outfit"]{--buuurt-font:"Outfit",system-ui,sans-serif}
+html[data-buuurt-font="space-grotesk"]{--buuurt-font:"Space Grotesk",system-ui,sans-serif}
+html[data-buuurt-font="bricolage-grotesque"]{--buuurt-font:"Bricolage Grotesque",system-ui,sans-serif}
+html[data-buuurt-font="plus-jakarta-sans"]{--buuurt-font:"Plus Jakarta Sans",system-ui,sans-serif}
+html[data-buuurt-font="sora"]{--buuurt-font:"Sora",system-ui,sans-serif}
+html[data-buuurt-font="manrope"]{--buuurt-font:"Manrope",system-ui,sans-serif}
+html[data-buuurt-font="urbanist"]{--buuurt-font:"Urbanist",system-ui,sans-serif}
+html[data-buuurt-font="dm-sans"]{--buuurt-font:"DM Sans",system-ui,sans-serif}
+html[data-buuurt-font="rubik"]{--buuurt-font:"Rubik",system-ui,sans-serif}
+html[data-buuurt-font="syne"]{--buuurt-font:"Syne",system-ui,sans-serif}
+html[data-buuurt-font="archivo-black"]{--buuurt-font:"Archivo Black",system-ui,sans-serif}
+html[data-buuurt-font="fraunces"]{--buuurt-font:"Fraunces",system-ui,sans-serif}
+html[data-buuurt-font="nunito"]{--buuurt-font:"Nunito",system-ui,sans-serif}
+html[data-buuurt-font="inter"]{--buuurt-font:"Inter",system-ui,sans-serif}
+.phone,.phone input,.phone button,.phone textarea,.phone select,.phone label,.phone p,.phone h1,.phone h2,.phone h3{font-family:var(--buuurt-font),system-ui,sans-serif!important}
+
+/* BUUURT GLOBAL RULE: announcement category labels stay inside their own media. */
+.picture{min-width:0;max-width:100%}
+.picture>.tag,.picture>[class*="tag-"],.detail-cover>.tag{box-sizing:border-box;max-width:calc(100% - 14px);width:max-content;min-width:0;white-space:normal;overflow-wrap:break-word;word-break:normal;line-height:1.18;display:inline-flex;align-items:center;gap:4px;flex-wrap:wrap;inset-inline-start:7px;inset-inline-end:auto;top:7px}
+.picture>.tag>span,.detail-cover>.tag>span{min-width:0;max-width:100%;overflow-wrap:anywhere}
+/* Sponsorship status belongs to content, never layered over category badge. */
+.copy>.sponsored{position:static;max-width:100%;overflow-wrap:anywhere}
+
+/* BUUURT CARD LAYOUT V2 — mandatory responsive announcement-card contract.
+   The image goes ABOVE copy on phone-sized cards, not in a narrow side rail.
+   Image retains its crop; badge stays on media and never overlaps sponsored copy.
+   Applied to all .nearby cards in any screen loading this shared stylesheet. */
+.nearby{min-width:0;max-width:100%;overflow:hidden}
+.nearby>.open{display:flex;flex-direction:column;align-items:stretch;gap:0;min-width:0;width:100%;padding:0!important;text-align:left}
+.nearby .picture{position:relative;display:block;flex:none;width:100%;height:auto!important;min-height:0!important;aspect-ratio:16/9;overflow:hidden;background:#eee8ec}
+.nearby .picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center;display:block;border-radius:0!important}
+.nearby .picture>.tag{position:absolute;top:10px;left:10px;right:auto;max-width:calc(100% - 70px);width:max-content;display:inline-flex;align-items:center;flex-wrap:nowrap;gap:5px;white-space:nowrap;overflow-wrap:normal;word-break:normal;font-size:clamp(11px,2.8vw,14px);line-height:1.2;padding:5px 9px;border-radius:999px}
+.nearby .picture>.tag>span{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.nearby .copy{min-width:0;width:100%;padding:12px 14px 8px;overflow-wrap:break-word}
+.nearby .copy>.sponsored{display:inline-block;position:static;margin-bottom:5px;max-width:100%;white-space:normal}
+.nearby .copy>strong,.nearby .copy .post-message{display:block;min-width:0;max-width:100%}
+.nearby .heart{position:absolute;top:10px;right:10px;left:auto;z-index:2}
+.nearby .card-pager{width:100%;max-width:100%;margin:0;padding:0 0 3px;justify-content:center}
+.nearby .shop-posts-link{margin:0 12px 10px auto}
+@media(max-width:340px){.nearby .picture>.tag{font-size:11px;padding:4px 6px;max-width:calc(100% - 64px)}.nearby .copy{padding:10px 12px 7px}}
+
+
+/* Responsive safeguard V3: multilingual category badges must never overflow media.
+   Allow wrapping instead of shrinking text indefinitely or splitting words. */
+.nearby .picture>.tag {
+  max-width:calc(100% - 70px);
+  width:fit-content;
+  min-width:0;
+  white-space:normal;
+  flex-wrap:wrap;
+  overflow-wrap:normal;
+  word-break:normal;
+}
+.nearby .picture>.tag>span {
+  min-width:0;
+  max-width:100%;
+  white-space:normal;
+  overflow-wrap:normal;
+  word-break:normal;
+}
+@media (max-width:360px) {
+  .nearby .picture>.tag { max-width:calc(100% - 62px); }
+}

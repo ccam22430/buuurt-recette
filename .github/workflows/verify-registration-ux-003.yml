@@ -1,0 +1,32 @@
+name: Verify BUUURT-REGISTRATION-UX-003 recipe URL
+on:
+  push:
+    branches: [main]
+    paths: ['registration-ux-003/**', '.github/workflows/verify-registration-ux-003-recipe.yml']
+permissions:
+  contents: read
+jobs:
+  https:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check public HTTPS for this exact fictional recipe
+        shell: bash
+        run: |
+          set -euo pipefail
+          base=https://ccam22430.github.io/buuurt-recette/registration-ux-003
+          expected=$(git show HEAD:registration-ux-003/recipe-version.json)
+          ready=0
+          for attempt in {1..18}; do
+            actual=$(curl --silent --fail --max-time 8 "$base/recipe-version.json?revision=$GITHUB_SHA") || actual=
+            if [[ "$actual" == "$expected" ]]; then ready=1; break; fi
+            sleep 8
+          done
+          test "$ready" = 1
+          for page in index.html revue/com-ins-{001,002,003,004,005}.html revue/merchant-discovery-places-fixture.js revue/merchant-discovery.js revue/merchant-registration-uxi.css revue/merchant-grouped-hours.js revue/merchant-recipe-contact.js revue/data/merchant-visuals/nl-bakery.jpg revue/data/merchant-visuals/nl-cheese.jpg revue/data/merchant-visuals/nl-butcher.jpg revue/merchant-profile-visuals.js; do
+            curl --silent --show-error --fail --max-time 12 "$base/$page" -o /tmp/recipe-response
+            cmp /tmp/recipe-response "registration-ux-003/$page"
+            echo "HTTPS 200, exact bytes: $page"
+          done
+          echo "Verified: $base/"

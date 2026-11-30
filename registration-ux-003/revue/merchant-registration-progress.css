@@ -1,0 +1,43 @@
+.registration-progress {
+  display: grid;
+  grid-template-columns: minmax(0,1fr) auto;
+  align-items: baseline;
+  gap: 0 8px;
+  padding: 7px 15px 0;
+  border-bottom: 1px solid #e5dbe0;
+  font: 700 13px/1.3 Nunito, sans-serif;
+  color: #2c2228;
+}
+.registration-progress p { margin: 0; }
+.registration-progress ol {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: repeat(4,minmax(0,1fr));
+  list-style: none;
+  gap: 5px;
+  margin: 0;
+  padding: 0;
+}
+.registration-progress li > :is(a,span) {
+  display: grid;
+  place-items: center;
+  box-sizing: border-box;
+  min-height: 44px;
+  position: relative;
+  color: #3d333b;
+  text-decoration: none;
+}
+.registration-progress li > :is(a,span)::before {
+  position: absolute;
+  content: "";
+  inset: 4px 0 auto;
+  height: 4px;
+  border-radius: 3px;
+  background: #d9ccd4;
+}
+.registration-progress .is-done > :is(a,span)::before { background: #207346; }
+.registration-progress .is-done > :is(a,span) { color: #135b35; }
+.registration-progress [aria-current="step"] { color: #a30136; text-decoration: underline; text-underline-offset: 3px; }
+.registration-progress :focus-visible { outline: 2px solid #a30136; outline-offset: -2px; }
+.registration-restart { grid-column: 1 / -1; display: grid; align-items: center; min-height: 44px; color: #a30136; }
+.registration-confirm-back { align-self: start; color: #a30136; font-weight: 700; }
