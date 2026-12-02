@@ -268,8 +268,9 @@ function createBikeMap(data, fixture, onChoose) {
               L.DomEvent.stopPropagation(event.originalEvent);
               if (gestureMoved) return;
               let target = layer;
-              if (indicator.getElement().classList.contains("is-selection-point")) {
-                // Resolve overlapping touch targets by the painted point first.
+              let compactInRange = indicator.getElement().classList.contains("is-selection-point");
+              if (enhanced) {
+                // Either marker's hit box can cover the other's painted glyph.
                 const point = map.mouseEventToContainerPoint(event.originalEvent);
                 let distance = Infinity;
                 let glyphHit = false;
@@ -279,7 +280,9 @@ function createBikeMap(data, fixture, onChoose) {
                   const center = map.latLngToContainerPoint(candidate.indicator.getLatLng());
                   if (Math.abs(point.x-center.x) > 12 || Math.abs(point.y-center.y) > 12) return;
                   const separation = point.distanceTo(center);
-                  const radius = icon.classList.contains("is-selection-point")
+                  const compact = icon.classList.contains("is-selection-point");
+                  compactInRange ||= compact;
+                  const radius = compact
                     ? parseFloat(icon.style.getPropertyValue("--selection-point-size")) / 2 : 12;
                   const hit = separation <= radius;
                   if ((hit && !glyphHit) || (hit === glyphHit && separation < distance)) {
@@ -289,7 +292,7 @@ function createBikeMap(data, fixture, onChoose) {
                   }
                 });
               }
-              const choice = target.feature.properties;
+              const choice = (compactInRange ? target : layer).feature.properties;
               onChoose(labels.get(choice.id).polygon.feature,choice.category);
             });
           indicators.addLayer(indicator);
