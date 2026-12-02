@@ -269,18 +269,23 @@ function createBikeMap(data, fixture, onChoose) {
               if (gestureMoved) return;
               let target = layer;
               if (indicator.getElement().classList.contains("is-selection-point")) {
-                // Touch targets can overlap at a wide zoom. Choose the closest visible center.
+                // Resolve overlapping touch targets by the painted point first.
                 const point = map.mouseEventToContainerPoint(event.originalEvent);
                 let distance = Infinity;
+                let glyphHit = false;
                 access.eachLayer(candidate => {
                   const icon = candidate.indicator?.getElement();
                   if (!icon || icon.hidden) return;
                   const center = map.latLngToContainerPoint(candidate.indicator.getLatLng());
                   if (Math.abs(point.x-center.x) > 12 || Math.abs(point.y-center.y) > 12) return;
                   const separation = point.distanceTo(center);
-                  if (separation < distance) {
+                  const radius = icon.classList.contains("is-selection-point")
+                    ? parseFloat(icon.style.getPropertyValue("--selection-point-size")) / 2 : 12;
+                  const hit = separation <= radius;
+                  if ((hit && !glyphHit) || (hit === glyphHit && separation < distance)) {
                     target = candidate;
                     distance = separation;
+                    glyphHit = hit;
                   }
                 });
               }

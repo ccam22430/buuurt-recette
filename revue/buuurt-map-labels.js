@@ -177,9 +177,8 @@ function createMapLabelLayout(map, frame, pin) {
       const candidates = sample(parts,origin,6);
       const placed = overview ? null : find(candidates,[{width:28,height:28}],true);
       if (!placed) {
-        // Only the yellow portion can host a compact selection point.
-        element.hidden = true;
-        if (feature.properties.category === "direct") points.push({element,marker,parts,origin,candidates});
+        // Compact markers still fit their own yellow or orange portion.
+        points.push({element,marker,parts,origin,candidates});
         continue;
       }
       element.classList.remove("is-selection-point");
