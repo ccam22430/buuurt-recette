@@ -255,10 +255,12 @@ function createBikeMap(data, fixture, onChoose) {
       layer.setStyle({fillColor: category === "extended" ? "#ff9f43" : fills[category]});
       layer.getElement().dataset.portion = category;
       layer.getElement().dataset.wijk = id;
-      if (onChoose && category !== "home") {
+      if (onChoose && (category === "direct" || category === "extended")) {
         const position = radiusLabelPoint(layer.feature.geometry);
         if (position) {
-          const indicator = L.marker(position, {icon:L.divIcon({className:"radius-choice",html:enhanced ?
+          // Orange extensions keep their own control without sharing the white fill.
+          const iconClass = enhanced && category === "extended" ? "radius-choice radius-choice-extended" : "radius-choice";
+          const indicator = L.marker(position, {icon:L.divIcon({className:iconClass,html:enhanced ?
             '<svg class="radius-checked-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="#e90049"/><path d="m7.5 12 3 3 6-6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>' :
             "<span>✓</span>",
             iconSize:[24,24],iconAnchor:[12,12]}), keyboard:false})
