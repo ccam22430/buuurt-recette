@@ -255,10 +255,12 @@ function createBikeMap(data, fixture, onChoose) {
       layer.setStyle({fillColor: category === "extended" ? "#ff9f43" : fills[category]});
       layer.getElement().dataset.portion = category;
       layer.getElement().dataset.wijk = id;
-      if (onChoose && category !== "home") {
+      if (onChoose && (category === "direct" || category === "extended")) {
         const position = radiusLabelPoint(layer.feature.geometry);
         if (position) {
-          const indicator = L.marker(position, {icon:L.divIcon({className:"radius-choice",html:enhanced ?
+          // Orange extensions keep their own control without sharing the white fill.
+          const iconClass = enhanced && category === "extended" ? "radius-choice radius-choice-extended" : "radius-choice";
+          const indicator = L.marker(position, {icon:L.divIcon({className:iconClass,html:enhanced ?
             '<svg class="radius-checked-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="12" fill="#e90049"/><path d="m7.5 12 3 3 6-6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>' :
             "<span>✓</span>",
             iconSize:[24,24],iconAnchor:[12,12]}), keyboard:false})
@@ -266,23 +268,31 @@ function createBikeMap(data, fixture, onChoose) {
               L.DomEvent.stopPropagation(event.originalEvent);
               if (gestureMoved) return;
               let target = layer;
-              if (indicator.getElement().classList.contains("is-selection-point")) {
-                // Touch targets can overlap at a wide zoom. Choose the closest visible center.
+              let compactInRange = indicator.getElement().classList.contains("is-selection-point");
+              if (enhanced) {
+                // Either marker's hit box can cover the other's painted glyph.
                 const point = map.mouseEventToContainerPoint(event.originalEvent);
                 let distance = Infinity;
+                let glyphHit = false;
                 access.eachLayer(candidate => {
                   const icon = candidate.indicator?.getElement();
                   if (!icon || icon.hidden) return;
                   const center = map.latLngToContainerPoint(candidate.indicator.getLatLng());
                   if (Math.abs(point.x-center.x) > 12 || Math.abs(point.y-center.y) > 12) return;
                   const separation = point.distanceTo(center);
-                  if (separation < distance) {
+                  const compact = icon.classList.contains("is-selection-point");
+                  compactInRange ||= compact;
+                  const radius = compact
+                    ? parseFloat(icon.style.getPropertyValue("--selection-point-size")) / 2 : 12;
+                  const hit = separation <= radius;
+                  if ((hit && !glyphHit) || (hit === glyphHit && separation < distance)) {
                     target = candidate;
                     distance = separation;
+                    glyphHit = hit;
                   }
                 });
               }
-              const choice = target.feature.properties;
+              const choice = (compactInRange ? target : layer).feature.properties;
               onChoose(labels.get(choice.id).polygon.feature,choice.category);
             });
           indicators.addLayer(indicator);
@@ -369,6 +379,7 @@ function createBikeMap(data, fixture, onChoose) {
     updateDetail();
   }
 
+  let zooming = false;
   const requestLayout = (() => {
     let pending;
     return () => {
@@ -376,7 +387,9 @@ function createBikeMap(data, fixture, onChoose) {
       if (pending) return;
       pending = requestAnimationFrame(() => {
         pending = null;
+        if (zooming) return;
         placeLabels();
+        frame.classList.remove("selection-points-zooming");
       });
     };
   })();
@@ -412,7 +425,7 @@ function createBikeMap(data, fixture, onChoose) {
         priority.set(id,Math.min(priority.get(id) ?? 3,rank));
         if (layer.indicator) {
           circles.push({feature:layer.feature,marker:layer.indicator,anchor:layer.indicatorAnchor,
-            territory:labels.get(id).feature.geometry,rank,selected:layer.getElement().dataset.selected === "true"});
+            rank,selected:layer.getElement().dataset.selected === "true"});
         }
       });
       const areaRank = new Map();
@@ -526,7 +539,14 @@ function createBikeMap(data, fixture, onChoose) {
     if (event.key === "Escape" && !document.querySelector("dialog[open]") && frame.classList.contains("is-expanded")) fullscreen();
   });
   map.on("moveend resize", requestLayout);
-  map.on("zoomend", updateDetail);
+  if (enhanced) map.on("zoomstart", () => {
+    zooming = true;
+    frame.classList.add("selection-points-zooming");
+  });
+  map.on("zoomend", () => {
+    zooming = false;
+    updateDetail();
+  });
   if (onChoose && new URL(location.href).pathname.endsWith("/com-pub-spon-003.html")) loadContext().catch(() => {});
   new ResizeObserver(() => map.invalidateSize()).observe(map.getContainer());
   document.fonts.ready.then(requestLayout);

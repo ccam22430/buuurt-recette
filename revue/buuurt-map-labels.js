@@ -114,9 +114,11 @@ function createMapLabelLayout(map, frame, pin) {
       return candidates.sort((a,b)=>a.point.distanceTo(anchor)-b.point.distanceTo(anchor));
     }
 
-    function find(candidates, options) {
+    function find(candidates, options, roundCenter = false) {
       for (const option of options) {
-        for (const {point,part} of candidates) {
+        for (const {point: candidate,part} of candidates) {
+          // Leaflet rounds the projected icon center to a whole pixel.
+          const point = roundCenter ? candidate.round() : candidate;
           const rect = {left:point.x-option.width/2,right:point.x+option.width/2,
             top:point.y-option.height/2,bottom:point.y+option.height/2};
           if (rect.left < 2 || rect.top < 2 || rect.right > screen.x-2 || rect.bottom > screen.y-2 ||
@@ -168,14 +170,15 @@ function createMapLabelLayout(map, frame, pin) {
       marker.setLatLng(map.containerPointToLatLng(placed.point));
     }
     const points = [];
-    for (const {feature, marker, anchor, territory} of circles) {
+    for (const {feature, marker, anchor} of circles) {
       const element = marker.getElement();
       const parts = mapLabelFootprint(map,feature.geometry);
       const origin = map.latLngToContainerPoint(anchor);
       const candidates = sample(parts,origin,6);
-      const placed = overview ? null : find(candidates,[{width:28,height:28}]);
+      const placed = overview ? null : find(candidates,[{width:28,height:28}],true);
       if (!placed) {
-        points.push({element,marker,parts,origin,candidates,territory});
+        // Compact markers still fit their own yellow or orange portion.
+        points.push({element,marker,parts,origin,candidates});
         continue;
       }
       element.classList.remove("is-selection-point");
@@ -190,9 +193,8 @@ function createMapLabelLayout(map, frame, pin) {
     const diameter = Math.min(12, 6 + Math.max(0,map.getZoom()-map.getMinZoom())*1.5);
     const sizes = diameter > 6 ? [diameter, 6] : [6];
     const options = sizes.map(size => ({size,width:size+2,height:size+2}));
-    for (const {element,marker,parts,origin,candidates,territory} of points) {
-      const placed = find(candidates,options) || find(sample(parts,origin,2),options) ||
-        find(sample(mapLabelFootprint(map,territory),origin,2),options);
+    for (const {element,marker,parts,origin,candidates} of points) {
+      const placed = find(candidates,options,true) || find(sample(parts,origin,2),options,true);
       element.hidden = !placed;
       if (!placed) continue;
       occupied.push(placed.rect);
