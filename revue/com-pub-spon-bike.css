@@ -75,6 +75,9 @@ body [data-band="extended"] { --band: #ff9f43; }
 }
 .map-label-layout .radius-choice { box-sizing: border-box; }
 
+/* The glyph stays the same pixel size while Leaflet scales the territory. */
+.selection-points-zooming .radius-choice.is-selection-point { visibility: hidden; }
+
 .map-label-layout .radius-choice.is-selection-point {
   border-color: transparent;
   background: transparent;

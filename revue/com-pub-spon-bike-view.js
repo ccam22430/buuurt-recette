@@ -369,6 +369,7 @@ function createBikeMap(data, fixture, onChoose) {
     updateDetail();
   }
 
+  let zooming = false;
   const requestLayout = (() => {
     let pending;
     return () => {
@@ -376,7 +377,9 @@ function createBikeMap(data, fixture, onChoose) {
       if (pending) return;
       pending = requestAnimationFrame(() => {
         pending = null;
+        if (zooming) return;
         placeLabels();
+        frame.classList.remove("selection-points-zooming");
       });
     };
   })();
@@ -412,7 +415,7 @@ function createBikeMap(data, fixture, onChoose) {
         priority.set(id,Math.min(priority.get(id) ?? 3,rank));
         if (layer.indicator) {
           circles.push({feature:layer.feature,marker:layer.indicator,anchor:layer.indicatorAnchor,
-            territory:labels.get(id).feature.geometry,rank,selected:layer.getElement().dataset.selected === "true"});
+            rank,selected:layer.getElement().dataset.selected === "true"});
         }
       });
       const areaRank = new Map();
@@ -526,7 +529,14 @@ function createBikeMap(data, fixture, onChoose) {
     if (event.key === "Escape" && !document.querySelector("dialog[open]") && frame.classList.contains("is-expanded")) fullscreen();
   });
   map.on("moveend resize", requestLayout);
-  map.on("zoomend", updateDetail);
+  if (enhanced) map.on("zoomstart", () => {
+    zooming = true;
+    frame.classList.add("selection-points-zooming");
+  });
+  map.on("zoomend", () => {
+    zooming = false;
+    updateDetail();
+  });
   if (onChoose && new URL(location.href).pathname.endsWith("/com-pub-spon-003.html")) loadContext().catch(() => {});
   new ResizeObserver(() => map.invalidateSize()).observe(map.getContainer());
   document.fonts.ready.then(requestLayout);
