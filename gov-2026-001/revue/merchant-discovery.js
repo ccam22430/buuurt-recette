@@ -1,0 +1,166 @@
+"use strict";
+
+window.mountMerchantDiscovery = ({views, state, saved, refresh, activityFields, updateGeography}) => {
+  const copy = {
+    nl: ["Vind uw winkel", "Naam van de winkel", "Zoeken", "Handmatig invullen", "Demonstratie met fictieve winkels. Probeer Café Juliette of Bakkerij De Korenaar.", "We zoeken uw winkel…", "Geen resultaten. Probeer een andere naam of vul uw gegevens handmatig in.", "Zoeken tijdelijk niet beschikbaar. Probeer opnieuw of vul uw gegevens handmatig in.", "Welke winkel is van u? Filter zo nodig op plaats of straat.", "Plaats of straat", "Bevestigen", "Controleer de voorgestelde gegevens"],
+    en: ["Find your shop", "Shop name", "Search", "Enter details manually", "Demo with fictional shops. Try Café Juliette or Bakkerij De Korenaar.", "Searching for your shop…", "No results. Try another name or enter your details manually.", "Search is temporarily unavailable. Try again or enter your details manually.", "Which shop is yours? Filter by city or street if needed.", "City or street", "Confirm", "Review the suggested details"],
+    fr: ["Trouvez votre commerce", "Nom du commerce", "Rechercher", "Saisir les informations manuellement", "Démonstration avec des commerces fictifs. Essayez Café Juliette ou Bakkerij De Korenaar.", "Nous recherchons votre commerce…", "Aucun résultat. Essayez un autre nom ou saisissez les informations manuellement.", "La recherche est temporairement indisponible. Réessayez ou saisissez les informations manuellement.", "Quel est votre commerce ? Filtrez par ville ou rue si besoin.", "Ville ou rue", "Confirmer", "Vérifiez les informations proposées"]
+  };
+  const normalize = value => merchantActivities.normalize(value).replace(/[^\p{L}\p{N}]+/gu, " ").trim();
+  function closeMatch(query, name) {
+    if (name.includes(query)) return true;
+    if (query.length < 5) return false;
+    return [...query].some((_, index) =>
+      name.includes(query.slice(0, index) + query.slice(index + 1))
+    ) || [...name].some((_, index) =>
+      (name.slice(0, index) + name.slice(index + 1)).includes(query)
+    );
+  }
+  async function find(query, signal) {
+    const response = await fetch("data/merchant-discovery-demo.json", {signal});
+    if (!response.ok) throw new Error("Merchant demo data unavailable");
+    const fixtures = await response.json();
+    return fixtures.filter(shop => closeMatch(normalize(query), normalize(shop.name)));
+  }
+
+  if (new URLSearchParams(location.search).has("edit") || saved.discoveryStarted || state.name || state.market || state.street || state.activityQuery || state.activityId) return;
+  let query = "";
+  let detail = "";
+  let results = [];
+  let phase = "";
+  let request = 0;
+  let pending;
+  const controls = [];
+
+  function node(tag, parent, text = "") {
+    const element = document.createElement(tag);
+    element.textContent = text;
+    parent.append(element);
+    return element;
+  }
+
+  function reveal(shop) {
+    request++;
+    pending?.abort();
+    saved.discoveryStarted = true;
+    state.name = shop?.name || query.trim();
+    if (shop) {
+      const fields = {};
+      for (const key of ["name", "street", "number", "postcode", "city"]) {
+        if (!shop[key]) continue;
+        state[key] = fields[key] = shop[key];
+      }
+      const activity = merchantActivities.activities.find(item => item.id === shop.activity);
+      if (activity) {
+        merchantActivities.apply(state, activity);
+        fields.activityId = activity.id;
+      }
+      saved.discovery = {source:"fixture", id:shop.id, retrievedAt:new Date().toISOString(), status:"confirmed", fields};
+      updateGeography();
+    }
+    for (const {form, editor, heading, words} of controls) {
+      form.remove();
+      editor.hidden = false;
+      if (shop) heading.textContent = words[11];
+    }
+    activityFields.forEach(sync => sync());
+    refresh();
+    const active = views.find(view => view.getClientRects().length);
+    active?.querySelector('[data-key="name"]').focus();
+  }
+
+  function render() {
+    for (const {words, input, filter, status, list, submit} of controls) {
+      if (input.value !== query) input.value = query;
+      if (filter.value !== detail) filter.value = detail;
+      filter.parentElement.hidden = results.length < 2;
+      status.textContent = ({
+        loading:words[5], empty:words[6], failed:words[7],
+        results:results.length > 1 ? words[8] : words[10]
+      })[phase] || "";
+      submit.disabled = phase === "loading";
+      list.replaceChildren();
+      const matching = results.filter(shop => normalize([shop.city, shop.street].filter(Boolean).join(" ")).includes(normalize(detail)));
+      if (results.length && !matching.length) status.textContent = words[6];
+      for (const shop of matching) {
+        const button = node("button", list, [shop.name, shop.street, shop.number, shop.city].filter(Boolean).join(" · "));
+        button.type = "button";
+        button.setAttribute("aria-label", words[10] + " · " + button.textContent);
+        button.onclick = () => reveal(shop);
+      }
+    }
+  }
+
+  for (const view of views) {
+    const words = copy[view.lang];
+    const panel = view.querySelector(".reg");
+    const heading = panel.querySelector("h2");
+    const editor = document.createElement("div");
+    editor.className = "merchant-discovery-editor";
+    while (heading.nextSibling) editor.append(heading.nextSibling);
+    panel.append(editor);
+    editor.hidden = true;
+    const form = document.createElement("form");
+    form.className = "merchant-discovery";
+    form.dataset.discovery = "";
+    heading.insertAdjacentElement("afterend", form);
+    node("h2", form, words[0]);
+    node("p", form, words[4]);
+    const input = node("input", node("label", form, words[1]));
+    input.required = true;
+    input.minLength = 2;
+    input.maxLength = 120;
+    input.autocomplete = "off";
+    const submit = node("button", form, words[2]);
+    submit.className = "button";
+    const manual = node("button", form, words[3]);
+    manual.type = "button";
+    manual.className = "merchant-discovery-manual";
+    manual.onclick = () => reveal();
+    const status = node("p", form);
+    status.setAttribute("role", "status");
+    const filter = node("input", node("label", form, words[9]));
+    filter.autocomplete = "off";
+    const list = node("div", form);
+    list.className = "category-matches";
+    controls.push({form, editor, heading, words, input, filter, status, list, submit});
+    input.oninput = () => {
+      query = input.value;
+      request++;
+      pending?.abort();
+      phase = "";
+      detail = "";
+      results = [];
+      render();
+    };
+    filter.oninput = () => {
+      detail = filter.value;
+      render();
+    };
+    form.onsubmit = async event => {
+      event.preventDefault();
+      if (normalize(query).length < 2 || phase === "loading") return;
+      const current = ++request;
+      phase = "loading";
+      results = [];
+      detail = "";
+      render();
+      const controller = new AbortController();
+      pending = controller;
+      const timeout = setTimeout(() => controller.abort(), 6000);
+      try {
+        const found = await find(query, controller.signal);
+        if (current !== request) return;
+        results = found;
+        phase = results.length ? "results" : "empty";
+      } catch {
+        if (current !== request) return;
+        phase = "failed";
+      } finally {
+        clearTimeout(timeout);
+        if (current === request) render();
+      }
+    };
+  }
+  render();
+};

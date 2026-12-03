@@ -1,7 +1,10 @@
 {
   "review": "GOV-2026-001",
-  "sourceCommit": "29b6bb95dec12c594d99e3b704c9840dc75b2eb0",
-  "entry": "revue/com-ins-001.html#fr-MER-REG-001",
-  "report": "https://github.com/ccam22430/buuurt-maquettes/tree/29b6bb95dec12c594d99e3b704c9840dc75b2eb0/diagnostics/merchant-profile-visuals",
-  "sponsorBaseline": "1cf1cae11e0e2c9bd9c2a5047e574133d97acdd2"
+  "sourceCommit": "bb186c3dd265032cf4183593bc885bf7d94736bd",
+  "entry": "revue/com-ins-001.html?v=bb186c3#fr-MER-REG-001",
+  "report": "https://github.com/ccam22430/buuurt-maquettes/tree/p0/2026-1130-smart-registration/diagnostics/p0-2026-1130",
+  "sponsorBaseline": "1cf1cae11e0e2c9bd9c2a5047e574133d97acdd2",
+  "baselineSourceCommit": "29b6bb95dec12c594d99e3b704c9840dc75b2eb0",
+  "candidate": "P0-2026-1130",
+  "merchantDiscovery": "simulation"
 }
