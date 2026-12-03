@@ -1,0 +1,80 @@
+[
+  {
+    "lang": "nl",
+    "kind": "profile",
+    "rect": {
+      "x": 37,
+      "y": 146.5,
+      "width": 316,
+      "height": 44
+    },
+    "hash": "#merchant/m1",
+    "h1": "Atelier Van der Linden",
+    "popupOpen": false
+  },
+  {
+    "lang": "nl",
+    "kind": "announcement8",
+    "rect": {
+      "x": 53,
+      "y": 418.46875,
+      "width": 284,
+      "height": 44
+    },
+    "hash": "#detail/m1-p8",
+    "h1": "Ontmoet de makers uit de buurt",
+    "popupOpen": false
+  },
+  {
+    "lang": "nl",
+    "kind": "campaign0",
+    "rect": {
+      "x": 37,
+      "y": 638.34375,
+      "width": 316,
+      "height": 44
+    },
+    "hash": "#campaign",
+    "h1": "Uitleg van de optionele campagne",
+    "popupOpen": false
+  },
+  {
+    "lang": "en",
+    "kind": "profile",
+    "rect": {
+      "x": 37,
+      "y": 136.75,
+      "width": 316,
+      "height": 44
+    },
+    "hash": "#merchant/m1",
+    "h1": "Atelier Van der Linden",
+    "popupOpen": false
+  },
+  {
+    "lang": "en",
+    "kind": "announcement8",
+    "rect": {
+      "x": 53,
+      "y": 386.75,
+      "width": 284,
+      "height": 44
+    },
+    "hash": "#detail/m1-p8",
+    "h1": "Meet the neighbourhood makers",
+    "popupOpen": false
+  },
+  {
+    "lang": "en",
+    "kind": "campaign0",
+    "rect": {
+      "x": 37,
+      "y": 661.296875,
+      "width": 316,
+      "height": 44
+    },
+    "hash": "#campaign",
+    "h1": "Optional campaign explained",
+    "popupOpen": false
+  }
+]

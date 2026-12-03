@@ -1,0 +1,17 @@
+{
+  "at": "2026-12-03T14:19:56.316079+00:00",
+  "phase": "before_confrontation",
+  "method": "Actual native collaboration contexts fork_turns=none; same host; procedural independence, not OS isolation",
+  "reports": {
+    "uxi": {
+      "sha256": "f3ae8f1ffc568194dc9490ef8dece0513079f87d3214297bf5b2c563c20052a5",
+      "bytes": 25291,
+      "task": "/root/uxi"
+    },
+    "stratos": {
+      "sha256": "52ce595b899a1f84ca96d59522587a50c45d416eec7ba478597816bfd1a577b5",
+      "bytes": 21176,
+      "task": "/root/stratos"
+    }
+  }
+}

@@ -1,0 +1,8 @@
+import {createServer} from 'node:http';
+import {readFile,stat} from 'node:fs/promises';
+import {fileURLToPath,pathToFileURL} from 'node:url';
+import {resolve,extname,sep} from 'node:path';
+const root=resolve(fileURLToPath(new URL('.',import.meta.url)));
+const types={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.jpg':'image/jpeg','.woff2':'font/woff2','.json':'application/json; charset=utf-8','.txt':'text/plain; charset=utf-8'};
+export async function startServer(port=Number(process.env.PORT)||0){const server=createServer(async(req,res)=>{try{const url=new URL(req.url,'http://127.0.0.1');const name=decodeURIComponent(url.pathname);let path=resolve(root,'.'+name);if(path!==root&&!path.startsWith(root+sep)){res.writeHead(403);res.end('Forbidden');return}if((await stat(path)).isDirectory())path=resolve(path,'index.html');const body=await readFile(path);res.writeHead(200,{'Content-Type':types[extname(path)]||'application/octet-stream','Cache-Control':'no-store','Content-Security-Policy':"default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'none'; frame-src 'self'; object-src 'none'; base-uri 'none'"});res.end(req.method==='HEAD'?undefined:body)}catch{res.writeHead(404);res.end('Not found')}});await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(port,'127.0.0.1',resolve)});return {server,origin:`http://127.0.0.1:${server.address().port}`};}
+if(process.argv[1]&&pathToFileURL(resolve(process.argv[1])).href===import.meta.url){const {origin}=await startServer();console.log(origin);}

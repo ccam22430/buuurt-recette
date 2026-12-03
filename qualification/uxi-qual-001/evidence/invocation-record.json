@@ -1,0 +1,39 @@
+{
+  "mission": "UXI-QUAL-001",
+  "sourceRepository": "ccam22430/buuurt-recette",
+  "citedCandidate": "bc831ea7e0a1242da8a7cf3c7fe077869f84a50b",
+  "observedReference": "bc3969e133c8e5c31b33a924ed10ba8eb9d0cdc8",
+  "localBranch": "sandbox/uxi-qual-001-codex-20261203",
+  "contexts": [
+    {
+      "name": "/root/uxi",
+      "actualCreation": "native collaboration.spawn_agent",
+      "history": "fork_turns=none",
+      "roleSource": "UXI registry blob39e2197bebb9dbb5d15db841c5946fadfd251f34"
+    },
+    {
+      "name": "/root/stratos",
+      "actualCreation": "native collaboration.spawn_agent",
+      "history": "fork_turns=none",
+      "roleSource": "CIO current mandate and official charter; dedicated registry file not found"
+    },
+    {
+      "name": "/root/baseline_qa",
+      "actualCreation": "native collaboration.spawn_agent",
+      "role": "separate actual browser QA"
+    },
+    {
+      "name": "/root/prototype_builder",
+      "actualCreation": "native collaboration.spawn_agent",
+      "role": "isolated prototype producer"
+    }
+  ],
+  "securityBoundary": "same host/inherited tools; conversational and procedural separation only",
+  "independentReportSeal": "evidence/independent-analysis-seal.json",
+  "noNewProviderOrAccount": true,
+  "additionalFinancialCommitment": "none",
+  "existingPlanMetering": "not exposed; not measured",
+  "permanentAgentQualification": "not demonstrated",
+  "VERITASExistingConversation": "not accessed/not invoked",
+  "sourceStatus": ""
+}

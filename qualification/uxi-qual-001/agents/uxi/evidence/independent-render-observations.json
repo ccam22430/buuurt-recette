@@ -1,0 +1,116 @@
+[
+  {
+    "lang": "nl",
+    "popup": "×\nDoe-het-zelf\n\nOntdek de berichten van winkels om je heen.",
+    "popupLinks": 0,
+    "cards": [
+      {
+        "text": "Aanbieding\nDoe-het-zelf\n€25 korting\n\nvanaf €100 besteding\n\nBekijk aanbieding →\nJan Evertsenstraat\nDe Baarsjes\n· Amsterdam\n0 m\n+ Volgen\nBekijk alle berichten",
+        "rect": {
+          "w": 362,
+          "h": 412.4375
+        },
+        "imgRatio": 1
+      },
+      {
+        "text": "Evenement\nDoe-het-zelf\nGereedschapsdemo\n\nKom zaterdag langs\n\nBekijk evenement →\nJan Evertsenstraat\nDe Baarsjes\n· Amsterdam\n0 m\n+ Volgen\nBekijk alle berichten",
+        "rect": {
+          "w": 362,
+          "h": 412.4375
+        },
+        "imgRatio": 1
+      },
+      {
+        "text": "Ontdek\nDoe-het-zelf\nNieuwe verfcollectie\n\nOntdek de nieuwe kleuren\n\nBekijk ontdekking →\nJan Evertsenstraat\nDe Baarsjes\n· Amsterdam\n0 m\n+ Volgen\nBekijk alle berichten",
+        "rect": {
+          "w": 362,
+          "h": 412.4375
+        },
+        "imgRatio": 1
+      },
+      {
+        "text": "Aanbieding\nBakery De Pijp\nOntbijt bij de bakker\n\n−20%op alle desserts\n\nBekijk aanbieding →\nEerste van der Helststraat\nDe Pijp\n· Amsterdam\n450 m\n+ Volgen\nGesponsord\nBekijk alle berichten",
+        "rect": {
+          "w": 362,
+          "h": 412.4375
+        },
+        "imgRatio": 1
+      },
+      {
+        "text": "Evenement\nFietsen De Pijp\nFietsenwerkplaats\nGratis demonstratie\n\nDeze zaterdag\n\nBekijk evenement →\nFerdinand Bolstraat\nDe Pijp\n· Amsterdam\n650 m\n+ Volgen\nBekijk alle berichten",
+        "rect": {
+          "w": 362,
+          "h": 412.4375
+        },
+        "imgRatio": 1
+      },
+      {
+        "text": "Ontdek\nVintage by Sanne\nHerfstcollectie\n\nOntdek de nieuwe vintagestukken\n\nBekijk ontdekking →\nGerard Doustraat\nDe Pijp\n· Amsterdam\n850 m\n+ Volgen\nBekijk alle berichten",
+        "rect": {
+          "w": 362,
+          "h": 412.4375
+        },
+        "imgRatio": 1
+      }
+    ],
+    "bodyWidth": 390,
+    "viewport": 390
+  },
+  {
+    "lang": "en",
+    "popup": "×\nDoe-het-zelf\n\nDiscover posts from local businesses around you.",
+    "popupLinks": 0,
+    "cards": [
+      {
+        "text": "Offer\nDoe-het-zelf\n€25 off\n\non purchases of €100 or more\n\nView offer →\nJan Evertsenstraat\nDe Baarsjes\n· Amsterdam\n0 m\n+ Follow\nView all posts",
+        "rect": {
+          "w": 362,
+          "h": 412.4375
+        },
+        "imgRatio": 1
+      },
+      {
+        "text": "Event\nDoe-het-zelf\nTool demonstration\n\nVisit us on Saturday\n\nView event →\nJan Evertsenstraat\nDe Baarsjes\n· Amsterdam\n0 m\n+ Follow\nView all posts",
+        "rect": {
+          "w": 362,
+          "h": 412.4375
+        },
+        "imgRatio": 1
+      },
+      {
+        "text": "Discover\nDoe-het-zelf\nNew paint collection\n\nDiscover the new colors\n\nView discovery →\nJan Evertsenstraat\nDe Baarsjes\n· Amsterdam\n0 m\n+ Follow\nView all posts",
+        "rect": {
+          "w": 362,
+          "h": 412.4375
+        },
+        "imgRatio": 1
+      },
+      {
+        "text": "Offer\nBakery De Pijp\nBakery breakfast\n\n−20%off all desserts\n\nView offer →\nEerste van der Helststraat\nDe Pijp\n· Amsterdam\n450 m\n+ Follow\nSponsored\nView all posts",
+        "rect": {
+          "w": 362,
+          "h": 412.4375
+        },
+        "imgRatio": 1
+      },
+      {
+        "text": "Event\nFietsen De Pijp\nBicycle workshop\nFree demonstration\n\nThis Saturday\n\nView event →\nFerdinand Bolstraat\nDe Pijp\n· Amsterdam\n650 m\n+ Follow\nView all posts",
+        "rect": {
+          "w": 362,
+          "h": 412.4375
+        },
+        "imgRatio": 1
+      },
+      {
+        "text": "Discover\nVintage by Sanne\nAutumn collection\n\nExplore the new vintage pieces\n\nView discovery →\nGerard Doustraat\nDe Pijp\n· Amsterdam\n850 m\n+ Follow\nView all posts",
+        "rect": {
+          "w": 362,
+          "h": 412.4375
+        },
+        "imgRatio": 1
+      }
+    ],
+    "bodyWidth": 390,
+    "viewport": 390
+  }
+]

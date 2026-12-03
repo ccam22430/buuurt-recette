@@ -1,0 +1,177 @@
+{
+  "mission": "UXI-QUAL-001",
+  "reviewer": "STRATOS mission reviewer, native spawned conversation",
+  "status": "independent report sealed before confrontation; recommendations unapproved; criteria proposed",
+  "source_head": "bc3969e133c8e5c31b33a924ed10ba8eb9d0cdc8",
+  "baseline_qa": {
+    "provenance": "parent reported actual results, raw logs not reviewed by STRATOS",
+    "pass": 62,
+    "fail": 4,
+    "blocked": 4,
+    "source_clean": true,
+    "qualification": "partial; demo auth only"
+  },
+  "criteria": [
+    {
+      "id": "AUTH-01",
+      "lens": "governance",
+      "criterion": "Prototype remains isolated, explicitly fictional and unapproved; no source/production edits, costs, publication, game engine or participation.",
+      "verification": "Read artifact labels and change scope.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "POP-01",
+      "lens": "functional",
+      "criterion": "Exactly one welcome per storefront entry; voluntary close always operable; no timer, forced signup, campaign opt-in or nested promotion.",
+      "verification": "390x844 NL/EN close, Escape, scrolling, reload, detail/auth return; absence of timer.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "POP-02",
+      "lens": "routes",
+      "criterion": "Merchant identity opens the correct profile; selected announcement and typed CTA open its exact detail; campaign action opens distinct explanatory page; cross returns feed.",
+      "verification": "Assert merchant/post IDs and four distinct destinations, then Back.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "POP-03",
+      "lens": "data",
+      "criterion": "0/1/3/10 active posts and module absent/present render honestly in every comparison; zero posts does not fabricate a promotion.",
+      "verification": "Parameterize all count/module combinations in NL/EN.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "POP-04",
+      "lens": "comparison",
+      "criterion": "Vertical list, horizontal announcement carousel, single priority and independent title-index alternative share content and selection rules.",
+      "verification": "Compare fixture IDs, metadata, translations and route targets.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "POP-05",
+      "lens": "control",
+      "criterion": "Announcement carousel changes full announcement and destination; no photo-only substitution, dots-only control or automatic advance.",
+      "verification": "Check full content after next/previous, keyboard and touch.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "FEED-01",
+      "lens": "data",
+      "criterion": "Resolve one effective valid priority/default representative per merchant, distinct from merchant rank; do not dump all shop posts into universal feed.",
+      "verification": "Fixture with 3/10 posts per merchant; assert effective representative and no unintended duplicates.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "FEED-02",
+      "lens": "data",
+      "criterion": "Scheduled priority/default validity is honored; no eligible representative means absent from announcement feed, while profile/search remain accessible.",
+      "verification": "Expiry, disabled default, schedule transition and zero-active cases; unresolved fallback specified explicitly.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "FEED-03",
+      "lens": "layout",
+      "criterion": "Every card in a variant has equal actual outer width/height, including scanned, sponsored, missing image and long/cross-territory content.",
+      "verification": "Measure DOM bounding boxes for each NL/EN stress fixture at 390x844; inspect clipping and essential facts.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "FEED-04",
+      "lens": "ranking",
+      "criterion": "Scanned merchant effective priority appears first by ranking with same treatment and size; restored filters do not suppress required initial QR priority.",
+      "verification": "Scan merchants with previous filter/sort/history state; compare IDs and styles.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "FEED-05",
+      "lens": "comparison",
+      "criterion": "Top photo, side photo, immersive, information-first and supporting-thumbnail challenger use same dataset, order, disclosure and facts.",
+      "verification": "Fixture digest and semantic comparison, then evaluate hierarchy separately.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "COMMERCE-01",
+      "lens": "clarity",
+      "criterion": "Price and qualifying condition are together; event date is accurate; permanent news has no invented expiry; reliable distance states its reference.",
+      "verification": "Offer/event/news, missing price/date/location/distance fixtures; factual reading task.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "SPON-01",
+      "lens": "disclosure",
+      "criterion": "Sponsored status is visible on the card; outside-territory sponsored card also exposes real locality and outside-current-territory status before opening.",
+      "verification": "Inspect labels at default text size, long NL, missing distance; participant factual question.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "SPON-02",
+      "lens": "governance",
+      "criterion": "No insertion-frequency, billing, eligibility or pricing rule is derived from illustrative positions 2 and 5.",
+      "verification": "Inspect prototype logic and explanatory copy.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "REG-01",
+      "lens": "regression",
+      "criterion": "Preserve approved category filters, sort, favorites, follow, authentication return, navigation, QR checkout and loyalty.",
+      "verification": "Run existing regression contract; explicitly separate demo and real authentication results.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "A11Y-01",
+      "lens": "accessibility",
+      "criterion": "Visible focus, logical order, operable close/navigation/selection, appropriate dialog focus/return, no covered controls at mobile viewport/zoom.",
+      "verification": "Keyboard, focus trace, screen reader and mobile viewport/safe-area review; target 44x44px controls.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "A11Y-02",
+      "lens": "accessibility",
+      "criterion": "Essential text and controls meet target WCAG AA contrast; missing/cropped images never remove essential offer facts.",
+      "verification": "Measured contrast incl. immersive image cases; square/portrait/16:9/missing assets and zoom.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "EXT-01",
+      "lens": "extension",
+      "criterion": "Module appears only with merchant agreement and active eligible scope; absence/error/revocation preserves core announcement and close.",
+      "verification": "global/collective/individual, denied/revoked consent, dates/timezone, missing record/locale/destination fixtures.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "EXT-02",
+      "lens": "extension",
+      "criterion": "Overlap resolution is explicit, at most one optional module in proposal; unspecified overlap fails closed. No arbitrary HTML/scripts, enrollment, payments, rewards or new data collection.",
+      "verification": "Configuration and internal route allowlist audit, hostile fixture and overlapping scopes.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "MAP-01",
+      "lens": "visual-comparison",
+      "criterion": "Reference, CIO green/yellow/blue/gray hypothesis and independent alternative render identical official geometry, portions, map center/zoom, selected IDs, prices and rules.",
+      "verification": "Freeze fixture and capture states; compare selection/data/geometry hashes and price output.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "MAP-02",
+      "lens": "governance",
+      "criterion": "Blue semantic mapping is labeled provisional test interpretation until clarified; no authorized tier, price or territory change inferred.",
+      "verification": "Review legend and explanatory caption; preserve extended data keys.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "MAP-03",
+      "lens": "regression",
+      "criterion": "Preserve R1 marker geometry, orange overlaps/selection, yellow bulk and individual selection, stable 48px full-width button/icon/position/text labels, budget and Back draft.",
+      "verification": "Existing COM regression checks unchanged; no automatic map pan or stale prior model adoption.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    },
+    {
+      "id": "STUDY-01",
+      "lens": "research",
+      "criterion": "No invented user, metric, success score, sample or conversion uplift; collect actual raw task outcomes, factual comprehension, errors, time and voluntary satisfaction/control.",
+      "verification": "Review preregistered practical protocol and actual observations with uncertainty; NOT TESTED until executed.",
+      "status": "NOT_TESTED_BY_STRATOS"
+    }
+  ]
+}

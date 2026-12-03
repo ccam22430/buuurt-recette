@@ -1,0 +1,23 @@
+{
+  "sourceHEADBefore": "f2584305caa0bd1e913aab1c131ded95526d3f17",
+  "sourceHEADAfter": "cf048e16dccdbd82a032483bf96b033213a2f76c",
+  "changedFiles": [
+    "qualification/uxi-qual-001/HANDOFF-PROTOCOL.md",
+    "qualification/uxi-qual-001/HANDOFF.json",
+    "qualification/uxi-qual-001/SYNTHESIS.md",
+    "qualification/uxi-qual-001/bench/replay-qa.cjs",
+    "qualification/uxi-qual-001/bench/server.mjs",
+    "qualification/uxi-qual-001/handoff/DRIVE-CHECKPOINT.json",
+    "qualification/uxi-qual-001/handoff/github-restore.json",
+    "qualification/uxi-qual-001/handoff/parts-reassembly-restore.json",
+    "qualification/uxi-qual-001/prototype/app.js",
+    "qualification/uxi-qual-001/prototype/hab.html",
+    "qualification/uxi-qual-001/prototype/index.html",
+    "qualification/uxi-qual-001/prototype/manifest-r2.json",
+    "qualification/uxi-qual-001/prototype/style.css"
+  ],
+  "restrictedToStudyPublication": true,
+  "prototypeFilesUnchanged": true,
+  "originalHABUnchanged": true,
+  "strictFreezeFailed": true
+}

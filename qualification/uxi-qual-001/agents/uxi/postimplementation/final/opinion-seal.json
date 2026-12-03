@@ -1,0 +1,10 @@
+{
+  "manifest_id": "01fe6f8493a590cd268b46d9f7bf7daacc38814a6f137f28fc6041d436404d63",
+  "files": {
+    "report.md": "44dcbca69c18f26a63156fc272bc9b47299078cea253f18387f94e1eb049c406",
+    "criteria-status.json": "4d0d6d5c877c78052571da5c1c155be3853c71608634b784c9e02e09145fb578",
+    "results.json": "67037cccf49a05e7f87c0c37fde097c46a88abed6a4ce9f130d5b2a6ffadb6ee",
+    "routes.json": "4068a9e9952e42cc81bbe6076d9b965263c1962ec90638162effff81414db3af",
+    "manifest-verification.json": "c50e09aa7c2142bf06d89ccab32a2ce974733b37305e995d08a03c029a91ec08"
+  }
+}

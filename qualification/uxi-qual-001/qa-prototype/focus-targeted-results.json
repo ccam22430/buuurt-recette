@@ -1,0 +1,88 @@
+{
+  "started": "2026-12-03T14:39:04.577Z",
+  "checks": [
+    {
+      "caseId": "nl-carousel-last-focus",
+      "name": "last announcement retains focus on an enabled popup control",
+      "status": "FAIL",
+      "details": {
+        "tag": "BODY",
+        "id": "",
+        "disabled": false,
+        "insidePopup": false
+      }
+    },
+    {
+      "caseId": "nl-index-eight-focus",
+      "name": "index selection collapses and focuses visible selected CTA",
+      "status": "PASS",
+      "details": {
+        "indexOpen": false,
+        "focused": "scan-post-cta",
+        "post": "m1-p8",
+        "rect": {
+          "x": 53,
+          "y": 485.90625,
+          "width": 284,
+          "height": 44,
+          "top": 485.90625,
+          "right": 337,
+          "bottom": 529.90625,
+          "left": 53
+        }
+      }
+    },
+    {
+      "caseId": "nl-selected-eight-persistence",
+      "name": "selected announcement persists across alternate language URL entry and reload while popup remains open",
+      "status": "PASS",
+      "details": {
+        "post": "m1-p8",
+        "language": "en",
+        "scope": "URL parameter navigation, not a claim that background language UI can be used through a modal"
+      }
+    },
+    {
+      "caseId": "en-carousel-last-focus",
+      "name": "last announcement retains focus on an enabled popup control",
+      "status": "FAIL",
+      "details": {
+        "tag": "BODY",
+        "id": "",
+        "disabled": false,
+        "insidePopup": false
+      }
+    },
+    {
+      "caseId": "en-index-eight-focus",
+      "name": "index selection collapses and focuses visible selected CTA",
+      "status": "PASS",
+      "details": {
+        "indexOpen": false,
+        "focused": "scan-post-cta",
+        "post": "m1-p8",
+        "rect": {
+          "x": 53,
+          "y": 477.140625,
+          "width": 284,
+          "height": 44,
+          "top": 477.140625,
+          "right": 337,
+          "bottom": 521.140625,
+          "left": 53
+        }
+      }
+    },
+    {
+      "caseId": "en-selected-eight-persistence",
+      "name": "selected announcement persists across alternate language URL entry and reload while popup remains open",
+      "status": "PASS",
+      "details": {
+        "post": "m1-p8",
+        "language": "nl",
+        "scope": "URL parameter navigation, not a claim that background language UI can be used through a modal"
+      }
+    }
+  ],
+  "finished": "2026-12-03T14:39:10.686Z"
+}

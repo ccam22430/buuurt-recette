@@ -1,0 +1,409 @@
+{
+  "scope": "Producer Chromium smoke; not independent QA; rerun after final fixture/type corrections; targeted index correction rechecked",
+  "results": [
+    {
+      "lang": "nl",
+      "feed": "top",
+      "overflow": false,
+      "cards": [
+        {
+          "m": "m1",
+          "w": 362,
+          "h": 456,
+          "overflow": false
+        },
+        {
+          "m": "m2",
+          "w": 362,
+          "h": 456,
+          "overflow": false
+        },
+        {
+          "m": "m3",
+          "w": 362,
+          "h": 456,
+          "overflow": false
+        },
+        {
+          "m": "m4",
+          "w": 362,
+          "h": 456,
+          "overflow": false
+        },
+        {
+          "m": "m5",
+          "w": 362,
+          "h": 456,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "lang": "nl",
+      "feed": "side",
+      "overflow": false,
+      "cards": [
+        {
+          "m": "m1",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m2",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m3",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m4",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m5",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "lang": "nl",
+      "feed": "immersive",
+      "overflow": false,
+      "cards": [
+        {
+          "m": "m1",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m2",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m3",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m4",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m5",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "lang": "nl",
+      "feed": "info",
+      "overflow": false,
+      "cards": [
+        {
+          "m": "m1",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m2",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m3",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m4",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m5",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "lang": "nl",
+      "feed": "structured",
+      "overflow": false,
+      "cards": [
+        {
+          "m": "m1",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m2",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m3",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m4",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m5",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "lang": "en",
+      "feed": "top",
+      "overflow": false,
+      "cards": [
+        {
+          "m": "m1",
+          "w": 362,
+          "h": 456,
+          "overflow": false
+        },
+        {
+          "m": "m2",
+          "w": 362,
+          "h": 456,
+          "overflow": false
+        },
+        {
+          "m": "m3",
+          "w": 362,
+          "h": 456,
+          "overflow": false
+        },
+        {
+          "m": "m4",
+          "w": 362,
+          "h": 456,
+          "overflow": false
+        },
+        {
+          "m": "m5",
+          "w": 362,
+          "h": 456,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "lang": "en",
+      "feed": "side",
+      "overflow": false,
+      "cards": [
+        {
+          "m": "m1",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m2",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m3",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m4",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m5",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "interaction": "Distinct recency; type filter; demo auth cancel/confirm; filter/dismissal reload",
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "feed": "immersive",
+      "overflow": false,
+      "cards": [
+        {
+          "m": "m1",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m2",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m3",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m4",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m5",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "lang": "en",
+      "feed": "info",
+      "overflow": false,
+      "cards": [
+        {
+          "m": "m1",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m2",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m3",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m4",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m5",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "lang": "en",
+      "feed": "structured",
+      "overflow": false,
+      "cards": [
+        {
+          "m": "m1",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m2",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m3",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m4",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        },
+        {
+          "m": "m5",
+          "w": 362,
+          "h": 420,
+          "overflow": false
+        }
+      ],
+      "errors": []
+    },
+    {
+      "lang": "nl",
+      "check": "Index selection 8 reveals and focuses matching CTA then opens exact detail",
+      "post": "m1-p8",
+      "focused": true,
+      "y": 485.90625,
+      "bottom": 529.90625,
+      "viewport": 844,
+      "status": "PASS"
+    },
+    {
+      "lang": "en",
+      "check": "Index selection 8 reveals and focuses matching CTA then opens exact detail",
+      "post": "m1-p8",
+      "focused": true,
+      "y": 477.140625,
+      "bottom": 521.140625,
+      "viewport": 844,
+      "status": "PASS"
+    }
+  ]
+}

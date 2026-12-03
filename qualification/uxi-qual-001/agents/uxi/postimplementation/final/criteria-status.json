@@ -1,0 +1,104 @@
+{
+  "manifest_id": "01fe6f8493a590cd268b46d9f7bf7daacc38814a6f137f28fc6041d436404d63",
+  "opinion": "Conditional readiness for isolated CIO comparison; no final product acceptance",
+  "invalidated_by": "Any subsequent runtime/content change requires proportionate recheck",
+  "checks": [
+    {
+      "id": "manifest",
+      "status": "MEASURED_PASS",
+      "evidence_or_limit": "Every declared file matched producer manifest; runtime stable during final campaign."
+    },
+    {
+      "id": "index10-selection",
+      "status": "MEASURED_PASS",
+      "evidence_or_limit": "NL/EN selection8 focuses visible exact CTA and actual click opens detail/m1-p8."
+    },
+    {
+      "id": "post-type-filter",
+      "status": "MEASURED_PASS",
+      "evidence_or_limit": "News returnsm2 only; no scanned merchant representative substitution."
+    },
+    {
+      "id": "distinct-sort",
+      "status": "MEASURED_PASS",
+      "evidence_or_limit": "Distance and recent reorder non-scanned representatives; scanned eligiblem1 remains first."
+    },
+    {
+      "id": "uniform-cards",
+      "status": "MEASURED_PASS_SCOPED",
+      "evidence_or_limit": "All native targeted cards362x420; not full matrix."
+    },
+    {
+      "id": "long-NL",
+      "status": "SYNTHETIC_PASS_SCOPED",
+      "evidence_or_limit": "DOM-only injected long text; shared heights534structured/515side/511info; no horizontaloverflow or announcement/footer overlap."
+    },
+    {
+      "id": "zero-with-campaign",
+      "status": "MEASURED_PASS_SCOPED",
+      "evidence_or_limit": "No announcement CTA; truthful zero; distinct profile/feed/campaign; routecampaign tested NL/EN."
+    },
+    {
+      "id": "contrast",
+      "status": "CALCULATED_PASS_SCOPED",
+      "evidence_or_limit": "Named opaque text/source pairs meet4.5:1; no full rendered-state audit."
+    },
+    {
+      "id": "touch",
+      "status": "MEASURED_PASS_SCOPED",
+      "evidence_or_limit": "Recorded native feed/action targets>=44px; no all-state/real-device claim."
+    },
+    {
+      "id": "keyboard",
+      "status": "PARTIAL",
+      "evidence_or_limit": "12Tab sequence no actionable background focus; Escapecloses; origin control restoration incomplete."
+    },
+    {
+      "id": "qa-full-matrix",
+      "status": "PENDING_EXTERNAL_EVIDENCE",
+      "evidence_or_limit": "Distinct QA owns64matrix; results not received by this reviewer."
+    },
+    {
+      "id": "real-auth",
+      "status": "NOT_TESTED",
+      "evidence_or_limit": "Demo only."
+    },
+    {
+      "id": "mobile-screenreader-zoom",
+      "status": "NOT_TESTED",
+      "evidence_or_limit": "Nativeheadless390x844 only; no realphone/screenreader/200%zoom proof."
+    },
+    {
+      "id": "real-campaign-scopes",
+      "status": "NOT_TESTED",
+      "evidence_or_limit": "Presentation dropdown does not prove eligibility resolver."
+    },
+    {
+      "id": "checkout-loyalty",
+      "status": "NOT_TESTED_OPERATIONALLY",
+      "evidence_or_limit": "Local illustrative pages do not establish nonregression."
+    },
+    {
+      "id": "COM",
+      "status": "OUTSIDE_THIS_POSTAUDIT",
+      "evidence_or_limit": "Parent separate audit; blue mapping unapproved."
+    },
+    {
+      "id": "human-understanding",
+      "status": "NOT_TESTED",
+      "evidence_or_limit": "No humanmeasure, satisfaction claim or conversioneffect."
+    }
+  ],
+  "product_acceptance_blockers": [
+    "Mandatory final QA evidence must be attached and unresolved failures handled",
+    "Real operational/authentication/QR/loyalty/campaign proofs missing",
+    "Required accessibility/device/zoom evidence missing",
+    "CIO final decision absent"
+  ],
+  "residual_comparison_limits": [
+    "Exact origin-focus restoration not implemented",
+    "Cross-merchant fictional fixture semantics imperfect",
+    "Synthetic browser long-NL stress is not production content or a human study",
+    "COM blue mapping remains ambiguous"
+  ]
+}

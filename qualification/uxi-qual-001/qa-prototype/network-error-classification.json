@@ -1,0 +1,22 @@
+{
+  "findings": [
+    {
+      "trace": "matrix-nl-trace.zip",
+      "member": "trace.trace",
+      "event": {
+        "type": "console",
+        "messageType": "error",
+        "text": "Failed to load resource: the server responded with a status of 404 (Not Found)",
+        "args": [],
+        "location": {
+          "url": "http://127.0.0.1:39097/favicon.ico",
+          "lineNumber": 0,
+          "columnNumber": 0
+        },
+        "time": 9761.539,
+        "pageId": "page@d7c1f919e37897ab42052813dac3479b"
+      }
+    }
+  ],
+  "classification": "Optional implicit browser favicon request returns HTTP 404. Main test remains FAIL for clean-console assertion; no JS exceptions or failed business dependencies recorded."
+}

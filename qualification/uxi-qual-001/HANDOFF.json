@@ -1,0 +1,22 @@
+{
+  "mission": "UXI-QUAL-001",
+  "state": "Study artifacts published; carousel affected cases and portable recovered replay complete",
+  "baselineReference": "bc3969e133c8e5c31b33a924ed10ba8eb9d0cdc8",
+  "baselineResult": "184/184 confirmed by CIO; not rerun here",
+  "prototypeManifest": "prototype/manifest-r2.json",
+  "targetedScenarios": {
+    "PASS": 18,
+    "productFailures": 0,
+    "assertionPASS": 420,
+    "protocolAssertionFAIL": 1,
+    "reason": "branch HEAD changed during study publication; runtime files unchanged"
+  },
+  "privateEvidence": "Full archives, provider references and restoration metadata are supplied privately to the requesting CIO.",
+  "nextAction": "CIO compare alternatives; preserve independent reports and their version limits; no production adoption or merge.",
+  "restoredReplay": {
+    "scenariosPASS": 18,
+    "assertionsPASS": 419,
+    "FAIL": 0,
+    "baseline184Rerun": false
+  }
+}

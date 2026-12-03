@@ -1,0 +1,22 @@
+{
+  "correctionCount": 1,
+  "reason": "localeCompare ordering differs from Python code-point ordering; use ASCII lexical comparison for ASCII filenames.",
+  "previous": {
+    "caseId": "integrity",
+    "name": "R2 aggregate matches producer manifest",
+    "status": "FAIL",
+    "details": {
+      "expected": "e421e2cc039fdcdbeb112d8d1e146cfca52b61823f49f3b01d274ae0eca6fa1f",
+      "actual": "da5a1ed8b4cecc9eea0d3f9669f605b2cf0e318ffc735a98b6bf78b9aed08c18",
+      "serialization": "Python json.dumps(files, sort_keys=True), default separators; ASCII keys and hashes"
+    }
+  },
+  "corrected": {
+    "actual": "e421e2cc039fdcdbeb112d8d1e146cfca52b61823f49f3b01d274ae0eca6fa1f",
+    "python": "e421e2cc039fdcdbeb112d8d1e146cfca52b61823f49f3b01d274ae0eca6fa1f",
+    "expected": "e421e2cc039fdcdbeb112d8d1e146cfca52b61823f49f3b01d274ae0eca6fa1f",
+    "status": "PASS"
+  },
+  "browserRerun": false,
+  "note": "Only the aggregate integrity calculation was re-executed. Runtime evidence and strict HEAD-freeze failure are preserved."
+}

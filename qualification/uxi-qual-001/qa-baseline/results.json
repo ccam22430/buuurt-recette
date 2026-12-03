@@ -1,0 +1,1291 @@
+{
+  "started": "2026-12-03T14:15:19.669Z",
+  "source": "bc3969e133c8e5c31b33a924ed10ba8eb9d0cdc8",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "browser": "/usr/bin/chromium",
+  "fontPolicy": "Google Fonts CSS replaced in-browser by bundled Nunito font declarations for Nunito, Outfit and Inter. Source files and application JS unmodified. External font availability and original font metrics are not certified.",
+  "checks": [
+    {
+      "locale": "nl",
+      "name": "popup remains open after 20 seconds without action",
+      "status": "PASS",
+      "details": {
+        "open": true,
+        "text": "×\nDoe-het-zelf\n\nOntdek de berichten van winkels om je heen.",
+        "buttons": [
+          {
+            "tag": "BUTTON",
+            "text": "×",
+            "href": null
+          }
+        ],
+        "rect": {
+          "x": 19.5,
+          "y": 238.859375,
+          "width": 351,
+          "height": 366.28125,
+          "top": 238.859375,
+          "right": 370.5,
+          "bottom": 605.140625,
+          "left": 19.5
+        }
+      }
+    },
+    {
+      "locale": "nl",
+      "name": "popup contextual post CTA and clickable merchant identity",
+      "status": "FAIL",
+      "details": {
+        "links": 0,
+        "content": {
+          "open": true,
+          "text": "×\nDoe-het-zelf\n\nOntdek de berichten van winkels om je heen.",
+          "buttons": [
+            {
+              "tag": "BUTTON",
+              "text": "×",
+              "href": null
+            }
+          ],
+          "rect": {
+            "x": 19.5,
+            "y": 238.859375,
+            "width": 351,
+            "height": 366.28125,
+            "top": 238.859375,
+            "right": 370.5,
+            "bottom": 605.140625,
+            "left": 19.5
+          }
+        }
+      }
+    },
+    {
+      "locale": "nl",
+      "name": "close cross voluntarily reveals feed",
+      "status": "PASS",
+      "details": {
+        "history": {
+          "habVitrine": {
+            "category": -1,
+            "sort": "distance",
+            "nearbyRadius": 1000,
+            "favoriteCategory": -1,
+            "welcomeDismissed": true
+          }
+        }
+      }
+    },
+    {
+      "locale": "nl",
+      "name": "scanned shop first",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 0,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 1,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 2,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 3,
+          "shop": "Bakery De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 4,
+          "shop": "Fietsen De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 5,
+          "shop": "Vintage by Sanne",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "all six feed card widths and heights are exactly equal",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 0,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 1,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 2,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 3,
+          "shop": "Bakery De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 4,
+          "shop": "Fietsen De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 5,
+          "shop": "Vintage by Sanne",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "expanded scanned shop block hidden",
+      "status": "PASS",
+      "details": {
+        "trackChildren": 0
+      }
+    },
+    {
+      "locale": "nl",
+      "name": "feed has no horizontal document overflow",
+      "status": "PASS",
+      "details": {
+        "viewport": 390,
+        "document": 390,
+        "body": 390,
+        "offenders": []
+      }
+    },
+    {
+      "locale": "nl",
+      "name": "validated bottom navigation exists",
+      "status": "FAIL",
+      "details": {
+        "navigation": []
+      }
+    },
+    {
+      "locale": "nl",
+      "name": "popup stays dismissed on reload",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "nl",
+      "name": "category 1 filters and prioritizes scanned shop",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 0,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 3,
+          "shop": "Bakery De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "category 2 filters and prioritizes scanned shop",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 1,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 409.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 4,
+          "shop": "Fietsen De Pijp",
+          "width": 362,
+          "height": 409.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "category 3 filters and prioritizes scanned shop",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 2,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 409.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 5,
+          "shop": "Vintage by Sanne",
+          "width": 362,
+          "height": 409.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "recent sort orders neighboring posts and keeps scanned shop first",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 0,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 4,
+          "shop": "Fietsen De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 5,
+          "shop": "Vintage by Sanne",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 3,
+          "shop": "Bakery De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 1,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 2,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "card equality persists after sorting",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 0,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 4,
+          "shop": "Fietsen De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 5,
+          "shop": "Vintage by Sanne",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 3,
+          "shop": "Bakery De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 1,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 2,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "distance sort restores expected order",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 0,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 1,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 2,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 3,
+          "shop": "Bakery De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 4,
+          "shop": "Fietsen De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 5,
+          "shop": "Vintage by Sanne",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "nl",
+      "name": "post detail opens",
+      "status": "PASS",
+      "details": {
+        "heading": "€25 korting"
+      }
+    },
+    {
+      "locale": "nl",
+      "name": "detail has no horizontal document overflow",
+      "status": "PASS",
+      "details": {
+        "viewport": 390,
+        "document": 390,
+        "body": 390,
+        "offenders": []
+      }
+    },
+    {
+      "locale": "nl",
+      "name": "detail back returns without popup",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "nl",
+      "name": "other scanned shop posts are accessible",
+      "status": "PASS",
+      "details": {
+        "postIds": [
+          "0",
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "locale": "nl",
+      "name": "favorite requires demo account",
+      "status": "PASS",
+      "details": {
+        "note": "Prototype: de knoppen simuleren inloggen of een account aanmaken."
+      }
+    },
+    {
+      "locale": "nl",
+      "name": "account cancel does not save favorite or reopen popup",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "nl",
+      "name": "simulated sign in resumes favorite without popup",
+      "status": "PASS",
+      "details": {
+        "sessionFavorites": "[0]",
+        "demoAccount": "1"
+      }
+    },
+    {
+      "locale": "nl",
+      "name": "favorites page shows saved post",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "nl",
+      "name": "favorites back preserves popup dismissal",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "nl",
+      "name": "follow action selects scanned shop in directory",
+      "status": "PASS",
+      "details": {
+        "url": "http://127.0.0.1:18767/revue/hab-suivi-002.html?lang=nl",
+        "followState": "[\"hardware\"]"
+      }
+    },
+    {
+      "locale": "nl",
+      "name": "browser back from following retains filters and dismissal",
+      "status": "PASS",
+      "details": {
+        "url": "http://127.0.0.1:18767/revue/hab-vit-001.html?lang=nl#",
+        "history": {
+          "habVitrine": {
+            "category": -1,
+            "sort": "distance",
+            "nearbyRadius": 1000,
+            "favoriteCategory": -1,
+            "welcomeDismissed": true
+          }
+        }
+      }
+    },
+    {
+      "locale": "nl",
+      "name": "logged-out follow opens simulated account dialog",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "nl",
+      "name": "cancel follow sign-in retains feed without popup",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "nl",
+      "name": "simulated account creation resumes requested follow",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "nl",
+      "name": "follow auth return preserves category date-sort and dismissal",
+      "status": "PASS",
+      "details": {
+        "cards": [
+          {
+            "id": 1,
+            "shop": "Doe-het-zelf",
+            "width": 362,
+            "height": 409.4375,
+            "photoHeight": 344.4375,
+            "photoWidth": 360
+          },
+          {
+            "id": 4,
+            "shop": "Fietsen De Pijp",
+            "width": 362,
+            "height": 409.4375,
+            "photoHeight": 344.4375,
+            "photoWidth": 360
+          }
+        ],
+        "history": {
+          "habVitrine": {
+            "category": 1,
+            "sort": "recent",
+            "nearbyRadius": 1000,
+            "favoriteCategory": -1,
+            "welcomeDismissed": true
+          }
+        }
+      }
+    },
+    {
+      "locale": "nl",
+      "name": "language change keeps popup dismissed and filters",
+      "status": "PASS",
+      "details": {
+        "language": "en"
+      }
+    },
+    {
+      "locale": "nl",
+      "name": "real authentication and real account return",
+      "status": "BLOCKED",
+      "details": "The application explicitly simulates authentication through sessionStorage. No real identity provider, account/backend or real account link exists in the HAB view; no real authentication was exercised."
+    },
+    {
+      "locale": "nl",
+      "name": "0/1/3/10 popup posts and optional campaign absent/present",
+      "status": "BLOCKED",
+      "details": "Baseline popup is hardcoded to one merchant image and generic text; there is no announcement collection/count input or optional campaign renderer. These scenario comparisons require isolated prototypes and are outside immutable baseline execution."
+    },
+    {
+      "locale": "nl",
+      "name": "no page errors during executed paths",
+      "status": "PASS",
+      "details": []
+    },
+    {
+      "locale": "nl",
+      "name": "no failed requests or HTTP errors during executed paths",
+      "status": "PASS",
+      "details": {
+        "failed": [],
+        "badResponses": [],
+        "fontInterception": "Google Fonts CSS replaced in-browser by bundled Nunito font declarations for Nunito, Outfit and Inter. Source files and application JS unmodified. External font availability and original font metrics are not certified."
+      }
+    },
+    {
+      "locale": "en",
+      "name": "popup remains open after 20 seconds without action",
+      "status": "PASS",
+      "details": {
+        "open": true,
+        "text": "×\nDoe-het-zelf\n\nDiscover posts from local businesses around you.",
+        "buttons": [
+          {
+            "tag": "BUTTON",
+            "text": "×",
+            "href": null
+          }
+        ],
+        "rect": {
+          "x": 19.5,
+          "y": 228.859375,
+          "width": 351,
+          "height": 386.28125,
+          "top": 228.859375,
+          "right": 370.5,
+          "bottom": 615.140625,
+          "left": 19.5
+        }
+      }
+    },
+    {
+      "locale": "en",
+      "name": "popup contextual post CTA and clickable merchant identity",
+      "status": "FAIL",
+      "details": {
+        "links": 0,
+        "content": {
+          "open": true,
+          "text": "×\nDoe-het-zelf\n\nDiscover posts from local businesses around you.",
+          "buttons": [
+            {
+              "tag": "BUTTON",
+              "text": "×",
+              "href": null
+            }
+          ],
+          "rect": {
+            "x": 19.5,
+            "y": 228.859375,
+            "width": 351,
+            "height": 386.28125,
+            "top": 228.859375,
+            "right": 370.5,
+            "bottom": 615.140625,
+            "left": 19.5
+          }
+        }
+      }
+    },
+    {
+      "locale": "en",
+      "name": "close cross voluntarily reveals feed",
+      "status": "PASS",
+      "details": {
+        "history": {
+          "habVitrine": {
+            "category": -1,
+            "sort": "distance",
+            "nearbyRadius": 1000,
+            "favoriteCategory": -1,
+            "welcomeDismissed": true
+          }
+        }
+      }
+    },
+    {
+      "locale": "en",
+      "name": "scanned shop first",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 0,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 1,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 2,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 3,
+          "shop": "Bakery De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 4,
+          "shop": "Fietsen De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 5,
+          "shop": "Vintage by Sanne",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "name": "all six feed card widths and heights are exactly equal",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 0,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 1,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 2,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 3,
+          "shop": "Bakery De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 4,
+          "shop": "Fietsen De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 5,
+          "shop": "Vintage by Sanne",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "name": "expanded scanned shop block hidden",
+      "status": "PASS",
+      "details": {
+        "trackChildren": 0
+      }
+    },
+    {
+      "locale": "en",
+      "name": "feed has no horizontal document overflow",
+      "status": "PASS",
+      "details": {
+        "viewport": 390,
+        "document": 390,
+        "body": 390,
+        "offenders": []
+      }
+    },
+    {
+      "locale": "en",
+      "name": "validated bottom navigation exists",
+      "status": "FAIL",
+      "details": {
+        "navigation": []
+      }
+    },
+    {
+      "locale": "en",
+      "name": "popup stays dismissed on reload",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "en",
+      "name": "category 1 filters and prioritizes scanned shop",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 0,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 3,
+          "shop": "Bakery De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "name": "category 2 filters and prioritizes scanned shop",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 1,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 409.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 4,
+          "shop": "Fietsen De Pijp",
+          "width": 362,
+          "height": 409.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "name": "category 3 filters and prioritizes scanned shop",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 2,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 409.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 5,
+          "shop": "Vintage by Sanne",
+          "width": 362,
+          "height": 409.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "name": "recent sort orders neighboring posts and keeps scanned shop first",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 0,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 4,
+          "shop": "Fietsen De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 5,
+          "shop": "Vintage by Sanne",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 3,
+          "shop": "Bakery De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 1,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 2,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "name": "card equality persists after sorting",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 0,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 4,
+          "shop": "Fietsen De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 5,
+          "shop": "Vintage by Sanne",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 3,
+          "shop": "Bakery De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 1,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 2,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "name": "distance sort restores expected order",
+      "status": "PASS",
+      "details": [
+        {
+          "id": 0,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 1,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 2,
+          "shop": "Doe-het-zelf",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 3,
+          "shop": "Bakery De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 344.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 4,
+          "shop": "Fietsen De Pijp",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        },
+        {
+          "id": 5,
+          "shop": "Vintage by Sanne",
+          "width": 362,
+          "height": 411.4375,
+          "photoHeight": 346.4375,
+          "photoWidth": 360
+        }
+      ]
+    },
+    {
+      "locale": "en",
+      "name": "post detail opens",
+      "status": "PASS",
+      "details": {
+        "heading": "€25 off"
+      }
+    },
+    {
+      "locale": "en",
+      "name": "detail has no horizontal document overflow",
+      "status": "PASS",
+      "details": {
+        "viewport": 390,
+        "document": 390,
+        "body": 390,
+        "offenders": []
+      }
+    },
+    {
+      "locale": "en",
+      "name": "detail back returns without popup",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "en",
+      "name": "other scanned shop posts are accessible",
+      "status": "PASS",
+      "details": {
+        "postIds": [
+          "0",
+          "1",
+          "2"
+        ]
+      }
+    },
+    {
+      "locale": "en",
+      "name": "favorite requires demo account",
+      "status": "PASS",
+      "details": {
+        "note": "Prototype: these buttons simulate signing in or creating an account."
+      }
+    },
+    {
+      "locale": "en",
+      "name": "account cancel does not save favorite or reopen popup",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "en",
+      "name": "simulated sign in resumes favorite without popup",
+      "status": "PASS",
+      "details": {
+        "sessionFavorites": "[0]",
+        "demoAccount": "1"
+      }
+    },
+    {
+      "locale": "en",
+      "name": "favorites page shows saved post",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "en",
+      "name": "favorites back preserves popup dismissal",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "en",
+      "name": "follow action selects scanned shop in directory",
+      "status": "PASS",
+      "details": {
+        "url": "http://127.0.0.1:18767/revue/hab-suivi-002.html?lang=en",
+        "followState": "[\"hardware\"]"
+      }
+    },
+    {
+      "locale": "en",
+      "name": "browser back from following retains filters and dismissal",
+      "status": "PASS",
+      "details": {
+        "url": "http://127.0.0.1:18767/revue/hab-vit-001.html?lang=en#",
+        "history": {
+          "habVitrine": {
+            "category": -1,
+            "sort": "distance",
+            "nearbyRadius": 1000,
+            "favoriteCategory": -1,
+            "welcomeDismissed": true
+          }
+        }
+      }
+    },
+    {
+      "locale": "en",
+      "name": "logged-out follow opens simulated account dialog",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "en",
+      "name": "cancel follow sign-in retains feed without popup",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "en",
+      "name": "simulated account creation resumes requested follow",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "locale": "en",
+      "name": "follow auth return preserves category date-sort and dismissal",
+      "status": "PASS",
+      "details": {
+        "cards": [
+          {
+            "id": 1,
+            "shop": "Doe-het-zelf",
+            "width": 362,
+            "height": 409.4375,
+            "photoHeight": 344.4375,
+            "photoWidth": 360
+          },
+          {
+            "id": 4,
+            "shop": "Fietsen De Pijp",
+            "width": 362,
+            "height": 409.4375,
+            "photoHeight": 344.4375,
+            "photoWidth": 360
+          }
+        ],
+        "history": {
+          "habVitrine": {
+            "category": 1,
+            "sort": "recent",
+            "nearbyRadius": 1000,
+            "favoriteCategory": -1,
+            "welcomeDismissed": true
+          }
+        }
+      }
+    },
+    {
+      "locale": "en",
+      "name": "language change keeps popup dismissed and filters",
+      "status": "PASS",
+      "details": {
+        "language": "nl"
+      }
+    },
+    {
+      "locale": "en",
+      "name": "real authentication and real account return",
+      "status": "BLOCKED",
+      "details": "The application explicitly simulates authentication through sessionStorage. No real identity provider, account/backend or real account link exists in the HAB view; no real authentication was exercised."
+    },
+    {
+      "locale": "en",
+      "name": "0/1/3/10 popup posts and optional campaign absent/present",
+      "status": "BLOCKED",
+      "details": "Baseline popup is hardcoded to one merchant image and generic text; there is no announcement collection/count input or optional campaign renderer. These scenario comparisons require isolated prototypes and are outside immutable baseline execution."
+    },
+    {
+      "locale": "en",
+      "name": "no page errors during executed paths",
+      "status": "PASS",
+      "details": []
+    },
+    {
+      "locale": "en",
+      "name": "no failed requests or HTTP errors during executed paths",
+      "status": "PASS",
+      "details": {
+        "failed": [],
+        "badResponses": [],
+        "fontInterception": "Google Fonts CSS replaced in-browser by bundled Nunito font declarations for Nunito, Outfit and Inter. Source files and application JS unmodified. External font availability and original font metrics are not certified."
+      }
+    }
+  ],
+  "logs": [],
+  "sourceHashBefore": "d0aad26f6fcca139ab4df0518abeaffc74380424431cedb55cffa90a7c064bfa",
+  "browserVersion": "156.0.8078.79",
+  "playwrightVersion": "1.62.0",
+  "sourceHashAfter": "d0aad26f6fcca139ab4df0518abeaffc74380424431cedb55cffa90a7c064bfa",
+  "finished": "2026-12-03T14:16:17.770Z",
+  "summary": {
+    "PASS": 62,
+    "FAIL": 4,
+    "BLOCKED": 4
+  }
+}

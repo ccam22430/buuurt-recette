@@ -1,0 +1,14 @@
+{
+  "name": "uxi-qual-001-bench",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node run.mjs"
+  },
+  "dependencies": {
+    "playwright": "1.62.0",
+    "leaflet": "1.9.4",
+    "pngjs": "7.0.0"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "status": "Isolated synthetic comparison; not production acceptance",
+  "entry": "hab.html",
+  "parameters": {
+    "lang": [
+      "nl",
+      "en"
+    ],
+    "popup": [
+      "vertical",
+      "horizontal",
+      "single",
+      "index"
+    ],
+    "feed": [
+      "top",
+      "side",
+      "immersive",
+      "info",
+      "structured"
+    ],
+    "posts": [
+      0,
+      1,
+      3,
+      10
+    ],
+    "module": [
+      0,
+      1
+    ],
+    "consent": [
+      0,
+      1
+    ],
+    "active": [
+      0,
+      1
+    ],
+    "state": [
+      "ready",
+      "error"
+    ]
+  },
+  "hooks": {
+    "scanDialog": "#scan-welcome",
+    "scanClose": "#scan-close",
+    "scannedMerchant": "#scan-merchant",
+    "selectedAnnouncementCTA": "#scan-post-cta",
+    "allScannedPosts": "#all-posts",
+    "campaignExplanation": "#campaign-link",
+    "feedCards": "#feed .post-card[data-merchant][data-post]",
+    "cardDetail": "button[data-action=detail][data-post]",
+    "category": "#category",
+    "sort": "#sort",
+    "favorite": "button[data-favorite]",
+    "follow": "button[data-follow]",
+    "authDialog": "#auth-dialog",
+    "authConfirm": "button[data-auth=confirm]",
+    "authCancel": "button[data-auth=cancel]",
+    "navigation": "[data-nav=home], [data-nav=shops], [data-nav=favorites], [data-nav=account]",
+    "routeContainer": "#route-view",
+    "titleIndex": "[data-select-post]",
+    "previousAnnouncement": "#announcement-prev",
+    "nextAnnouncement": "#announcement-next",
+    "retry": "button#retry",
+    "routeBack": "#route-back",
+    "postType": "#post-type",
+    "titleIndexDisclosure": "#announcement-index > summary"
+  },
+  "routes": [
+    "#home",
+    "#shops",
+    "#favorites",
+    "#account",
+    "#merchant/m1",
+    "#detail/m1-p1",
+    "#campaign",
+    "#qr/m1",
+    "#loyalty/m1"
+  ],
+  "fixtures": {
+    "scannedMerchant": "m1",
+    "priorityPost": "m1-p1",
+    "otherMerchants": "m2 through m6",
+    "invalidProgrammedPriority": "m5-invalid-priority: inactive and invalid; chosen valid default m5-p1 must represent m5",
+    "missingDefault": "m6 has an active m6-p1 but an absent programmed ID and no chosen default; excluded from universal feed; available through shop profile",
+    "expectedFeedCounts": {
+      "posts=0": 4,
+      "posts=1": 5,
+      "posts=3": 5,
+      "posts=10": 5
+    },
+    "sponsors": [
+      "m2",
+      "m5"
+    ],
+    "sponsorMeaning": "Positions 2 and 5 under initial all/distance configuration are illustrative only; disclosure follows merchant under sorting/filtering",
+    "eligibility": "Resolve valid programmed priority, then valid explicitly chosen default, otherwise omit; category filtering happens after resolution",
+    "representativeTypes": {
+      "m1": "offer",
+      "m2": "news (ongoing/permanent)",
+      "m3": "event",
+      "m4": "offer",
+      "m5": "event"
+    },
+    "recentOrderAll": "m1, m3, m5, m2, m4",
+    "typeFilter": "post-type filters resolved representatives; no fallback to another post"
+  },
+  "persistence": "sessionStorage per configuration excluding language; filters, sort, demo favorites/follows/auth, selection, dismissal and deterministic error recovery survive reload. A fresh comparison in laboratory resets that scenario.",
+  "dimensions": "Each current feed variant uses one shared measured outer height: minimum 420px, expanded to the tallest natural card to avoid clipping. All cards in a variant have equal width at mobile and equal height. Top-photo variant may require more than 420px.",
+  "campaign": "Link only if module && consent && active, including posts=0; dedicated explanation route only; no participation or data collection",
+  "error": "state=error creates a local deterministic failure, Retry restores the same posts without a network request",
+  "qaCaveat": "No arbitrary representative fallback; no claim of real authentication, QR redemption, loyalty accumulation, campaign participation, device or user-study validation",
+  "indexBehavior": "Selected summary appears before collapsible title list. Selecting a title collapses list and focuses/reveals corresponding CTA.",
+  "limitations": [
+    "Back restores route/filter/dismissal and scroll, but focuses the route container rather than exact originating card."
+  ]
+}

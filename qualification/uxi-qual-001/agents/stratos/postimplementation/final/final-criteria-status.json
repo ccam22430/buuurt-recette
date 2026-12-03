@@ -1,0 +1,29 @@
+{
+  "manifest": "01fe6f8493a590cd268b46d9f7bf7daacc38814a6f137f28fc6041d436404d63",
+  "decision": "Suitable for bounded comparative-study presentation only; not production GO or CIO validation",
+  "verified_targeted": [
+    "All 19 listed manifest digests match",
+    "NL/EN single+structured and index+information-first reach exact post8",
+    "index selection closes disclosure and focuses CTA",
+    "distinct category/type controls; News resolves to m2-p1 without representative substitution",
+    "meaningful recent order m1,m3,m5,m2,m4",
+    "permanent-news fixture has publication date and no end date",
+    "5 cards each362x420, no card overflow in four standard configurations",
+    "zero-post eligible campaign explanation and consent-denied omission",
+    "no page errors in four main configurations"
+  ],
+  "blocks_complete_functional_qualification": [
+    "Exact-revision broad QA results and unresolved failures must be reviewed",
+    "New independent scan versus restored-filter precedence remains unspecified",
+    "Real auth/return and original checkout/loyalty nonregression not demonstrated",
+    "Full varied content, accessibility, outside-territory and physical device checks not executed by STRATOS"
+  ],
+  "study_residuals": [
+    "Commercial fixture coherence across unrelated merchant categories",
+    "No actual human comprehension, preference, satisfaction or conversion evidence",
+    "Do not confound popup and feed bundle effects",
+    "COM and blue semantic mapping outside this exact HAB audit"
+  ],
+  "unchanged_during_targeted_run": true,
+  "changes_invalidate_opinion": true
+}

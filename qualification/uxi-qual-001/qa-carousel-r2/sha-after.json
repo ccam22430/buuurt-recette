@@ -1,0 +1,26 @@
+{
+  "files": {
+    "index.html": "c61c22ac6e15a241a45bfcd6cc5b07c360e8cefd509b02462bee2c7d13758367",
+    "hab.html": "8b6794d60464895918871d43382b15e6739ff1f29a07873a40036cfd116b22a9",
+    "app.js": "719d740bd260134248d1e12785ba022c0496fefdb960bfd00ed9afcc5a51adbf",
+    "style.css": "0df94fab3282b17e3b1fe7ce8741f78b4a4b58c0d51fcbc1e28b1c32560d5484",
+    "data.js": "4bd27e0904a5e0b0144236a7607d3ee7ac289ff3a4f30385290d50f7fb83b179",
+    "serve.mjs": "f3d6054dc911ca43fed1292d1f8e6cd9e1d4468c0e4ecaad79356d36aba0c19c",
+    "contract.json": "731ecfb09b58f8e8761b626bf97bc3213071a2fc67c4e9b5b9b6607b18a28589",
+    "README.md": "5b44d64cebd0f74bd6a2a39d259c77f59a96ce55ef30188daf504ce6d7cfe9df",
+    "validate.mjs": "ec0392a49559bbccb7366359c551c4e93f4e9763542deb0e40356bab8b6b497e",
+    "package.json": "73b563830b8307f5574c301467c4a25671809653518ace90ef0c0b241a4cbc49",
+    "assets/Nunito-Latin-400-800.woff2": "ba344451eab25b217a165363b1982048a5e5830a0daf36577973955a04cac793",
+    "assets/Nunito-OFL.txt": "580df76c95a1ec5ab878ceb25bb3d85c6a076804e9c970c8c6972aea775fdf65",
+    "assets/culture.jpg": "83f5ffbfd89ddc67bd73e30866193a6c76bdac9ae2e0f2b8e55a2bdcba74900a",
+    "assets/fashion.jpg": "5a0131c3974e64a2bcb29dee2b987626ec111330aadd6840f1d3f825c4fb73ad",
+    "assets/florist.jpg": "33ae2f3b9308af1d76848d356149415d3d0d12172cc405f47aff98c8c6c1f2f2",
+    "assets/food.jpg": "c2e8664a19aceb2ee2ab7d45ba587cf371b97dcf2923cdf96da3dff06935999d",
+    "assets/logo.jpg": "55712d56345788281f368b52a8831ad2ada5e0f380284492a78aae63e6e76028",
+    "assets/services.jpg": "21cf36f25c0f4e46fae0f4cba3170fa2d777759187da944f988455659c564ca9",
+    "assets/sport.jpg": "573074e0c3f2af2eaf43876e119510397cf70796e5dbafd11f2c3ecbaa1ec459"
+  },
+  "manifest": "1f2875616b08ea0632d30fc751e50c3d2d3aee809948a27d58f9b972e5de0428",
+  "sourceHEAD": "cf048e16dccdbd82a032483bf96b033213a2f76c",
+  "sourceHAB": "d0aad26f6fcca139ab4df0518abeaffc74380424431cedb55cffa90a7c064bfa"
+}

@@ -1,0 +1,142 @@
+{
+  "started": "2026-12-03T14:17:29.633Z",
+  "scope": "Targeted CCFD one valid priority/default announcement per merchant in universal feed; parent-supplied rule. Existing baseline data only; no source mutation.",
+  "viewport": {
+    "width": 390,
+    "height": 844
+  },
+  "checks": [
+    {
+      "locale": "nl",
+      "name": "one announcement per merchant in universal feed",
+      "status": "FAIL",
+      "cards": [
+        {
+          "merchant": "Doe-het-zelf",
+          "postId": "0",
+          "title": "€25 korting"
+        },
+        {
+          "merchant": "Doe-het-zelf",
+          "postId": "1",
+          "title": "Gereedschapsdemo"
+        },
+        {
+          "merchant": "Doe-het-zelf",
+          "postId": "2",
+          "title": "Nieuwe verfcollectie"
+        },
+        {
+          "merchant": "Bakery De Pijp",
+          "postId": "3",
+          "title": "Ontbijt bij de bakker"
+        },
+        {
+          "merchant": "Fietsen De Pijp",
+          "postId": "4",
+          "title": "Gratis demonstratie"
+        },
+        {
+          "merchant": "Vintage by Sanne",
+          "postId": "5",
+          "title": "Herfstcollectie"
+        }
+      ],
+      "merchants": {
+        "Doe-het-zelf": [
+          "0",
+          "1",
+          "2"
+        ],
+        "Bakery De Pijp": [
+          "3"
+        ],
+        "Fietsen De Pijp": [
+          "4"
+        ],
+        "Vintage by Sanne": [
+          "5"
+        ]
+      },
+      "observedCount": 6,
+      "uniqueMerchantCount": 4
+    },
+    {
+      "locale": "nl",
+      "name": "additional scanned merchant posts remain accessible through merchant post list",
+      "status": "PASS",
+      "postIds": [
+        "0",
+        "1",
+        "2"
+      ]
+    },
+    {
+      "locale": "en",
+      "name": "one announcement per merchant in universal feed",
+      "status": "FAIL",
+      "cards": [
+        {
+          "merchant": "Doe-het-zelf",
+          "postId": "0",
+          "title": "€25 off"
+        },
+        {
+          "merchant": "Doe-het-zelf",
+          "postId": "1",
+          "title": "Tool demonstration"
+        },
+        {
+          "merchant": "Doe-het-zelf",
+          "postId": "2",
+          "title": "New paint collection"
+        },
+        {
+          "merchant": "Bakery De Pijp",
+          "postId": "3",
+          "title": "Bakery breakfast"
+        },
+        {
+          "merchant": "Fietsen De Pijp",
+          "postId": "4",
+          "title": "Free demonstration"
+        },
+        {
+          "merchant": "Vintage by Sanne",
+          "postId": "5",
+          "title": "Autumn collection"
+        }
+      ],
+      "merchants": {
+        "Doe-het-zelf": [
+          "0",
+          "1",
+          "2"
+        ],
+        "Bakery De Pijp": [
+          "3"
+        ],
+        "Fietsen De Pijp": [
+          "4"
+        ],
+        "Vintage by Sanne": [
+          "5"
+        ]
+      },
+      "observedCount": 6,
+      "uniqueMerchantCount": 4
+    },
+    {
+      "locale": "en",
+      "name": "additional scanned merchant posts remain accessible through merchant post list",
+      "status": "PASS",
+      "postIds": [
+        "0",
+        "1",
+        "2"
+      ]
+    }
+  ],
+  "errors": [],
+  "finished": "2026-12-03T14:17:35.190Z"
+}

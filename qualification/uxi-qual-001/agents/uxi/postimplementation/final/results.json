@@ -1,0 +1,4546 @@
+{
+  "origin": "http://127.0.0.1:45151",
+  "before": {
+    "app.js": "5886af5a7d107d11f7b4b154c18b828107af94a0f61f07054b3cd333b8ced0ea",
+    "com.css": "5f174d19a4c8250be098f076710dbd1633b2b285f20dd1107984597ef1ec1925",
+    "com.html": "33a1145f4fec08464b07c1f45fd80a0abc9370b0c51d0ce6948afc35e7c2e70d",
+    "com.js": "3884edc2bcb2fbae1755bb174d4234f5f8fa290ad525731c5ba45cad100eefce",
+    "contract.json": "731ecfb09b58f8e8761b626bf97bc3213071a2fc67c4e9b5b9b6607b18a28589",
+    "data.js": "4bd27e0904a5e0b0144236a7607d3ee7ac289ff3a4f30385290d50f7fb83b179",
+    "hab.html": "077ffc25df02fe92a2245f6a8985d0816501417a56df33908313ed14a81165db",
+    "index.html": "b87a0311e9595e5399b7d84513c5134b1eaa89cf6c0e53865159a4a1aaa6d4ca",
+    "manifest.json": "9ab84a09047aa0f52940839e6726b78c777696007337f7aa440d674f7258ff1e",
+    "package.json": "73b563830b8307f5574c301467c4a25671809653518ace90ef0c0b241a4cbc49",
+    "producer-smoke.json": "f92798cba087bc0dba65cbedd2deaa291dd7075cb99a4b3976f96235dd936960",
+    "serve.mjs": "f3d6054dc911ca43fed1292d1f8e6cd9e1d4468c0e4ecaad79356d36aba0c19c",
+    "style.css": "357f57fd3bf577fbb1de5b8b4d77d012aa4146dfe301187770347094c1bb2d49",
+    "validate.mjs": "ec0392a49559bbccb7366359c551c4e93f4e9763542deb0e40356bab8b6b497e"
+  },
+  "after": {
+    "app.js": "5886af5a7d107d11f7b4b154c18b828107af94a0f61f07054b3cd333b8ced0ea",
+    "com.css": "5f174d19a4c8250be098f076710dbd1633b2b285f20dd1107984597ef1ec1925",
+    "com.html": "33a1145f4fec08464b07c1f45fd80a0abc9370b0c51d0ce6948afc35e7c2e70d",
+    "com.js": "3884edc2bcb2fbae1755bb174d4234f5f8fa290ad525731c5ba45cad100eefce",
+    "contract.json": "731ecfb09b58f8e8761b626bf97bc3213071a2fc67c4e9b5b9b6607b18a28589",
+    "data.js": "4bd27e0904a5e0b0144236a7607d3ee7ac289ff3a4f30385290d50f7fb83b179",
+    "hab.html": "077ffc25df02fe92a2245f6a8985d0816501417a56df33908313ed14a81165db",
+    "index.html": "b87a0311e9595e5399b7d84513c5134b1eaa89cf6c0e53865159a4a1aaa6d4ca",
+    "manifest.json": "9ab84a09047aa0f52940839e6726b78c777696007337f7aa440d674f7258ff1e",
+    "package.json": "73b563830b8307f5574c301467c4a25671809653518ace90ef0c0b241a4cbc49",
+    "producer-smoke.json": "f92798cba087bc0dba65cbedd2deaa291dd7075cb99a4b3976f96235dd936960",
+    "serve.mjs": "f3d6054dc911ca43fed1292d1f8e6cd9e1d4468c0e4ecaad79356d36aba0c19c",
+    "style.css": "357f57fd3bf577fbb1de5b8b4d77d012aa4146dfe301187770347094c1bb2d49",
+    "validate.mjs": "ec0392a49559bbccb7366359c551c4e93f4e9763542deb0e40356bab8b6b497e"
+  },
+  "results": [
+    {
+      "id": "nl-single-structured-10",
+      "errors": [],
+      "popup": {
+        "dialog": {
+          "x": 19,
+          "y": 82.609375,
+          "w": 352,
+          "h": 678.765625,
+          "bottom": 761.375
+        },
+        "scrollHeight": 679,
+        "clientHeight": 679,
+        "focus": "scan-close",
+        "close": {
+          "x": 309,
+          "y": 110.609375,
+          "w": 44,
+          "h": 47.6875,
+          "bottom": 158.296875
+        },
+        "merchant": {
+          "x": 37,
+          "y": 174.296875,
+          "w": 316,
+          "h": 44,
+          "bottom": 218.296875
+        },
+        "cta": {
+          "x": 53,
+          "y": 437.484375,
+          "w": 284,
+          "h": 44,
+          "bottom": 481.484375
+        },
+        "campaign": {
+          "x": 37,
+          "y": 699.375,
+          "w": 316,
+          "h": 44,
+          "bottom": 743.375
+        },
+        "allPostsText": "Alle berichten (10)",
+        "postTitles": [
+          "€25 korting op een reparatie"
+        ],
+        "controls": [
+          {
+            "text": "×",
+            "id": "scan-close",
+            "x": 309,
+            "y": 110.609375,
+            "w": 44,
+            "h": 47.6875,
+            "bottom": 158.296875
+          },
+          {
+            "text": "Atelier Van der Linden",
+            "id": "scan-merchant",
+            "x": 37,
+            "y": 174.296875,
+            "w": 316,
+            "h": 44,
+            "bottom": 218.296875
+          },
+          {
+            "text": "Bekijk aanbieding",
+            "id": "scan-post-cta",
+            "x": 53,
+            "y": 437.484375,
+            "w": 284,
+            "h": 44,
+            "bottom": 481.484375
+          },
+          {
+            "text": "Alle berichten (10)",
+            "id": "all-posts",
+            "x": 37,
+            "y": 511.484375,
+            "w": 316,
+            "h": 44,
+            "bottom": 555.484375
+          },
+          {
+            "text": "Verder naar de buurt",
+            "id": "continue-feed",
+            "x": 37,
+            "y": 564.484375,
+            "w": 316,
+            "h": 44,
+            "bottom": 608.484375
+          },
+          {
+            "text": "Over deze campagne",
+            "id": "campaign-link",
+            "x": 37,
+            "y": 699.375,
+            "w": 316,
+            "h": 44,
+            "bottom": 743.375
+          }
+        ]
+      },
+      "feed": {
+        "bodyWidth": 390,
+        "viewport": 390,
+        "categoryOptions": [
+          "Alles",
+          "Mode",
+          "Eten",
+          "Cultuur",
+          "Bloemen",
+          "Sport",
+          "Diensten"
+        ],
+        "cards": [
+          {
+            "merchant": "m1",
+            "post": "m1-p1",
+            "rect": {
+              "x": 14,
+              "y": 270.65625,
+              "width": 362,
+              "height": 420,
+              "top": 270.65625,
+              "right": 376,
+              "bottom": 690.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Atelier Van der Linden\n+\n♡\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nFerdinand Bolstraat 128, Amsterdam\n20 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (10)"
+          },
+          {
+            "merchant": "m2",
+            "post": "m2-p1",
+            "rect": {
+              "x": 14,
+              "y": 704.65625,
+              "width": 362,
+              "height": 420,
+              "top": 704.65625,
+              "right": 376,
+              "bottom": 1124.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Buurtbakker De Morgen\n+\n♡\nGesponsord · demo\nNIEUWS\nNieuw: persoonlijk advies voor duurzaam onderhoud\n\nGratis advies\n\nVraag in de winkel naar materialen en mogelijkheden.\n\nDoorlopend nieuws · gepubliceerd 2 december 2026\n\nAlbert Cuypstraat 42, Amsterdam\n140 m vanaf de gescande winkel\n\nLees nieuws\nAlle berichten (1)"
+          },
+          {
+            "merchant": "m3",
+            "post": "m3-p1",
+            "rect": {
+              "x": 14,
+              "y": 1138.65625,
+              "width": 362,
+              "height": 420,
+              "top": 1138.65625,
+              "right": 376,
+              "bottom": 1558.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Studio Verhalen & Cultuur\n+\n♡\nEVENEMENT\nBuurtworkshop: geef kleding een tweede leven\n\n€12 per persoon\n\nReserveer vooraf bij de winkel. Maximaal 8 deelnemers.\n\n12 december 2026 · 14:00–16:00\n\nCeintuurbaan 209, Amsterdam\n260 m vanaf de gescande winkel\n\nBekijk evenement\nAlle berichten (1)"
+          },
+          {
+            "merchant": "m4",
+            "post": "m4-p1",
+            "rect": {
+              "x": 14,
+              "y": 1572.65625,
+              "width": 362,
+              "height": 420,
+              "top": 1572.65625,
+              "right": 376,
+              "bottom": 1992.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Bloemen aan het Plein\n+\n♡\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nVan Woustraat 87, Amsterdam\n340 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (1)"
+          },
+          {
+            "merchant": "m5",
+            "post": "m5-p1",
+            "rect": {
+              "x": 14,
+              "y": 2006.65625,
+              "width": 362,
+              "height": 420,
+              "top": 2006.65625,
+              "right": 376,
+              "bottom": 2426.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Bewegen in de Buurt\n+\n♡\nGesponsord · demo\nEVENEMENT\nBuurtworkshop: geef kleding een tweede leven\n\n€12 per persoon\n\nReserveer vooraf bij de winkel. Maximaal 8 deelnemers.\n\n12 december 2026 · 14:00–16:00\n\nSarphatipark 16, Amsterdam\n480 m vanaf de gescande winkel\n\nBekijk evenement\nAlle berichten (1)"
+          }
+        ],
+        "focus": "route-view",
+        "controls": [
+          {
+            "text": "Atelier Van der Linden",
+            "rect": {
+              "x": 42,
+              "y": 285.65625,
+              "width": 170.59375,
+              "height": 44,
+              "top": 285.65625,
+              "right": 212.59375,
+              "bottom": 329.65625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 285.65625,
+              "width": 44,
+              "height": 44,
+              "top": 285.65625,
+              "right": 312,
+              "bottom": 329.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 285.65625,
+              "width": 44,
+              "height": 44,
+              "top": 285.65625,
+              "right": 361,
+              "bottom": 329.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Bekijk aanbieding",
+            "rect": {
+              "x": 29,
+              "y": 631.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 631.65625,
+              "right": 191.5,
+              "bottom": 675.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (10)",
+            "rect": {
+              "x": 198.5,
+              "y": 631.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 631.65625,
+              "right": 361,
+              "bottom": 675.65625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Buurtbakker De Morgen",
+            "rect": {
+              "x": 42,
+              "y": 719.65625,
+              "width": 183.671875,
+              "height": 44,
+              "top": 719.65625,
+              "right": 225.671875,
+              "bottom": 763.65625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 719.65625,
+              "width": 44,
+              "height": 44,
+              "top": 719.65625,
+              "right": 312,
+              "bottom": 763.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 719.65625,
+              "width": 44,
+              "height": 44,
+              "top": 719.65625,
+              "right": 361,
+              "bottom": 763.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Lees nieuws",
+            "rect": {
+              "x": 29,
+              "y": 1065.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1065.65625,
+              "right": 191.5,
+              "bottom": 1109.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1065.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1065.65625,
+              "right": 361,
+              "bottom": 1109.65625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Studio Verhalen & Cultuur",
+            "rect": {
+              "x": 42,
+              "y": 1153.65625,
+              "width": 199.984375,
+              "height": 44,
+              "top": 1153.65625,
+              "right": 241.984375,
+              "bottom": 1197.65625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 1153.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1153.65625,
+              "right": 312,
+              "bottom": 1197.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 1153.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1153.65625,
+              "right": 361,
+              "bottom": 1197.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Bekijk evenement",
+            "rect": {
+              "x": 29,
+              "y": 1499.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1499.65625,
+              "right": 191.5,
+              "bottom": 1543.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1499.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1499.65625,
+              "right": 361,
+              "bottom": 1543.65625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Bloemen aan het Plein",
+            "rect": {
+              "x": 42,
+              "y": 1587.65625,
+              "width": 171.03125,
+              "height": 44,
+              "top": 1587.65625,
+              "right": 213.03125,
+              "bottom": 1631.65625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 1587.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1587.65625,
+              "right": 312,
+              "bottom": 1631.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 1587.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1587.65625,
+              "right": 361,
+              "bottom": 1631.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Bekijk aanbieding",
+            "rect": {
+              "x": 29,
+              "y": 1933.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1933.65625,
+              "right": 191.5,
+              "bottom": 1977.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1933.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1933.65625,
+              "right": 361,
+              "bottom": 1977.65625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Bewegen in de Buurt",
+            "rect": {
+              "x": 42,
+              "y": 2021.65625,
+              "width": 159.546875,
+              "height": 44,
+              "top": 2021.65625,
+              "right": 201.546875,
+              "bottom": 2065.65625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 2021.65625,
+              "width": 44,
+              "height": 44,
+              "top": 2021.65625,
+              "right": 312,
+              "bottom": 2065.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 2021.65625,
+              "width": 44,
+              "height": 44,
+              "top": 2021.65625,
+              "right": 361,
+              "bottom": 2065.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Bekijk evenement",
+            "rect": {
+              "x": 29,
+              "y": 2367.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 2367.65625,
+              "right": 191.5,
+              "bottom": 2411.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 2367.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 2367.65625,
+              "right": 361,
+              "bottom": 2411.65625,
+              "left": 198.5
+            }
+          }
+        ]
+      },
+      "filters": {
+        "news": [
+          {
+            "m": "m2",
+            "type": "Nieuws"
+          }
+        ],
+        "recent": [
+          "m1",
+          "m3",
+          "m5",
+          "m2",
+          "m4"
+        ],
+        "distance": [
+          "m1",
+          "m2",
+          "m3",
+          "m4",
+          "m5"
+        ]
+      },
+      "detail": {
+        "url": "http://127.0.0.1:45151/hab.html?lang=nl&popup=single&feed=structured&posts=10&module=1&consent=1&active=1#detail/m1-p1",
+        "h1": "€25 korting op een reparatie"
+      },
+      "afterBack": {
+        "hash": "",
+        "focus": "route-view",
+        "dialog": false
+      },
+      "syntheticLong": {
+        "synthetic": true,
+        "bodyWidth": 390,
+        "cards": [
+          {
+            "w": 362,
+            "h": 534
+          },
+          {
+            "w": 362,
+            "h": 534
+          },
+          {
+            "w": 362,
+            "h": 534
+          },
+          {
+            "w": 362,
+            "h": 534
+          },
+          {
+            "w": 362,
+            "h": 534
+          }
+        ],
+        "announcementBottom": 686.59375,
+        "footerTop": 707.28125
+      },
+      "keyboard": [
+        {
+          "id": "scan-merchant",
+          "tag": "A",
+          "inDialog": true
+        },
+        {
+          "id": "scan-post-cta",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "all-posts",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "continue-feed",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "campaign-link",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "",
+          "tag": "BODY",
+          "inDialog": false
+        },
+        {
+          "id": "scan-close",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "scan-merchant",
+          "tag": "A",
+          "inDialog": true
+        },
+        {
+          "id": "scan-post-cta",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "all-posts",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "continue-feed",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "campaign-link",
+          "tag": "BUTTON",
+          "inDialog": true
+        }
+      ],
+      "focusWrap": {
+        "id": "continue-feed",
+        "inDialog": true
+      },
+      "escape": {
+        "open": false,
+        "active": "BODY#"
+      }
+    },
+    {
+      "id": "en-single-structured-10",
+      "errors": [],
+      "popup": {
+        "dialog": {
+          "x": 19,
+          "y": 72.859375,
+          "w": 352,
+          "h": 698.265625,
+          "bottom": 771.125
+        },
+        "scrollHeight": 698,
+        "clientHeight": 698,
+        "focus": "scan-close",
+        "close": {
+          "x": 309,
+          "y": 100.859375,
+          "w": 44,
+          "h": 47.6875,
+          "bottom": 148.546875
+        },
+        "merchant": {
+          "x": 37,
+          "y": 164.546875,
+          "w": 316,
+          "h": 44,
+          "bottom": 208.546875
+        },
+        "cta": {
+          "x": 53,
+          "y": 401.34375,
+          "w": 284,
+          "h": 44,
+          "bottom": 445.34375
+        },
+        "campaign": {
+          "x": 37,
+          "y": 709.125,
+          "w": 316,
+          "h": 44,
+          "bottom": 753.125
+        },
+        "allPostsText": "All posts (10)",
+        "postTitles": [
+          "€25 off a repair"
+        ],
+        "controls": [
+          {
+            "text": "×",
+            "id": "scan-close",
+            "x": 309,
+            "y": 100.859375,
+            "w": 44,
+            "h": 47.6875,
+            "bottom": 148.546875
+          },
+          {
+            "text": "Atelier Van der Linden",
+            "id": "scan-merchant",
+            "x": 37,
+            "y": 164.546875,
+            "w": 316,
+            "h": 44,
+            "bottom": 208.546875
+          },
+          {
+            "text": "View offer",
+            "id": "scan-post-cta",
+            "x": 53,
+            "y": 401.34375,
+            "w": 284,
+            "h": 44,
+            "bottom": 445.34375
+          },
+          {
+            "text": "All posts (10)",
+            "id": "all-posts",
+            "x": 37,
+            "y": 475.34375,
+            "w": 316,
+            "h": 44,
+            "bottom": 519.34375
+          },
+          {
+            "text": "Continue to the neighbourhood",
+            "id": "continue-feed",
+            "x": 37,
+            "y": 528.34375,
+            "w": 316,
+            "h": 44,
+            "bottom": 572.34375
+          },
+          {
+            "text": "About this campaign",
+            "id": "campaign-link",
+            "x": 37,
+            "y": 709.125,
+            "w": 316,
+            "h": 44,
+            "bottom": 753.125
+          }
+        ]
+      },
+      "feed": {
+        "bodyWidth": 390,
+        "viewport": 390,
+        "categoryOptions": [
+          "All",
+          "Fashion",
+          "Food",
+          "Culture",
+          "Flowers",
+          "Sport",
+          "Services"
+        ],
+        "cards": [
+          {
+            "merchant": "m1",
+            "post": "m1-p1",
+            "rect": {
+              "x": 14,
+              "y": 251.765625,
+              "width": 362,
+              "height": 420,
+              "top": 251.765625,
+              "right": 376,
+              "bottom": 671.765625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Atelier Van der Linden\n+\n♡\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nFerdinand Bolstraat 128, Amsterdam\n20 m from the scanned shop\n\nView offer\nAll posts (10)"
+          },
+          {
+            "merchant": "m2",
+            "post": "m2-p1",
+            "rect": {
+              "x": 14,
+              "y": 685.765625,
+              "width": 362,
+              "height": 420,
+              "top": 685.765625,
+              "right": 376,
+              "bottom": 1105.765625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Buurtbakker De Morgen\n+\n♡\nSponsored · demo\nNEWS\nNew: personal advice for sustainable care\n\nFree advice\n\nAsk in the shop about materials and options.\n\nOngoing news · published 2 December 2026\n\nAlbert Cuypstraat 42, Amsterdam\n140 m from the scanned shop\n\nRead news\nAll posts (1)"
+          },
+          {
+            "merchant": "m3",
+            "post": "m3-p1",
+            "rect": {
+              "x": 14,
+              "y": 1119.765625,
+              "width": 362,
+              "height": 420,
+              "top": 1119.765625,
+              "right": 376,
+              "bottom": 1539.765625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Studio Verhalen & Cultuur\n+\n♡\nEVENT\nNeighbourhood workshop: give clothes a second life\n\n€12 per person\n\nBook ahead with the shop. Up to 8 participants.\n\n12 December 2026 · 14:00–16:00\n\nCeintuurbaan 209, Amsterdam\n260 m from the scanned shop\n\nView event\nAll posts (1)"
+          },
+          {
+            "merchant": "m4",
+            "post": "m4-p1",
+            "rect": {
+              "x": 14,
+              "y": 1553.765625,
+              "width": 362,
+              "height": 420,
+              "top": 1553.765625,
+              "right": 376,
+              "bottom": 1973.765625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Bloemen aan het Plein\n+\n♡\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nVan Woustraat 87, Amsterdam\n340 m from the scanned shop\n\nView offer\nAll posts (1)"
+          },
+          {
+            "merchant": "m5",
+            "post": "m5-p1",
+            "rect": {
+              "x": 14,
+              "y": 1987.765625,
+              "width": 362,
+              "height": 420,
+              "top": 1987.765625,
+              "right": 376,
+              "bottom": 2407.765625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Bewegen in de Buurt\n+\n♡\nSponsored · demo\nEVENT\nNeighbourhood workshop: give clothes a second life\n\n€12 per person\n\nBook ahead with the shop. Up to 8 participants.\n\n12 December 2026 · 14:00–16:00\n\nSarphatipark 16, Amsterdam\n480 m from the scanned shop\n\nView event\nAll posts (1)"
+          }
+        ],
+        "focus": "route-view",
+        "controls": [
+          {
+            "text": "Atelier Van der Linden",
+            "rect": {
+              "x": 42,
+              "y": 266.765625,
+              "width": 170.59375,
+              "height": 44,
+              "top": 266.765625,
+              "right": 212.59375,
+              "bottom": 310.765625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 266.765625,
+              "width": 44,
+              "height": 44,
+              "top": 266.765625,
+              "right": 312,
+              "bottom": 310.765625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 266.765625,
+              "width": 44,
+              "height": 44,
+              "top": 266.765625,
+              "right": 361,
+              "bottom": 310.765625,
+              "left": 317
+            }
+          },
+          {
+            "text": "View offer",
+            "rect": {
+              "x": 29,
+              "y": 612.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 612.765625,
+              "right": 191.5,
+              "bottom": 656.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "All posts (10)",
+            "rect": {
+              "x": 198.5,
+              "y": 612.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 612.765625,
+              "right": 361,
+              "bottom": 656.765625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Buurtbakker De Morgen",
+            "rect": {
+              "x": 42,
+              "y": 700.765625,
+              "width": 183.671875,
+              "height": 44,
+              "top": 700.765625,
+              "right": 225.671875,
+              "bottom": 744.765625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 700.765625,
+              "width": 44,
+              "height": 44,
+              "top": 700.765625,
+              "right": 312,
+              "bottom": 744.765625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 700.765625,
+              "width": 44,
+              "height": 44,
+              "top": 700.765625,
+              "right": 361,
+              "bottom": 744.765625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Read news",
+            "rect": {
+              "x": 29,
+              "y": 1046.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1046.765625,
+              "right": 191.5,
+              "bottom": 1090.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "All posts (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1046.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1046.765625,
+              "right": 361,
+              "bottom": 1090.765625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Studio Verhalen & Cultuur",
+            "rect": {
+              "x": 42,
+              "y": 1134.765625,
+              "width": 199.984375,
+              "height": 44,
+              "top": 1134.765625,
+              "right": 241.984375,
+              "bottom": 1178.765625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 1134.765625,
+              "width": 44,
+              "height": 44,
+              "top": 1134.765625,
+              "right": 312,
+              "bottom": 1178.765625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 1134.765625,
+              "width": 44,
+              "height": 44,
+              "top": 1134.765625,
+              "right": 361,
+              "bottom": 1178.765625,
+              "left": 317
+            }
+          },
+          {
+            "text": "View event",
+            "rect": {
+              "x": 29,
+              "y": 1480.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1480.765625,
+              "right": 191.5,
+              "bottom": 1524.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "All posts (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1480.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1480.765625,
+              "right": 361,
+              "bottom": 1524.765625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Bloemen aan het Plein",
+            "rect": {
+              "x": 42,
+              "y": 1568.765625,
+              "width": 171.03125,
+              "height": 44,
+              "top": 1568.765625,
+              "right": 213.03125,
+              "bottom": 1612.765625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 1568.765625,
+              "width": 44,
+              "height": 44,
+              "top": 1568.765625,
+              "right": 312,
+              "bottom": 1612.765625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 1568.765625,
+              "width": 44,
+              "height": 44,
+              "top": 1568.765625,
+              "right": 361,
+              "bottom": 1612.765625,
+              "left": 317
+            }
+          },
+          {
+            "text": "View offer",
+            "rect": {
+              "x": 29,
+              "y": 1914.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1914.765625,
+              "right": 191.5,
+              "bottom": 1958.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "All posts (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1914.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1914.765625,
+              "right": 361,
+              "bottom": 1958.765625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Bewegen in de Buurt",
+            "rect": {
+              "x": 42,
+              "y": 2002.765625,
+              "width": 159.546875,
+              "height": 44,
+              "top": 2002.765625,
+              "right": 201.546875,
+              "bottom": 2046.765625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 2002.765625,
+              "width": 44,
+              "height": 44,
+              "top": 2002.765625,
+              "right": 312,
+              "bottom": 2046.765625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 2002.765625,
+              "width": 44,
+              "height": 44,
+              "top": 2002.765625,
+              "right": 361,
+              "bottom": 2046.765625,
+              "left": 317
+            }
+          },
+          {
+            "text": "View event",
+            "rect": {
+              "x": 29,
+              "y": 2348.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 2348.765625,
+              "right": 191.5,
+              "bottom": 2392.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "All posts (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 2348.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 2348.765625,
+              "right": 361,
+              "bottom": 2392.765625,
+              "left": 198.5
+            }
+          }
+        ]
+      },
+      "filters": {
+        "news": [
+          {
+            "m": "m2",
+            "type": "News"
+          }
+        ],
+        "recent": [
+          "m1",
+          "m3",
+          "m5",
+          "m2",
+          "m4"
+        ],
+        "distance": [
+          "m1",
+          "m2",
+          "m3",
+          "m4",
+          "m5"
+        ]
+      },
+      "detail": {
+        "url": "http://127.0.0.1:45151/hab.html?lang=en&popup=single&feed=structured&posts=10&module=1&consent=1&active=1#detail/m1-p1",
+        "h1": "€25 off a repair"
+      },
+      "afterBack": {
+        "hash": "",
+        "focus": "route-view",
+        "dialog": false
+      },
+      "keyboard": [
+        {
+          "id": "scan-merchant",
+          "tag": "A",
+          "inDialog": true
+        },
+        {
+          "id": "scan-post-cta",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "all-posts",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "continue-feed",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "campaign-link",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "",
+          "tag": "BODY",
+          "inDialog": false
+        },
+        {
+          "id": "scan-close",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "scan-merchant",
+          "tag": "A",
+          "inDialog": true
+        },
+        {
+          "id": "scan-post-cta",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "all-posts",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "continue-feed",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "campaign-link",
+          "tag": "BUTTON",
+          "inDialog": true
+        }
+      ],
+      "focusWrap": {
+        "id": "continue-feed",
+        "inDialog": true
+      },
+      "escape": {
+        "open": false,
+        "active": "BUTTON#continue-feed"
+      }
+    },
+    {
+      "id": "nl-single-side-10",
+      "errors": [],
+      "popup": {
+        "dialog": {
+          "x": 19,
+          "y": 82.609375,
+          "w": 352,
+          "h": 678.765625,
+          "bottom": 761.375
+        },
+        "scrollHeight": 679,
+        "clientHeight": 679,
+        "focus": "scan-close",
+        "close": {
+          "x": 309,
+          "y": 110.609375,
+          "w": 44,
+          "h": 47.6875,
+          "bottom": 158.296875
+        },
+        "merchant": {
+          "x": 37,
+          "y": 174.296875,
+          "w": 316,
+          "h": 44,
+          "bottom": 218.296875
+        },
+        "cta": {
+          "x": 53,
+          "y": 437.484375,
+          "w": 284,
+          "h": 44,
+          "bottom": 481.484375
+        },
+        "campaign": {
+          "x": 37,
+          "y": 699.375,
+          "w": 316,
+          "h": 44,
+          "bottom": 743.375
+        },
+        "allPostsText": "Alle berichten (10)",
+        "postTitles": [
+          "€25 korting op een reparatie"
+        ],
+        "controls": [
+          {
+            "text": "×",
+            "id": "scan-close",
+            "x": 309,
+            "y": 110.609375,
+            "w": 44,
+            "h": 47.6875,
+            "bottom": 158.296875
+          },
+          {
+            "text": "Atelier Van der Linden",
+            "id": "scan-merchant",
+            "x": 37,
+            "y": 174.296875,
+            "w": 316,
+            "h": 44,
+            "bottom": 218.296875
+          },
+          {
+            "text": "Bekijk aanbieding",
+            "id": "scan-post-cta",
+            "x": 53,
+            "y": 437.484375,
+            "w": 284,
+            "h": 44,
+            "bottom": 481.484375
+          },
+          {
+            "text": "Alle berichten (10)",
+            "id": "all-posts",
+            "x": 37,
+            "y": 511.484375,
+            "w": 316,
+            "h": 44,
+            "bottom": 555.484375
+          },
+          {
+            "text": "Verder naar de buurt",
+            "id": "continue-feed",
+            "x": 37,
+            "y": 564.484375,
+            "w": 316,
+            "h": 44,
+            "bottom": 608.484375
+          },
+          {
+            "text": "Over deze campagne",
+            "id": "campaign-link",
+            "x": 37,
+            "y": 699.375,
+            "w": 316,
+            "h": 44,
+            "bottom": 743.375
+          }
+        ]
+      },
+      "feed": {
+        "bodyWidth": 390,
+        "viewport": 390,
+        "categoryOptions": [
+          "Alles",
+          "Mode",
+          "Eten",
+          "Cultuur",
+          "Bloemen",
+          "Sport",
+          "Diensten"
+        ],
+        "cards": [
+          {
+            "merchant": "m1",
+            "post": "m1-p1",
+            "rect": {
+              "x": 14,
+              "y": 270.65625,
+              "width": 362,
+              "height": 420,
+              "top": 270.65625,
+              "right": 376,
+              "bottom": 690.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Atelier Van der Linden\n+\n♡\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nFerdinand Bolstraat 128, Amsterdam\n20 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (10)"
+          },
+          {
+            "merchant": "m2",
+            "post": "m2-p1",
+            "rect": {
+              "x": 14,
+              "y": 704.65625,
+              "width": 362,
+              "height": 420,
+              "top": 704.65625,
+              "right": 376,
+              "bottom": 1124.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Buurtbakker De Morgen\n+\n♡\nGesponsord · demo\nNIEUWS\nNieuw: persoonlijk advies voor duurzaam onderhoud\n\nGratis advies\n\nVraag in de winkel naar materialen en mogelijkheden.\n\nDoorlopend nieuws · gepubliceerd 2 december 2026\n\nAlbert Cuypstraat 42, Amsterdam\n140 m vanaf de gescande winkel\n\nLees nieuws\nAlle berichten (1)"
+          },
+          {
+            "merchant": "m3",
+            "post": "m3-p1",
+            "rect": {
+              "x": 14,
+              "y": 1138.65625,
+              "width": 362,
+              "height": 420,
+              "top": 1138.65625,
+              "right": 376,
+              "bottom": 1558.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Studio Verhalen & Cultuur\n+\n♡\nEVENEMENT\nBuurtworkshop: geef kleding een tweede leven\n\n€12 per persoon\n\nReserveer vooraf bij de winkel. Maximaal 8 deelnemers.\n\n12 december 2026 · 14:00–16:00\n\nCeintuurbaan 209, Amsterdam\n260 m vanaf de gescande winkel\n\nBekijk evenement\nAlle berichten (1)"
+          },
+          {
+            "merchant": "m4",
+            "post": "m4-p1",
+            "rect": {
+              "x": 14,
+              "y": 1572.65625,
+              "width": 362,
+              "height": 420,
+              "top": 1572.65625,
+              "right": 376,
+              "bottom": 1992.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Bloemen aan het Plein\n+\n♡\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nVan Woustraat 87, Amsterdam\n340 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (1)"
+          },
+          {
+            "merchant": "m5",
+            "post": "m5-p1",
+            "rect": {
+              "x": 14,
+              "y": 2006.65625,
+              "width": 362,
+              "height": 420,
+              "top": 2006.65625,
+              "right": 376,
+              "bottom": 2426.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Bewegen in de Buurt\n+\n♡\nGesponsord · demo\nEVENEMENT\nBuurtworkshop: geef kleding een tweede leven\n\n€12 per persoon\n\nReserveer vooraf bij de winkel. Maximaal 8 deelnemers.\n\n12 december 2026 · 14:00–16:00\n\nSarphatipark 16, Amsterdam\n480 m vanaf de gescande winkel\n\nBekijk evenement\nAlle berichten (1)"
+          }
+        ],
+        "focus": "route-view",
+        "controls": [
+          {
+            "text": "Atelier Van der Linden",
+            "rect": {
+              "x": 29,
+              "y": 285.65625,
+              "width": 170.59375,
+              "height": 44,
+              "top": 285.65625,
+              "right": 199.59375,
+              "bottom": 329.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 285.65625,
+              "width": 44,
+              "height": 44,
+              "top": 285.65625,
+              "right": 312,
+              "bottom": 329.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 285.65625,
+              "width": 44,
+              "height": 44,
+              "top": 285.65625,
+              "right": 361,
+              "bottom": 329.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Bekijk aanbieding",
+            "rect": {
+              "x": 29,
+              "y": 631.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 631.65625,
+              "right": 191.5,
+              "bottom": 675.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (10)",
+            "rect": {
+              "x": 198.5,
+              "y": 631.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 631.65625,
+              "right": 361,
+              "bottom": 675.65625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Buurtbakker De Morgen",
+            "rect": {
+              "x": 29,
+              "y": 719.65625,
+              "width": 183.671875,
+              "height": 44,
+              "top": 719.65625,
+              "right": 212.671875,
+              "bottom": 763.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 719.65625,
+              "width": 44,
+              "height": 44,
+              "top": 719.65625,
+              "right": 312,
+              "bottom": 763.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 719.65625,
+              "width": 44,
+              "height": 44,
+              "top": 719.65625,
+              "right": 361,
+              "bottom": 763.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Lees nieuws",
+            "rect": {
+              "x": 29,
+              "y": 1065.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1065.65625,
+              "right": 191.5,
+              "bottom": 1109.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1065.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1065.65625,
+              "right": 361,
+              "bottom": 1109.65625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Studio Verhalen & Cultuur",
+            "rect": {
+              "x": 29,
+              "y": 1153.65625,
+              "width": 199.984375,
+              "height": 44,
+              "top": 1153.65625,
+              "right": 228.984375,
+              "bottom": 1197.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 1153.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1153.65625,
+              "right": 312,
+              "bottom": 1197.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 1153.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1153.65625,
+              "right": 361,
+              "bottom": 1197.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Bekijk evenement",
+            "rect": {
+              "x": 29,
+              "y": 1499.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1499.65625,
+              "right": 191.5,
+              "bottom": 1543.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1499.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1499.65625,
+              "right": 361,
+              "bottom": 1543.65625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Bloemen aan het Plein",
+            "rect": {
+              "x": 29,
+              "y": 1587.65625,
+              "width": 171.03125,
+              "height": 44,
+              "top": 1587.65625,
+              "right": 200.03125,
+              "bottom": 1631.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 1587.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1587.65625,
+              "right": 312,
+              "bottom": 1631.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 1587.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1587.65625,
+              "right": 361,
+              "bottom": 1631.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Bekijk aanbieding",
+            "rect": {
+              "x": 29,
+              "y": 1933.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1933.65625,
+              "right": 191.5,
+              "bottom": 1977.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1933.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1933.65625,
+              "right": 361,
+              "bottom": 1977.65625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Bewegen in de Buurt",
+            "rect": {
+              "x": 29,
+              "y": 2021.65625,
+              "width": 159.546875,
+              "height": 44,
+              "top": 2021.65625,
+              "right": 188.546875,
+              "bottom": 2065.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 2021.65625,
+              "width": 44,
+              "height": 44,
+              "top": 2021.65625,
+              "right": 312,
+              "bottom": 2065.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 2021.65625,
+              "width": 44,
+              "height": 44,
+              "top": 2021.65625,
+              "right": 361,
+              "bottom": 2065.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Bekijk evenement",
+            "rect": {
+              "x": 29,
+              "y": 2367.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 2367.65625,
+              "right": 191.5,
+              "bottom": 2411.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 2367.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 2367.65625,
+              "right": 361,
+              "bottom": 2411.65625,
+              "left": 198.5
+            }
+          }
+        ]
+      },
+      "filters": {
+        "news": [
+          {
+            "m": "m2",
+            "type": "Nieuws"
+          }
+        ],
+        "recent": [
+          "m1",
+          "m3",
+          "m5",
+          "m2",
+          "m4"
+        ],
+        "distance": [
+          "m1",
+          "m2",
+          "m3",
+          "m4",
+          "m5"
+        ]
+      },
+      "detail": {
+        "url": "http://127.0.0.1:45151/hab.html?lang=nl&popup=single&feed=side&posts=10&module=1&consent=1&active=1#detail/m1-p1",
+        "h1": "€25 korting op een reparatie"
+      },
+      "afterBack": {
+        "hash": "",
+        "focus": "route-view",
+        "dialog": false
+      },
+      "syntheticLong": {
+        "synthetic": true,
+        "bodyWidth": 390,
+        "cards": [
+          {
+            "w": 362,
+            "h": 515
+          },
+          {
+            "w": 362,
+            "h": 515
+          },
+          {
+            "w": 362,
+            "h": 515
+          },
+          {
+            "w": 362,
+            "h": 515
+          },
+          {
+            "w": 362,
+            "h": 515
+          }
+        ],
+        "announcementBottom": 678.796875,
+        "footerTop": 688.28125
+      },
+      "keyboard": [
+        {
+          "id": "scan-merchant",
+          "tag": "A",
+          "inDialog": true
+        },
+        {
+          "id": "scan-post-cta",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "all-posts",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "continue-feed",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "campaign-link",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "",
+          "tag": "BODY",
+          "inDialog": false
+        },
+        {
+          "id": "scan-close",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "scan-merchant",
+          "tag": "A",
+          "inDialog": true
+        },
+        {
+          "id": "scan-post-cta",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "all-posts",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "continue-feed",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "campaign-link",
+          "tag": "BUTTON",
+          "inDialog": true
+        }
+      ],
+      "focusWrap": {
+        "id": "continue-feed",
+        "inDialog": true
+      },
+      "escape": {
+        "open": false,
+        "active": "BUTTON#continue-feed"
+      }
+    },
+    {
+      "id": "nl-index-info-10",
+      "errors": [],
+      "popup": {
+        "dialog": {
+          "x": 19,
+          "y": 54.8125,
+          "w": 352,
+          "h": 734.359375,
+          "bottom": 789.171875
+        },
+        "scrollHeight": 734,
+        "clientHeight": 734,
+        "focus": "scan-close",
+        "close": {
+          "x": 309,
+          "y": 82.8125,
+          "w": 44,
+          "h": 47.6875,
+          "bottom": 130.5
+        },
+        "merchant": {
+          "x": 37,
+          "y": 146.5,
+          "w": 316,
+          "h": 44,
+          "bottom": 190.5
+        },
+        "cta": {
+          "x": 53,
+          "y": 409.6875,
+          "w": 284,
+          "h": 44,
+          "bottom": 453.6875
+        },
+        "campaign": {
+          "x": 37,
+          "y": 727.171875,
+          "w": 316,
+          "h": 44,
+          "bottom": 771.171875
+        },
+        "allPostsText": "Alle berichten (10)",
+        "postTitles": [
+          "€25 korting op een reparatie"
+        ],
+        "controls": [
+          {
+            "text": "×",
+            "id": "scan-close",
+            "x": 309,
+            "y": 82.8125,
+            "w": 44,
+            "h": 47.6875,
+            "bottom": 130.5
+          },
+          {
+            "text": "Atelier Van der Linden",
+            "id": "scan-merchant",
+            "x": 37,
+            "y": 146.5,
+            "w": 316,
+            "h": 44,
+            "bottom": 190.5
+          },
+          {
+            "text": "Bekijk aanbieding",
+            "id": "scan-post-cta",
+            "x": 53,
+            "y": 409.6875,
+            "w": 284,
+            "h": 44,
+            "bottom": 453.6875
+          },
+          {
+            "text": "1. €25 korting op een reparatie",
+            "id": "",
+            "x": 37,
+            "y": 525.28125,
+            "w": 316,
+            "h": 44,
+            "bottom": 569.28125
+          },
+          {
+            "text": "2. Nieuw: persoonlijk advies voor duurzaam onderhoud",
+            "id": "",
+            "x": 37,
+            "y": 576.28125,
+            "w": 316,
+            "h": 61.1875,
+            "bottom": 637.46875
+          },
+          {
+            "text": "3. Buurtworkshop: geef kleding een tweede leven",
+            "id": "",
+            "x": 37,
+            "y": 644.46875,
+            "w": 316,
+            "h": 61.1875,
+            "bottom": 705.65625
+          },
+          {
+            "text": "4. Reparatie van je favoriete winterjas",
+            "id": "",
+            "x": 37,
+            "y": 712.65625,
+            "w": 316,
+            "h": 44,
+            "bottom": 756.65625
+          },
+          {
+            "text": "5. Kennismaken met het atelier",
+            "id": "",
+            "x": 37,
+            "y": 763.65625,
+            "w": 316,
+            "h": 44,
+            "bottom": 807.65625
+          },
+          {
+            "text": "6. Samen textiel herstellen",
+            "id": "",
+            "x": 37,
+            "y": 814.65625,
+            "w": 316,
+            "h": 44,
+            "bottom": 858.65625
+          },
+          {
+            "text": "7. Onderhoud voor elk seizoen",
+            "id": "",
+            "x": 37,
+            "y": 865.65625,
+            "w": 316,
+            "h": 44,
+            "bottom": 909.65625
+          },
+          {
+            "text": "8. Ontmoet de makers uit de buurt",
+            "id": "",
+            "x": 37,
+            "y": 916.65625,
+            "w": 316,
+            "h": 44,
+            "bottom": 960.65625
+          },
+          {
+            "text": "9. Creatieve zaterdagmiddag",
+            "id": "",
+            "x": 37,
+            "y": 967.65625,
+            "w": 316,
+            "h": 44,
+            "bottom": 1011.65625
+          },
+          {
+            "text": "10. Advies over zorgvuldig hergebruik",
+            "id": "",
+            "x": 37,
+            "y": 1018.65625,
+            "w": 316,
+            "h": 44,
+            "bottom": 1062.65625
+          },
+          {
+            "text": "Alle berichten (10)",
+            "id": "all-posts",
+            "x": 37,
+            "y": 539.28125,
+            "w": 316,
+            "h": 44,
+            "bottom": 583.28125
+          },
+          {
+            "text": "Verder naar de buurt",
+            "id": "continue-feed",
+            "x": 37,
+            "y": 592.28125,
+            "w": 316,
+            "h": 44,
+            "bottom": 636.28125
+          },
+          {
+            "text": "Over deze campagne",
+            "id": "campaign-link",
+            "x": 37,
+            "y": 727.171875,
+            "w": 316,
+            "h": 44,
+            "bottom": 771.171875
+          }
+        ]
+      },
+      "afterSelect8": {
+        "focus": "<button id=\"scan-post-cta\" class=\"primary\" data-action=\"detail\" data-post=\"m1-p8\">Lees nieuws</button>",
+        "ctaRect": {
+          "x": 53,
+          "y": 418.46875,
+          "width": 284,
+          "height": 44,
+          "top": 418.46875,
+          "right": 337,
+          "bottom": 462.46875,
+          "left": 53
+        },
+        "dialogRect": {
+          "x": 19,
+          "y": 46.046875,
+          "width": 352,
+          "height": 751.90625,
+          "top": 46.046875,
+          "right": 371,
+          "bottom": 797.953125,
+          "left": 19
+        },
+        "title": "Ontmoet de makers uit de buurt",
+        "ctaId": "m1-p8",
+        "scroll": 0
+      },
+      "feed": {
+        "bodyWidth": 390,
+        "viewport": 390,
+        "categoryOptions": [
+          "Alles",
+          "Mode",
+          "Eten",
+          "Cultuur",
+          "Bloemen",
+          "Sport",
+          "Diensten"
+        ],
+        "cards": [
+          {
+            "merchant": "m1",
+            "post": "m1-p1",
+            "rect": {
+              "x": 14,
+              "y": 270.65625,
+              "width": 362,
+              "height": 420,
+              "top": 270.65625,
+              "right": 376,
+              "bottom": 690.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Atelier Van der Linden\n+\n♡\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nFerdinand Bolstraat 128, Amsterdam\n20 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (10)"
+          },
+          {
+            "merchant": "m2",
+            "post": "m2-p1",
+            "rect": {
+              "x": 14,
+              "y": 704.65625,
+              "width": 362,
+              "height": 420,
+              "top": 704.65625,
+              "right": 376,
+              "bottom": 1124.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Buurtbakker De Morgen\n+\n♡\nGesponsord · demo\nNIEUWS\nNieuw: persoonlijk advies voor duurzaam onderhoud\n\nGratis advies\n\nVraag in de winkel naar materialen en mogelijkheden.\n\nDoorlopend nieuws · gepubliceerd 2 december 2026\n\nAlbert Cuypstraat 42, Amsterdam\n140 m vanaf de gescande winkel\n\nLees nieuws\nAlle berichten (1)"
+          },
+          {
+            "merchant": "m3",
+            "post": "m3-p1",
+            "rect": {
+              "x": 14,
+              "y": 1138.65625,
+              "width": 362,
+              "height": 420,
+              "top": 1138.65625,
+              "right": 376,
+              "bottom": 1558.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Studio Verhalen & Cultuur\n+\n♡\nEVENEMENT\nBuurtworkshop: geef kleding een tweede leven\n\n€12 per persoon\n\nReserveer vooraf bij de winkel. Maximaal 8 deelnemers.\n\n12 december 2026 · 14:00–16:00\n\nCeintuurbaan 209, Amsterdam\n260 m vanaf de gescande winkel\n\nBekijk evenement\nAlle berichten (1)"
+          },
+          {
+            "merchant": "m4",
+            "post": "m4-p1",
+            "rect": {
+              "x": 14,
+              "y": 1572.65625,
+              "width": 362,
+              "height": 420,
+              "top": 1572.65625,
+              "right": 376,
+              "bottom": 1992.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Bloemen aan het Plein\n+\n♡\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nVan Woustraat 87, Amsterdam\n340 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (1)"
+          },
+          {
+            "merchant": "m5",
+            "post": "m5-p1",
+            "rect": {
+              "x": 14,
+              "y": 2006.65625,
+              "width": 362,
+              "height": 420,
+              "top": 2006.65625,
+              "right": 376,
+              "bottom": 2426.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Bewegen in de Buurt\n+\n♡\nGesponsord · demo\nEVENEMENT\nBuurtworkshop: geef kleding een tweede leven\n\n€12 per persoon\n\nReserveer vooraf bij de winkel. Maximaal 8 deelnemers.\n\n12 december 2026 · 14:00–16:00\n\nSarphatipark 16, Amsterdam\n480 m vanaf de gescande winkel\n\nBekijk evenement\nAlle berichten (1)"
+          }
+        ],
+        "focus": "route-view",
+        "controls": [
+          {
+            "text": "Atelier Van der Linden",
+            "rect": {
+              "x": 29,
+              "y": 285.65625,
+              "width": 170.59375,
+              "height": 44,
+              "top": 285.65625,
+              "right": 199.59375,
+              "bottom": 329.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 285.65625,
+              "width": 44,
+              "height": 44,
+              "top": 285.65625,
+              "right": 312,
+              "bottom": 329.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 285.65625,
+              "width": 44,
+              "height": 44,
+              "top": 285.65625,
+              "right": 361,
+              "bottom": 329.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Bekijk aanbieding",
+            "rect": {
+              "x": 29,
+              "y": 631.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 631.65625,
+              "right": 191.5,
+              "bottom": 675.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (10)",
+            "rect": {
+              "x": 198.5,
+              "y": 631.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 631.65625,
+              "right": 361,
+              "bottom": 675.65625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Buurtbakker De Morgen",
+            "rect": {
+              "x": 29,
+              "y": 719.65625,
+              "width": 183.671875,
+              "height": 44,
+              "top": 719.65625,
+              "right": 212.671875,
+              "bottom": 763.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 719.65625,
+              "width": 44,
+              "height": 44,
+              "top": 719.65625,
+              "right": 312,
+              "bottom": 763.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 719.65625,
+              "width": 44,
+              "height": 44,
+              "top": 719.65625,
+              "right": 361,
+              "bottom": 763.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Lees nieuws",
+            "rect": {
+              "x": 29,
+              "y": 1065.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1065.65625,
+              "right": 191.5,
+              "bottom": 1109.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1065.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1065.65625,
+              "right": 361,
+              "bottom": 1109.65625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Studio Verhalen & Cultuur",
+            "rect": {
+              "x": 29,
+              "y": 1153.65625,
+              "width": 199.984375,
+              "height": 44,
+              "top": 1153.65625,
+              "right": 228.984375,
+              "bottom": 1197.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 1153.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1153.65625,
+              "right": 312,
+              "bottom": 1197.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 1153.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1153.65625,
+              "right": 361,
+              "bottom": 1197.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Bekijk evenement",
+            "rect": {
+              "x": 29,
+              "y": 1499.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1499.65625,
+              "right": 191.5,
+              "bottom": 1543.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1499.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1499.65625,
+              "right": 361,
+              "bottom": 1543.65625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Bloemen aan het Plein",
+            "rect": {
+              "x": 29,
+              "y": 1587.65625,
+              "width": 171.03125,
+              "height": 44,
+              "top": 1587.65625,
+              "right": 200.03125,
+              "bottom": 1631.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 1587.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1587.65625,
+              "right": 312,
+              "bottom": 1631.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 1587.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1587.65625,
+              "right": 361,
+              "bottom": 1631.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Bekijk aanbieding",
+            "rect": {
+              "x": 29,
+              "y": 1933.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1933.65625,
+              "right": 191.5,
+              "bottom": 1977.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1933.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1933.65625,
+              "right": 361,
+              "bottom": 1977.65625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Bewegen in de Buurt",
+            "rect": {
+              "x": 29,
+              "y": 2021.65625,
+              "width": 159.546875,
+              "height": 44,
+              "top": 2021.65625,
+              "right": 188.546875,
+              "bottom": 2065.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 2021.65625,
+              "width": 44,
+              "height": 44,
+              "top": 2021.65625,
+              "right": 312,
+              "bottom": 2065.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 2021.65625,
+              "width": 44,
+              "height": 44,
+              "top": 2021.65625,
+              "right": 361,
+              "bottom": 2065.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Bekijk evenement",
+            "rect": {
+              "x": 29,
+              "y": 2367.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 2367.65625,
+              "right": 191.5,
+              "bottom": 2411.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 2367.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 2367.65625,
+              "right": 361,
+              "bottom": 2411.65625,
+              "left": 198.5
+            }
+          }
+        ]
+      },
+      "filters": {
+        "news": [
+          {
+            "m": "m2",
+            "type": "Nieuws"
+          }
+        ],
+        "recent": [
+          "m1",
+          "m3",
+          "m5",
+          "m2",
+          "m4"
+        ],
+        "distance": [
+          "m1",
+          "m2",
+          "m3",
+          "m4",
+          "m5"
+        ]
+      },
+      "syntheticLong": {
+        "synthetic": true,
+        "bodyWidth": 390,
+        "cards": [
+          {
+            "w": 362,
+            "h": 511
+          },
+          {
+            "w": 362,
+            "h": 511
+          },
+          {
+            "w": 362,
+            "h": 511
+          },
+          {
+            "w": 362,
+            "h": 511
+          },
+          {
+            "w": 362,
+            "h": 511
+          }
+        ],
+        "announcementBottom": 618.0625,
+        "footerTop": 684.28125
+      },
+      "keyboard": [
+        {
+          "id": "scan-merchant",
+          "tag": "A",
+          "inDialog": true
+        },
+        {
+          "id": "scan-post-cta",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "",
+          "tag": "SUMMARY",
+          "inDialog": true
+        },
+        {
+          "id": "all-posts",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "continue-feed",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "campaign-link",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "",
+          "tag": "BODY",
+          "inDialog": false
+        },
+        {
+          "id": "scan-close",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "scan-merchant",
+          "tag": "A",
+          "inDialog": true
+        },
+        {
+          "id": "scan-post-cta",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "",
+          "tag": "SUMMARY",
+          "inDialog": true
+        },
+        {
+          "id": "all-posts",
+          "tag": "BUTTON",
+          "inDialog": true
+        }
+      ],
+      "focusWrap": {
+        "id": "",
+        "inDialog": true
+      },
+      "escape": {
+        "open": false,
+        "active": "BODY#"
+      }
+    },
+    {
+      "id": "en-index-info-10",
+      "errors": [],
+      "popup": {
+        "dialog": {
+          "x": 19,
+          "y": 45.0625,
+          "w": 352,
+          "h": 753.859375,
+          "bottom": 798.921875
+        },
+        "scrollHeight": 754,
+        "clientHeight": 754,
+        "focus": "scan-close",
+        "close": {
+          "x": 309,
+          "y": 73.0625,
+          "w": 44,
+          "h": 47.6875,
+          "bottom": 120.75
+        },
+        "merchant": {
+          "x": 37,
+          "y": 136.75,
+          "w": 316,
+          "h": 44,
+          "bottom": 180.75
+        },
+        "cta": {
+          "x": 53,
+          "y": 373.546875,
+          "w": 284,
+          "h": 44,
+          "bottom": 417.546875
+        },
+        "campaign": {
+          "x": 37,
+          "y": 736.921875,
+          "w": 316,
+          "h": 44,
+          "bottom": 780.921875
+        },
+        "allPostsText": "All posts (10)",
+        "postTitles": [
+          "€25 off a repair"
+        ],
+        "controls": [
+          {
+            "text": "×",
+            "id": "scan-close",
+            "x": 309,
+            "y": 73.0625,
+            "w": 44,
+            "h": 47.6875,
+            "bottom": 120.75
+          },
+          {
+            "text": "Atelier Van der Linden",
+            "id": "scan-merchant",
+            "x": 37,
+            "y": 136.75,
+            "w": 316,
+            "h": 44,
+            "bottom": 180.75
+          },
+          {
+            "text": "View offer",
+            "id": "scan-post-cta",
+            "x": 53,
+            "y": 373.546875,
+            "w": 284,
+            "h": 44,
+            "bottom": 417.546875
+          },
+          {
+            "text": "1. €25 off a repair",
+            "id": "",
+            "x": 37,
+            "y": 489.140625,
+            "w": 316,
+            "h": 44,
+            "bottom": 533.140625
+          },
+          {
+            "text": "2. New: personal advice for sustainable care",
+            "id": "",
+            "x": 37,
+            "y": 540.140625,
+            "w": 316,
+            "h": 61.1875,
+            "bottom": 601.328125
+          },
+          {
+            "text": "3. Neighbourhood workshop: give clothes a second life",
+            "id": "",
+            "x": 37,
+            "y": 608.328125,
+            "w": 316,
+            "h": 61.1875,
+            "bottom": 669.515625
+          },
+          {
+            "text": "4. Repair your favourite winter coat",
+            "id": "",
+            "x": 37,
+            "y": 676.515625,
+            "w": 316,
+            "h": 44,
+            "bottom": 720.515625
+          },
+          {
+            "text": "5. Discover the local atelier",
+            "id": "",
+            "x": 37,
+            "y": 727.515625,
+            "w": 316,
+            "h": 44,
+            "bottom": 771.515625
+          },
+          {
+            "text": "6. Repair textiles together",
+            "id": "",
+            "x": 37,
+            "y": 778.515625,
+            "w": 316,
+            "h": 44,
+            "bottom": 822.515625
+          },
+          {
+            "text": "7. Care for every season",
+            "id": "",
+            "x": 37,
+            "y": 829.515625,
+            "w": 316,
+            "h": 44,
+            "bottom": 873.515625
+          },
+          {
+            "text": "8. Meet the neighbourhood makers",
+            "id": "",
+            "x": 37,
+            "y": 880.515625,
+            "w": 316,
+            "h": 44,
+            "bottom": 924.515625
+          },
+          {
+            "text": "9. Creative Saturday afternoon",
+            "id": "",
+            "x": 37,
+            "y": 931.515625,
+            "w": 316,
+            "h": 44,
+            "bottom": 975.515625
+          },
+          {
+            "text": "10. Advice on thoughtful reuse",
+            "id": "",
+            "x": 37,
+            "y": 982.515625,
+            "w": 316,
+            "h": 44,
+            "bottom": 1026.515625
+          },
+          {
+            "text": "All posts (10)",
+            "id": "all-posts",
+            "x": 37,
+            "y": 503.140625,
+            "w": 316,
+            "h": 44,
+            "bottom": 547.140625
+          },
+          {
+            "text": "Continue to the neighbourhood",
+            "id": "continue-feed",
+            "x": 37,
+            "y": 556.140625,
+            "w": 316,
+            "h": 44,
+            "bottom": 600.140625
+          },
+          {
+            "text": "About this campaign",
+            "id": "campaign-link",
+            "x": 37,
+            "y": 736.921875,
+            "w": 316,
+            "h": 44,
+            "bottom": 780.921875
+          }
+        ]
+      },
+      "afterSelect8": {
+        "focus": "<button id=\"scan-post-cta\" class=\"primary\" data-action=\"detail\" data-post=\"m1-p8\">Read news</button>",
+        "ctaRect": {
+          "x": 53,
+          "y": 386.75,
+          "width": 284,
+          "height": 44,
+          "top": 386.75,
+          "right": 337,
+          "bottom": 430.75,
+          "left": 53
+        },
+        "dialogRect": {
+          "x": 19,
+          "y": 31.875,
+          "width": 352,
+          "height": 780.25,
+          "top": 31.875,
+          "right": 371,
+          "bottom": 812.125,
+          "left": 19
+        },
+        "title": "Meet the neighbourhood makers",
+        "ctaId": "m1-p8",
+        "scroll": 0
+      },
+      "feed": {
+        "bodyWidth": 390,
+        "viewport": 390,
+        "categoryOptions": [
+          "All",
+          "Fashion",
+          "Food",
+          "Culture",
+          "Flowers",
+          "Sport",
+          "Services"
+        ],
+        "cards": [
+          {
+            "merchant": "m1",
+            "post": "m1-p1",
+            "rect": {
+              "x": 14,
+              "y": 251.765625,
+              "width": 362,
+              "height": 420,
+              "top": 251.765625,
+              "right": 376,
+              "bottom": 671.765625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Atelier Van der Linden\n+\n♡\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nFerdinand Bolstraat 128, Amsterdam\n20 m from the scanned shop\n\nView offer\nAll posts (10)"
+          },
+          {
+            "merchant": "m2",
+            "post": "m2-p1",
+            "rect": {
+              "x": 14,
+              "y": 685.765625,
+              "width": 362,
+              "height": 420,
+              "top": 685.765625,
+              "right": 376,
+              "bottom": 1105.765625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Buurtbakker De Morgen\n+\n♡\nSponsored · demo\nNEWS\nNew: personal advice for sustainable care\n\nFree advice\n\nAsk in the shop about materials and options.\n\nOngoing news · published 2 December 2026\n\nAlbert Cuypstraat 42, Amsterdam\n140 m from the scanned shop\n\nRead news\nAll posts (1)"
+          },
+          {
+            "merchant": "m3",
+            "post": "m3-p1",
+            "rect": {
+              "x": 14,
+              "y": 1119.765625,
+              "width": 362,
+              "height": 420,
+              "top": 1119.765625,
+              "right": 376,
+              "bottom": 1539.765625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Studio Verhalen & Cultuur\n+\n♡\nEVENT\nNeighbourhood workshop: give clothes a second life\n\n€12 per person\n\nBook ahead with the shop. Up to 8 participants.\n\n12 December 2026 · 14:00–16:00\n\nCeintuurbaan 209, Amsterdam\n260 m from the scanned shop\n\nView event\nAll posts (1)"
+          },
+          {
+            "merchant": "m4",
+            "post": "m4-p1",
+            "rect": {
+              "x": 14,
+              "y": 1553.765625,
+              "width": 362,
+              "height": 420,
+              "top": 1553.765625,
+              "right": 376,
+              "bottom": 1973.765625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Bloemen aan het Plein\n+\n♡\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nVan Woustraat 87, Amsterdam\n340 m from the scanned shop\n\nView offer\nAll posts (1)"
+          },
+          {
+            "merchant": "m5",
+            "post": "m5-p1",
+            "rect": {
+              "x": 14,
+              "y": 1987.765625,
+              "width": 362,
+              "height": 420,
+              "top": 1987.765625,
+              "right": 376,
+              "bottom": 2407.765625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Bewegen in de Buurt\n+\n♡\nSponsored · demo\nEVENT\nNeighbourhood workshop: give clothes a second life\n\n€12 per person\n\nBook ahead with the shop. Up to 8 participants.\n\n12 December 2026 · 14:00–16:00\n\nSarphatipark 16, Amsterdam\n480 m from the scanned shop\n\nView event\nAll posts (1)"
+          }
+        ],
+        "focus": "route-view",
+        "controls": [
+          {
+            "text": "Atelier Van der Linden",
+            "rect": {
+              "x": 29,
+              "y": 266.765625,
+              "width": 170.59375,
+              "height": 44,
+              "top": 266.765625,
+              "right": 199.59375,
+              "bottom": 310.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 266.765625,
+              "width": 44,
+              "height": 44,
+              "top": 266.765625,
+              "right": 312,
+              "bottom": 310.765625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 266.765625,
+              "width": 44,
+              "height": 44,
+              "top": 266.765625,
+              "right": 361,
+              "bottom": 310.765625,
+              "left": 317
+            }
+          },
+          {
+            "text": "View offer",
+            "rect": {
+              "x": 29,
+              "y": 612.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 612.765625,
+              "right": 191.5,
+              "bottom": 656.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "All posts (10)",
+            "rect": {
+              "x": 198.5,
+              "y": 612.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 612.765625,
+              "right": 361,
+              "bottom": 656.765625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Buurtbakker De Morgen",
+            "rect": {
+              "x": 29,
+              "y": 700.765625,
+              "width": 183.671875,
+              "height": 44,
+              "top": 700.765625,
+              "right": 212.671875,
+              "bottom": 744.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 700.765625,
+              "width": 44,
+              "height": 44,
+              "top": 700.765625,
+              "right": 312,
+              "bottom": 744.765625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 700.765625,
+              "width": 44,
+              "height": 44,
+              "top": 700.765625,
+              "right": 361,
+              "bottom": 744.765625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Read news",
+            "rect": {
+              "x": 29,
+              "y": 1046.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1046.765625,
+              "right": 191.5,
+              "bottom": 1090.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "All posts (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1046.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1046.765625,
+              "right": 361,
+              "bottom": 1090.765625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Studio Verhalen & Cultuur",
+            "rect": {
+              "x": 29,
+              "y": 1134.765625,
+              "width": 199.984375,
+              "height": 44,
+              "top": 1134.765625,
+              "right": 228.984375,
+              "bottom": 1178.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 1134.765625,
+              "width": 44,
+              "height": 44,
+              "top": 1134.765625,
+              "right": 312,
+              "bottom": 1178.765625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 1134.765625,
+              "width": 44,
+              "height": 44,
+              "top": 1134.765625,
+              "right": 361,
+              "bottom": 1178.765625,
+              "left": 317
+            }
+          },
+          {
+            "text": "View event",
+            "rect": {
+              "x": 29,
+              "y": 1480.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1480.765625,
+              "right": 191.5,
+              "bottom": 1524.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "All posts (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1480.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1480.765625,
+              "right": 361,
+              "bottom": 1524.765625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Bloemen aan het Plein",
+            "rect": {
+              "x": 29,
+              "y": 1568.765625,
+              "width": 171.03125,
+              "height": 44,
+              "top": 1568.765625,
+              "right": 200.03125,
+              "bottom": 1612.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 1568.765625,
+              "width": 44,
+              "height": 44,
+              "top": 1568.765625,
+              "right": 312,
+              "bottom": 1612.765625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 1568.765625,
+              "width": 44,
+              "height": 44,
+              "top": 1568.765625,
+              "right": 361,
+              "bottom": 1612.765625,
+              "left": 317
+            }
+          },
+          {
+            "text": "View offer",
+            "rect": {
+              "x": 29,
+              "y": 1914.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1914.765625,
+              "right": 191.5,
+              "bottom": 1958.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "All posts (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1914.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1914.765625,
+              "right": 361,
+              "bottom": 1958.765625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Bewegen in de Buurt",
+            "rect": {
+              "x": 29,
+              "y": 2002.765625,
+              "width": 159.546875,
+              "height": 44,
+              "top": 2002.765625,
+              "right": 188.546875,
+              "bottom": 2046.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 2002.765625,
+              "width": 44,
+              "height": 44,
+              "top": 2002.765625,
+              "right": 312,
+              "bottom": 2046.765625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 2002.765625,
+              "width": 44,
+              "height": 44,
+              "top": 2002.765625,
+              "right": 361,
+              "bottom": 2046.765625,
+              "left": 317
+            }
+          },
+          {
+            "text": "View event",
+            "rect": {
+              "x": 29,
+              "y": 2348.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 2348.765625,
+              "right": 191.5,
+              "bottom": 2392.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "All posts (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 2348.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 2348.765625,
+              "right": 361,
+              "bottom": 2392.765625,
+              "left": 198.5
+            }
+          }
+        ]
+      },
+      "filters": {
+        "news": [
+          {
+            "m": "m2",
+            "type": "News"
+          }
+        ],
+        "recent": [
+          "m1",
+          "m3",
+          "m5",
+          "m2",
+          "m4"
+        ],
+        "distance": [
+          "m1",
+          "m2",
+          "m3",
+          "m4",
+          "m5"
+        ]
+      },
+      "keyboard": [
+        {
+          "id": "scan-merchant",
+          "tag": "A",
+          "inDialog": true
+        },
+        {
+          "id": "scan-post-cta",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "",
+          "tag": "SUMMARY",
+          "inDialog": true
+        },
+        {
+          "id": "all-posts",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "continue-feed",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "campaign-link",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "",
+          "tag": "BODY",
+          "inDialog": false
+        },
+        {
+          "id": "scan-close",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "scan-merchant",
+          "tag": "A",
+          "inDialog": true
+        },
+        {
+          "id": "scan-post-cta",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "",
+          "tag": "SUMMARY",
+          "inDialog": true
+        },
+        {
+          "id": "all-posts",
+          "tag": "BUTTON",
+          "inDialog": true
+        }
+      ],
+      "focusWrap": {
+        "id": "",
+        "inDialog": true
+      },
+      "escape": {
+        "open": false,
+        "active": "BODY#"
+      }
+    },
+    {
+      "id": "nl-single-structured-0",
+      "errors": [],
+      "popup": {
+        "dialog": {
+          "x": 19,
+          "y": 143.640625,
+          "w": 352,
+          "h": 556.703125,
+          "bottom": 700.34375
+        },
+        "scrollHeight": 557,
+        "clientHeight": 557,
+        "focus": "scan-close",
+        "close": {
+          "x": 309,
+          "y": 171.640625,
+          "w": 44,
+          "h": 47.6875,
+          "bottom": 219.328125
+        },
+        "merchant": {
+          "x": 37,
+          "y": 235.328125,
+          "w": 316,
+          "h": 44,
+          "bottom": 279.328125
+        },
+        "cta": null,
+        "campaign": {
+          "x": 37,
+          "y": 638.34375,
+          "w": 316,
+          "h": 44,
+          "bottom": 682.34375
+        },
+        "allPostsText": "Alle berichten (0)",
+        "postTitles": [],
+        "controls": [
+          {
+            "text": "×",
+            "id": "scan-close",
+            "x": 309,
+            "y": 171.640625,
+            "w": 44,
+            "h": 47.6875,
+            "bottom": 219.328125
+          },
+          {
+            "text": "Atelier Van der Linden",
+            "id": "scan-merchant",
+            "x": 37,
+            "y": 235.328125,
+            "w": 316,
+            "h": 44,
+            "bottom": 279.328125
+          },
+          {
+            "text": "Alle berichten (0)",
+            "id": "all-posts",
+            "x": 37,
+            "y": 450.453125,
+            "w": 316,
+            "h": 44,
+            "bottom": 494.453125
+          },
+          {
+            "text": "Verder naar de buurt",
+            "id": "continue-feed",
+            "x": 37,
+            "y": 503.453125,
+            "w": 316,
+            "h": 44,
+            "bottom": 547.453125
+          },
+          {
+            "text": "Over deze campagne",
+            "id": "campaign-link",
+            "x": 37,
+            "y": 638.34375,
+            "w": 316,
+            "h": 44,
+            "bottom": 682.34375
+          }
+        ]
+      },
+      "feed": {
+        "bodyWidth": 390,
+        "viewport": 390,
+        "categoryOptions": [
+          "Alles",
+          "Mode",
+          "Eten",
+          "Cultuur",
+          "Bloemen",
+          "Sport",
+          "Diensten"
+        ],
+        "cards": [
+          {
+            "merchant": "m2",
+            "post": "m2-p1",
+            "rect": {
+              "x": 14,
+              "y": 270.65625,
+              "width": 362,
+              "height": 420,
+              "top": 270.65625,
+              "right": 376,
+              "bottom": 690.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Buurtbakker De Morgen\n+\n♡\nGesponsord · demo\nNIEUWS\nNieuw: persoonlijk advies voor duurzaam onderhoud\n\nGratis advies\n\nVraag in de winkel naar materialen en mogelijkheden.\n\nDoorlopend nieuws · gepubliceerd 2 december 2026\n\nAlbert Cuypstraat 42, Amsterdam\n140 m vanaf de gescande winkel\n\nLees nieuws\nAlle berichten (1)"
+          },
+          {
+            "merchant": "m3",
+            "post": "m3-p1",
+            "rect": {
+              "x": 14,
+              "y": 704.65625,
+              "width": 362,
+              "height": 420,
+              "top": 704.65625,
+              "right": 376,
+              "bottom": 1124.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Studio Verhalen & Cultuur\n+\n♡\nEVENEMENT\nBuurtworkshop: geef kleding een tweede leven\n\n€12 per persoon\n\nReserveer vooraf bij de winkel. Maximaal 8 deelnemers.\n\n12 december 2026 · 14:00–16:00\n\nCeintuurbaan 209, Amsterdam\n260 m vanaf de gescande winkel\n\nBekijk evenement\nAlle berichten (1)"
+          },
+          {
+            "merchant": "m4",
+            "post": "m4-p1",
+            "rect": {
+              "x": 14,
+              "y": 1138.65625,
+              "width": 362,
+              "height": 420,
+              "top": 1138.65625,
+              "right": 376,
+              "bottom": 1558.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Bloemen aan het Plein\n+\n♡\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nVan Woustraat 87, Amsterdam\n340 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (1)"
+          },
+          {
+            "merchant": "m5",
+            "post": "m5-p1",
+            "rect": {
+              "x": 14,
+              "y": 1572.65625,
+              "width": 362,
+              "height": 420,
+              "top": 1572.65625,
+              "right": 376,
+              "bottom": 1992.65625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Bewegen in de Buurt\n+\n♡\nGesponsord · demo\nEVENEMENT\nBuurtworkshop: geef kleding een tweede leven\n\n€12 per persoon\n\nReserveer vooraf bij de winkel. Maximaal 8 deelnemers.\n\n12 december 2026 · 14:00–16:00\n\nSarphatipark 16, Amsterdam\n480 m vanaf de gescande winkel\n\nBekijk evenement\nAlle berichten (1)"
+          }
+        ],
+        "focus": "route-view",
+        "controls": [
+          {
+            "text": "Buurtbakker De Morgen",
+            "rect": {
+              "x": 42,
+              "y": 285.65625,
+              "width": 183.671875,
+              "height": 44,
+              "top": 285.65625,
+              "right": 225.671875,
+              "bottom": 329.65625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 285.65625,
+              "width": 44,
+              "height": 44,
+              "top": 285.65625,
+              "right": 312,
+              "bottom": 329.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 285.65625,
+              "width": 44,
+              "height": 44,
+              "top": 285.65625,
+              "right": 361,
+              "bottom": 329.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Lees nieuws",
+            "rect": {
+              "x": 29,
+              "y": 631.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 631.65625,
+              "right": 191.5,
+              "bottom": 675.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 631.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 631.65625,
+              "right": 361,
+              "bottom": 675.65625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Studio Verhalen & Cultuur",
+            "rect": {
+              "x": 42,
+              "y": 719.65625,
+              "width": 199.984375,
+              "height": 44,
+              "top": 719.65625,
+              "right": 241.984375,
+              "bottom": 763.65625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 719.65625,
+              "width": 44,
+              "height": 44,
+              "top": 719.65625,
+              "right": 312,
+              "bottom": 763.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 719.65625,
+              "width": 44,
+              "height": 44,
+              "top": 719.65625,
+              "right": 361,
+              "bottom": 763.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Bekijk evenement",
+            "rect": {
+              "x": 29,
+              "y": 1065.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1065.65625,
+              "right": 191.5,
+              "bottom": 1109.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1065.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1065.65625,
+              "right": 361,
+              "bottom": 1109.65625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Bloemen aan het Plein",
+            "rect": {
+              "x": 42,
+              "y": 1153.65625,
+              "width": 171.03125,
+              "height": 44,
+              "top": 1153.65625,
+              "right": 213.03125,
+              "bottom": 1197.65625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 1153.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1153.65625,
+              "right": 312,
+              "bottom": 1197.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 1153.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1153.65625,
+              "right": 361,
+              "bottom": 1197.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Bekijk aanbieding",
+            "rect": {
+              "x": 29,
+              "y": 1499.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1499.65625,
+              "right": 191.5,
+              "bottom": 1543.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1499.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1499.65625,
+              "right": 361,
+              "bottom": 1543.65625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Bewegen in de Buurt",
+            "rect": {
+              "x": 42,
+              "y": 1587.65625,
+              "width": 159.546875,
+              "height": 44,
+              "top": 1587.65625,
+              "right": 201.546875,
+              "bottom": 1631.65625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 1587.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1587.65625,
+              "right": 312,
+              "bottom": 1631.65625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 1587.65625,
+              "width": 44,
+              "height": 44,
+              "top": 1587.65625,
+              "right": 361,
+              "bottom": 1631.65625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Bekijk evenement",
+            "rect": {
+              "x": 29,
+              "y": 1933.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1933.65625,
+              "right": 191.5,
+              "bottom": 1977.65625,
+              "left": 29
+            }
+          },
+          {
+            "text": "Alle berichten (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1933.65625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1933.65625,
+              "right": 361,
+              "bottom": 1977.65625,
+              "left": 198.5
+            }
+          }
+        ]
+      },
+      "filters": {
+        "news": [
+          {
+            "m": "m2",
+            "type": "Nieuws"
+          }
+        ],
+        "recent": [
+          "m3",
+          "m5",
+          "m2",
+          "m4"
+        ],
+        "distance": [
+          "m2",
+          "m3",
+          "m4",
+          "m5"
+        ]
+      },
+      "keyboard": [
+        {
+          "id": "scan-merchant",
+          "tag": "A",
+          "inDialog": true
+        },
+        {
+          "id": "all-posts",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "continue-feed",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "campaign-link",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "",
+          "tag": "BODY",
+          "inDialog": false
+        },
+        {
+          "id": "scan-close",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "scan-merchant",
+          "tag": "A",
+          "inDialog": true
+        },
+        {
+          "id": "all-posts",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "continue-feed",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "campaign-link",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "",
+          "tag": "BODY",
+          "inDialog": false
+        },
+        {
+          "id": "scan-close",
+          "tag": "BUTTON",
+          "inDialog": true
+        }
+      ],
+      "focusWrap": {
+        "id": "",
+        "inDialog": false
+      },
+      "escape": {
+        "open": false,
+        "active": "BODY#"
+      }
+    },
+    {
+      "id": "en-single-structured-0",
+      "errors": [],
+      "popup": {
+        "dialog": {
+          "x": 19,
+          "y": 120.703125,
+          "w": 352,
+          "h": 602.59375,
+          "bottom": 723.296875
+        },
+        "scrollHeight": 603,
+        "clientHeight": 603,
+        "focus": "scan-close",
+        "close": {
+          "x": 309,
+          "y": 148.703125,
+          "w": 44,
+          "h": 47.6875,
+          "bottom": 196.390625
+        },
+        "merchant": {
+          "x": 37,
+          "y": 212.390625,
+          "w": 316,
+          "h": 44,
+          "bottom": 256.390625
+        },
+        "cta": null,
+        "campaign": {
+          "x": 37,
+          "y": 661.296875,
+          "w": 316,
+          "h": 44,
+          "bottom": 705.296875
+        },
+        "allPostsText": "All posts (0)",
+        "postTitles": [],
+        "controls": [
+          {
+            "text": "×",
+            "id": "scan-close",
+            "x": 309,
+            "y": 148.703125,
+            "w": 44,
+            "h": 47.6875,
+            "bottom": 196.390625
+          },
+          {
+            "text": "Atelier Van der Linden",
+            "id": "scan-merchant",
+            "x": 37,
+            "y": 212.390625,
+            "w": 316,
+            "h": 44,
+            "bottom": 256.390625
+          },
+          {
+            "text": "All posts (0)",
+            "id": "all-posts",
+            "x": 37,
+            "y": 427.515625,
+            "w": 316,
+            "h": 44,
+            "bottom": 471.515625
+          },
+          {
+            "text": "Continue to the neighbourhood",
+            "id": "continue-feed",
+            "x": 37,
+            "y": 480.515625,
+            "w": 316,
+            "h": 44,
+            "bottom": 524.515625
+          },
+          {
+            "text": "About this campaign",
+            "id": "campaign-link",
+            "x": 37,
+            "y": 661.296875,
+            "w": 316,
+            "h": 44,
+            "bottom": 705.296875
+          }
+        ]
+      },
+      "feed": {
+        "bodyWidth": 390,
+        "viewport": 390,
+        "categoryOptions": [
+          "All",
+          "Fashion",
+          "Food",
+          "Culture",
+          "Flowers",
+          "Sport",
+          "Services"
+        ],
+        "cards": [
+          {
+            "merchant": "m2",
+            "post": "m2-p1",
+            "rect": {
+              "x": 14,
+              "y": 251.765625,
+              "width": 362,
+              "height": 420,
+              "top": 251.765625,
+              "right": 376,
+              "bottom": 671.765625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Buurtbakker De Morgen\n+\n♡\nSponsored · demo\nNEWS\nNew: personal advice for sustainable care\n\nFree advice\n\nAsk in the shop about materials and options.\n\nOngoing news · published 2 December 2026\n\nAlbert Cuypstraat 42, Amsterdam\n140 m from the scanned shop\n\nRead news\nAll posts (1)"
+          },
+          {
+            "merchant": "m3",
+            "post": "m3-p1",
+            "rect": {
+              "x": 14,
+              "y": 685.765625,
+              "width": 362,
+              "height": 420,
+              "top": 685.765625,
+              "right": 376,
+              "bottom": 1105.765625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Studio Verhalen & Cultuur\n+\n♡\nEVENT\nNeighbourhood workshop: give clothes a second life\n\n€12 per person\n\nBook ahead with the shop. Up to 8 participants.\n\n12 December 2026 · 14:00–16:00\n\nCeintuurbaan 209, Amsterdam\n260 m from the scanned shop\n\nView event\nAll posts (1)"
+          },
+          {
+            "merchant": "m4",
+            "post": "m4-p1",
+            "rect": {
+              "x": 14,
+              "y": 1119.765625,
+              "width": 362,
+              "height": 420,
+              "top": 1119.765625,
+              "right": 376,
+              "bottom": 1539.765625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Bloemen aan het Plein\n+\n♡\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nVan Woustraat 87, Amsterdam\n340 m from the scanned shop\n\nView offer\nAll posts (1)"
+          },
+          {
+            "merchant": "m5",
+            "post": "m5-p1",
+            "rect": {
+              "x": 14,
+              "y": 1553.765625,
+              "width": 362,
+              "height": 420,
+              "top": 1553.765625,
+              "right": 376,
+              "bottom": 1973.765625,
+              "left": 14
+            },
+            "scroll": 418,
+            "client": 418,
+            "text": "Bewegen in de Buurt\n+\n♡\nSponsored · demo\nEVENT\nNeighbourhood workshop: give clothes a second life\n\n€12 per person\n\nBook ahead with the shop. Up to 8 participants.\n\n12 December 2026 · 14:00–16:00\n\nSarphatipark 16, Amsterdam\n480 m from the scanned shop\n\nView event\nAll posts (1)"
+          }
+        ],
+        "focus": "route-view",
+        "controls": [
+          {
+            "text": "Buurtbakker De Morgen",
+            "rect": {
+              "x": 42,
+              "y": 266.765625,
+              "width": 183.671875,
+              "height": 44,
+              "top": 266.765625,
+              "right": 225.671875,
+              "bottom": 310.765625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 266.765625,
+              "width": 44,
+              "height": 44,
+              "top": 266.765625,
+              "right": 312,
+              "bottom": 310.765625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 266.765625,
+              "width": 44,
+              "height": 44,
+              "top": 266.765625,
+              "right": 361,
+              "bottom": 310.765625,
+              "left": 317
+            }
+          },
+          {
+            "text": "Read news",
+            "rect": {
+              "x": 29,
+              "y": 612.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 612.765625,
+              "right": 191.5,
+              "bottom": 656.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "All posts (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 612.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 612.765625,
+              "right": 361,
+              "bottom": 656.765625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Studio Verhalen & Cultuur",
+            "rect": {
+              "x": 42,
+              "y": 700.765625,
+              "width": 199.984375,
+              "height": 44,
+              "top": 700.765625,
+              "right": 241.984375,
+              "bottom": 744.765625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 700.765625,
+              "width": 44,
+              "height": 44,
+              "top": 700.765625,
+              "right": 312,
+              "bottom": 744.765625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 700.765625,
+              "width": 44,
+              "height": 44,
+              "top": 700.765625,
+              "right": 361,
+              "bottom": 744.765625,
+              "left": 317
+            }
+          },
+          {
+            "text": "View event",
+            "rect": {
+              "x": 29,
+              "y": 1046.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1046.765625,
+              "right": 191.5,
+              "bottom": 1090.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "All posts (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1046.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1046.765625,
+              "right": 361,
+              "bottom": 1090.765625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Bloemen aan het Plein",
+            "rect": {
+              "x": 42,
+              "y": 1134.765625,
+              "width": 171.03125,
+              "height": 44,
+              "top": 1134.765625,
+              "right": 213.03125,
+              "bottom": 1178.765625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 1134.765625,
+              "width": 44,
+              "height": 44,
+              "top": 1134.765625,
+              "right": 312,
+              "bottom": 1178.765625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 1134.765625,
+              "width": 44,
+              "height": 44,
+              "top": 1134.765625,
+              "right": 361,
+              "bottom": 1178.765625,
+              "left": 317
+            }
+          },
+          {
+            "text": "View offer",
+            "rect": {
+              "x": 29,
+              "y": 1480.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1480.765625,
+              "right": 191.5,
+              "bottom": 1524.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "All posts (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1480.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1480.765625,
+              "right": 361,
+              "bottom": 1524.765625,
+              "left": 198.5
+            }
+          },
+          {
+            "text": "Bewegen in de Buurt",
+            "rect": {
+              "x": 42,
+              "y": 1568.765625,
+              "width": 159.546875,
+              "height": 44,
+              "top": 1568.765625,
+              "right": 201.546875,
+              "bottom": 1612.765625,
+              "left": 42
+            }
+          },
+          {
+            "text": "+",
+            "rect": {
+              "x": 268,
+              "y": 1568.765625,
+              "width": 44,
+              "height": 44,
+              "top": 1568.765625,
+              "right": 312,
+              "bottom": 1612.765625,
+              "left": 268
+            }
+          },
+          {
+            "text": "♡",
+            "rect": {
+              "x": 317,
+              "y": 1568.765625,
+              "width": 44,
+              "height": 44,
+              "top": 1568.765625,
+              "right": 361,
+              "bottom": 1612.765625,
+              "left": 317
+            }
+          },
+          {
+            "text": "View event",
+            "rect": {
+              "x": 29,
+              "y": 1914.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1914.765625,
+              "right": 191.5,
+              "bottom": 1958.765625,
+              "left": 29
+            }
+          },
+          {
+            "text": "All posts (1)",
+            "rect": {
+              "x": 198.5,
+              "y": 1914.765625,
+              "width": 162.5,
+              "height": 44,
+              "top": 1914.765625,
+              "right": 361,
+              "bottom": 1958.765625,
+              "left": 198.5
+            }
+          }
+        ]
+      },
+      "filters": {
+        "news": [
+          {
+            "m": "m2",
+            "type": "News"
+          }
+        ],
+        "recent": [
+          "m3",
+          "m5",
+          "m2",
+          "m4"
+        ],
+        "distance": [
+          "m2",
+          "m3",
+          "m4",
+          "m5"
+        ]
+      },
+      "keyboard": [
+        {
+          "id": "scan-merchant",
+          "tag": "A",
+          "inDialog": true
+        },
+        {
+          "id": "all-posts",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "continue-feed",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "campaign-link",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "",
+          "tag": "BODY",
+          "inDialog": false
+        },
+        {
+          "id": "scan-close",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "scan-merchant",
+          "tag": "A",
+          "inDialog": true
+        },
+        {
+          "id": "all-posts",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "continue-feed",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "campaign-link",
+          "tag": "BUTTON",
+          "inDialog": true
+        },
+        {
+          "id": "",
+          "tag": "BODY",
+          "inDialog": false
+        },
+        {
+          "id": "scan-close",
+          "tag": "BUTTON",
+          "inDialog": true
+        }
+      ],
+      "focusWrap": {
+        "id": "",
+        "inDialog": false
+      },
+      "escape": {
+        "open": false,
+        "active": "BODY#"
+      }
+    }
+  ]
+}

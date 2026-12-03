@@ -1,0 +1,295 @@
+{
+  "hashes": {
+    "app.js": "c9ac130406b416c91c928dbd19db607a8eb1289e2fb8a6311edcd33dbc0a2ee4",
+    "data.js": "4125aa6afe5880a6962604aadfa50da00f6c0f5eadb8c2ad8b7b12ebe298f413",
+    "style.css": "142886d2a2a518533a646eff38d31bc260a08d443c75d89a8b5549cce3b9a723",
+    "hab.html": "077ffc25df02fe92a2245f6a8985d0816501417a56df33908313ed14a81165db",
+    "serve.mjs": "f3d6054dc911ca43fed1292d1f8e6cd9e1d4468c0e4ecaad79356d36aba0c19c"
+  },
+  "end": {
+    "app.js": "c9ac130406b416c91c928dbd19db607a8eb1289e2fb8a6311edcd33dbc0a2ee4",
+    "data.js": "4125aa6afe5880a6962604aadfa50da00f6c0f5eadb8c2ad8b7b12ebe298f413",
+    "style.css": "142886d2a2a518533a646eff38d31bc260a08d443c75d89a8b5549cce3b9a723",
+    "hab.html": "077ffc25df02fe92a2245f6a8985d0816501417a56df33908313ed14a81165db",
+    "serve.mjs": "f3d6054dc911ca43fed1292d1f8e6cd9e1d4468c0e4ecaad79356d36aba0c19c"
+  },
+  "unchanged": true,
+  "results": [
+    {
+      "lang": "nl",
+      "popup": "single",
+      "feed": "structured",
+      "first": "Na je winkelscan\n×\nAtelier Van der Linden\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nFerdinand Bolstraat 128, Amsterdam\n\nBekijk aanbieding\nAlle berichten (10)\nVerder naar de buurt\nOptionele buurtcampagne\n\nAlleen uitleg. Scannen start geen deelname.\n\nOver deze campagne",
+      "close": {
+        "x": 309,
+        "y": 110.609375,
+        "width": 44,
+        "height": 47.6875
+      },
+      "selected": "Atelier Van der Linden\nNIEUWS\nOntmoet de makers uit de buurt\n\nGratis advies\n\nVraag in de winkel naar materialen en mogelijkheden.\n\nGeldig t/m 31 december 2026\n\nFerdinand Bolstraat 128, Amsterdam\n\nActief demobericht\n\n+\n♡",
+      "route": "#detail/m1-p8",
+      "cards": [
+        {
+          "id": "m1-p1",
+          "m": "m1",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Atelier Van der Linden\n+\n♡\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nFerdinand Bolstraat 128, Amsterdam\n20 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (10)"
+        },
+        {
+          "id": "m2-p1",
+          "m": "m2",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Buurtbakker De Morgen\n+\n♡\nGesponsord · demo\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nAlbert Cuypstraat 42, Amsterdam\n140 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (1)"
+        },
+        {
+          "id": "m3-p1",
+          "m": "m3",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Studio Verhalen & Cultuur\n+\n♡\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nCeintuurbaan 209, Amsterdam\n260 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (1)"
+        },
+        {
+          "id": "m4-p1",
+          "m": "m4",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Bloemen aan het Plein\n+\n♡\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nVan Woustraat 87, Amsterdam\n340 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (1)"
+        },
+        {
+          "id": "m5-p1",
+          "m": "m5",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Bewegen in de Buurt\n+\n♡\nGesponsord · demo\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nSarphatipark 16, Amsterdam\n480 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (1)"
+        }
+      ],
+      "restored": {
+        "dialog": false,
+        "ids": [
+          "m2-p1"
+        ],
+        "note": [
+          "Je herstelde categoriefilter blijft actief. De gescande winkel valt buiten dit filter."
+        ]
+      },
+      "errors": []
+    },
+    {
+      "lang": "nl",
+      "popup": "index",
+      "feed": "info",
+      "first": "Na je winkelscan\n×\nAtelier Van der Linden\n\nKies een bericht\n\n1. €25 korting op een reparatie\n2. Nieuw: persoonlijk advies voor duurzaam onderhoud\n3. Buurtworkshop: geef kleding een tweede leven\n4. Reparatie van je favoriete winterjas\n5. Kennismaken met het atelier\n6. Samen textiel herstellen\n7. Onderhoud voor elk seizoen\n8. Ontmoet de makers uit de buurt\n9. Creatieve zaterdagmiddag\n10. Advies over zorgvuldig hergebruik\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nFerdinand Bolstraat 128, Amsterdam\n\nBekijk aanbieding\nAlle berichten (10)\nVerder naar de buurt\nOptionele buurtcampagne\n\nAlleen uitleg. Scannen start geen deelname.\n\nOver deze campagne",
+      "close": {
+        "x": 309,
+        "y": 42,
+        "width": 44,
+        "height": 47.6875
+      },
+      "selected": "NIEUWS\nOntmoet de makers uit de buurt\n\nGratis advies\n\nVraag in de winkel naar materialen en mogelijkheden.\n\nGeldig t/m 31 december 2026\n\nFerdinand Bolstraat 128, Amsterdam\n\nLees nieuws",
+      "route": "#detail/m1-p8",
+      "cards": [
+        {
+          "id": "m1-p1",
+          "m": "m1",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Atelier Van der Linden\n+\n♡\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nFerdinand Bolstraat 128, Amsterdam\n20 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (10)"
+        },
+        {
+          "id": "m2-p1",
+          "m": "m2",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Buurtbakker De Morgen\n+\n♡\nGesponsord · demo\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nAlbert Cuypstraat 42, Amsterdam\n140 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (1)"
+        },
+        {
+          "id": "m3-p1",
+          "m": "m3",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Studio Verhalen & Cultuur\n+\n♡\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nCeintuurbaan 209, Amsterdam\n260 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (1)"
+        },
+        {
+          "id": "m4-p1",
+          "m": "m4",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Bloemen aan het Plein\n+\n♡\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nVan Woustraat 87, Amsterdam\n340 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (1)"
+        },
+        {
+          "id": "m5-p1",
+          "m": "m5",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Bewegen in de Buurt\n+\n♡\nGesponsord · demo\nAANBIEDING\n€25 korting op een reparatie\n\n€25 korting · vanaf €100\n\nEén reparatie per persoon. Niet combineerbaar.\n\nGeldig t/m 31 december 2026\n\nSarphatipark 16, Amsterdam\n480 m vanaf de gescande winkel\n\nBekijk aanbieding\nAlle berichten (1)"
+        }
+      ],
+      "restored": {
+        "dialog": false,
+        "ids": [
+          "m2-p1"
+        ],
+        "note": [
+          "Je herstelde categoriefilter blijft actief. De gescande winkel valt buiten dit filter."
+        ]
+      },
+      "errors": []
+    },
+    {
+      "lang": "nl",
+      "posts": 0,
+      "zero": "Na je winkelscan\n×\nAtelier Van der Linden\nGeen actieve berichten\n\nDeze winkel heeft momenteel geen actieve berichten. Ontdek het profiel of ga verder in de buurt.\n\nAlle berichten (0)\nVerder naar de buurt\nOptionele buurtcampagne\n\nAlleen uitleg. Scannen start geen deelname.\n\nOver deze campagne",
+      "campaign": "← Terug\nUitleg van de optionele campagne\n\nDeze fictieve campagne is apart van het winkelbericht. De winkel heeft in deze configuratie toestemming en een actieve campagne. Er is geen deelname, spel, prijs, registratie of gegevensverzameling.\n\nCampagnecontext\nAlgemeen\nCollectief\nIndividueel"
+    },
+    {
+      "lang": "en",
+      "popup": "single",
+      "feed": "structured",
+      "first": "After your shop scan\n×\nAtelier Van der Linden\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nFerdinand Bolstraat 128, Amsterdam\n\nView offer\nAll posts (10)\nContinue to the neighbourhood\nOptional neighbourhood campaign\n\nExplanation only. Scanning does not start participation.\n\nAbout this campaign",
+      "close": {
+        "x": 309,
+        "y": 100.859375,
+        "width": 44,
+        "height": 47.6875
+      },
+      "selected": "Atelier Van der Linden\nNEWS\nMeet the neighbourhood makers\n\nFree advice\n\nAsk in the shop about materials and options.\n\nValid through 31 December 2026\n\nFerdinand Bolstraat 128, Amsterdam\n\nActive demo post\n\n+\n♡",
+      "route": "#detail/m1-p8",
+      "cards": [
+        {
+          "id": "m1-p1",
+          "m": "m1",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Atelier Van der Linden\n+\n♡\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nFerdinand Bolstraat 128, Amsterdam\n20 m from the scanned shop\n\nView offer\nAll posts (10)"
+        },
+        {
+          "id": "m2-p1",
+          "m": "m2",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Buurtbakker De Morgen\n+\n♡\nSponsored · demo\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nAlbert Cuypstraat 42, Amsterdam\n140 m from the scanned shop\n\nView offer\nAll posts (1)"
+        },
+        {
+          "id": "m3-p1",
+          "m": "m3",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Studio Verhalen & Cultuur\n+\n♡\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nCeintuurbaan 209, Amsterdam\n260 m from the scanned shop\n\nView offer\nAll posts (1)"
+        },
+        {
+          "id": "m4-p1",
+          "m": "m4",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Bloemen aan het Plein\n+\n♡\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nVan Woustraat 87, Amsterdam\n340 m from the scanned shop\n\nView offer\nAll posts (1)"
+        },
+        {
+          "id": "m5-p1",
+          "m": "m5",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Bewegen in de Buurt\n+\n♡\nSponsored · demo\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nSarphatipark 16, Amsterdam\n480 m from the scanned shop\n\nView offer\nAll posts (1)"
+        }
+      ],
+      "restored": {
+        "dialog": false,
+        "ids": [
+          "m2-p1"
+        ],
+        "note": [
+          "Your restored category filter stays active. The scanned shop is outside this filter."
+        ]
+      },
+      "errors": []
+    },
+    {
+      "lang": "en",
+      "popup": "index",
+      "feed": "info",
+      "first": "After your shop scan\n×\nAtelier Van der Linden\n\nChoose an announcement\n\n1. €25 off a repair\n2. New: personal advice for sustainable care\n3. Neighbourhood workshop: give clothes a second life\n4. Repair your favourite winter coat\n5. Discover the local atelier\n6. Repair textiles together\n7. Care for every season\n8. Meet the neighbourhood makers\n9. Creative Saturday afternoon\n10. Advice on thoughtful reuse\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nFerdinand Bolstraat 128, Amsterdam\n\nView offer\nAll posts (10)\nContinue to the neighbourhood\nOptional neighbourhood campaign\n\nExplanation only. Scanning does not start participation.\n\nAbout this campaign",
+      "close": {
+        "x": 309,
+        "y": 42,
+        "width": 44,
+        "height": 47.6875
+      },
+      "selected": "NEWS\nMeet the neighbourhood makers\n\nFree advice\n\nAsk in the shop about materials and options.\n\nValid through 31 December 2026\n\nFerdinand Bolstraat 128, Amsterdam\n\nRead news",
+      "route": "#detail/m1-p8",
+      "cards": [
+        {
+          "id": "m1-p1",
+          "m": "m1",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Atelier Van der Linden\n+\n♡\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nFerdinand Bolstraat 128, Amsterdam\n20 m from the scanned shop\n\nView offer\nAll posts (10)"
+        },
+        {
+          "id": "m2-p1",
+          "m": "m2",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Buurtbakker De Morgen\n+\n♡\nSponsored · demo\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nAlbert Cuypstraat 42, Amsterdam\n140 m from the scanned shop\n\nView offer\nAll posts (1)"
+        },
+        {
+          "id": "m3-p1",
+          "m": "m3",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Studio Verhalen & Cultuur\n+\n♡\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nCeintuurbaan 209, Amsterdam\n260 m from the scanned shop\n\nView offer\nAll posts (1)"
+        },
+        {
+          "id": "m4-p1",
+          "m": "m4",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Bloemen aan het Plein\n+\n♡\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nVan Woustraat 87, Amsterdam\n340 m from the scanned shop\n\nView offer\nAll posts (1)"
+        },
+        {
+          "id": "m5-p1",
+          "m": "m5",
+          "width": 362,
+          "height": 420,
+          "overflow": false,
+          "text": "Bewegen in de Buurt\n+\n♡\nSponsored · demo\nOFFER\n€25 off a repair\n\n€25 off · purchases from €100\n\nOne repair per person. Cannot be combined.\n\nValid through 31 December 2026\n\nSarphatipark 16, Amsterdam\n480 m from the scanned shop\n\nView offer\nAll posts (1)"
+        }
+      ],
+      "restored": {
+        "dialog": false,
+        "ids": [
+          "m2-p1"
+        ],
+        "note": [
+          "Your restored category filter stays active. The scanned shop is outside this filter."
+        ]
+      },
+      "errors": []
+    },
+    {
+      "lang": "en",
+      "posts": 0,
+      "zero": "After your shop scan\n×\nAtelier Van der Linden\nNo active posts\n\nThis shop has no active posts at the moment. View its profile or keep exploring the neighbourhood.\n\nAll posts (0)\nContinue to the neighbourhood\nOptional neighbourhood campaign\n\nExplanation only. Scanning does not start participation.\n\nAbout this campaign",
+      "campaign": "← Back\nOptional campaign explained\n\nThis fictional campaign is separate from the shop announcement. The shop has consent and an active campaign in this configuration. There is no participation, game, prize, registration or data collection.\n\nCampaign context\nGlobal\nCollective\nIndividual"
+    }
+  ]
+}

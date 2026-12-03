@@ -1,0 +1,2121 @@
+{
+  "started": "2026-12-03T14:33:25.895Z",
+  "scope": "Synthetic explicit Dutch long merchant name, title and terms; data.js-only response interception. Standard inputs remain separately reported.",
+  "baseSHA256": "4bd27e0904a5e0b0144236a7607d3ee7ac289ff3a4f30385290d50f7fb83b179",
+  "overrideSHA256": "02fa6d51d601ba8eb8b380deed97f374efb7c0899035e09e2facebcc822e4d4a",
+  "checks": [
+    {
+      "caseId": "stress-nl-feed-top",
+      "name": "synthetic long text preserves equal outer card dimensions",
+      "status": "PASS",
+      "details": [
+        {
+          "merchant": "m1",
+          "width": 362,
+          "height": 674
+        },
+        {
+          "merchant": "m2",
+          "width": 362,
+          "height": 674
+        },
+        {
+          "merchant": "m3",
+          "width": 362,
+          "height": 674
+        },
+        {
+          "merchant": "m4",
+          "width": 362,
+          "height": 674
+        },
+        {
+          "merchant": "m5",
+          "width": 362,
+          "height": 674
+        }
+      ]
+    },
+    {
+      "caseId": "stress-nl-feed-top",
+      "name": "synthetic essential text remains accessible without clipping",
+      "status": "PASS",
+      "details": [
+        {
+          "selector": "merchant-link",
+          "text": "Ambachtelijk kledingherstelatelier voor duurzame winterkleding en zorgvuldig hergebruik in de Amsterdamse buurt",
+          "width": 231,
+          "scrollWidth": 231,
+          "height": 92,
+          "scrollHeight": 94,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Uitgebreid persoonlijk onderhoudsadvies voor je favoriete winterkleding met aandacht voor bijzondere materialen en langdurig zorgvuldig hergebruik",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 108,
+          "scrollHeight": 108,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€25 korting · vanaf €100",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Deze uitgebreide fictieve voorwaarde beschrijft dat één reparatie per persoon mogelijk is, dat deze aanbieding niet met andere aanbiedingen gecombineerd kan worden en dat materialen en mogelijkheden vooraf met de winkel besproken moeten worden. Vraag de winkel naar de toepasselijke voorwaarden voordat je een keuze maakt.",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 123,
+          "scrollHeight": 123,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "Geldig t/m 31 december 2026",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Ferdinand Bolstraat 128, Amsterdam20 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Buurtbakker De Morgen",
+          "width": 184,
+          "scrollWidth": 184,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Nieuw: persoonlijk advies voor duurzaam onderhoud",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "Gratis advies",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Vraag in de winkel naar materialen en mogelijkheden.",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "Doorlopend nieuws · gepubliceerd 2 december 2026",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Albert Cuypstraat 42, Amsterdam140 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Studio Verhalen & Cultuur",
+          "width": 200,
+          "scrollWidth": 200,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Buurtworkshop: geef kleding een tweede leven",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€12 per persoon",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Reserveer vooraf bij de winkel. Maximaal 8 deelnemers.",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "12 december 2026 · 14:00–16:00",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Ceintuurbaan 209, Amsterdam260 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Bloemen aan het Plein",
+          "width": 171,
+          "scrollWidth": 171,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "€25 korting op een reparatie",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 22,
+          "scrollHeight": 22,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€25 korting · vanaf €100",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Eén reparatie per persoon. Niet combineerbaar.",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "Geldig t/m 31 december 2026",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Van Woustraat 87, Amsterdam340 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Bewegen in de Buurt",
+          "width": 160,
+          "scrollWidth": 160,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Buurtworkshop: geef kleding een tweede leven",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€12 per persoon",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Reserveer vooraf bij de winkel. Maximaal 8 deelnemers.",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "12 december 2026 · 14:00–16:00",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Sarphatipark 16, Amsterdam480 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        }
+      ]
+    },
+    {
+      "caseId": "stress-nl-feed-top",
+      "name": "synthetic feed has no horizontal overflow",
+      "status": "PASS",
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "caseId": "stress-nl-feed-side",
+      "name": "synthetic long text preserves equal outer card dimensions",
+      "status": "PASS",
+      "details": [
+        {
+          "merchant": "m1",
+          "width": 362,
+          "height": 640
+        },
+        {
+          "merchant": "m2",
+          "width": 362,
+          "height": 640
+        },
+        {
+          "merchant": "m3",
+          "width": 362,
+          "height": 640
+        },
+        {
+          "merchant": "m4",
+          "width": 362,
+          "height": 640
+        },
+        {
+          "merchant": "m5",
+          "width": 362,
+          "height": 640
+        }
+      ]
+    },
+    {
+      "caseId": "stress-nl-feed-side",
+      "name": "synthetic essential text remains accessible without clipping",
+      "status": "PASS",
+      "details": [
+        {
+          "selector": "merchant-link",
+          "text": "Ambachtelijk kledingherstelatelier voor duurzame winterkleding en zorgvuldig hergebruik in de Amsterdamse buurt",
+          "width": 231,
+          "scrollWidth": 231,
+          "height": 92,
+          "scrollHeight": 94,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Uitgebreid persoonlijk onderhoudsadvies voor je favoriete winterkleding met aandacht voor bijzondere materialen en langdurig zorgvuldig hergebruik",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 130,
+          "scrollHeight": 130,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€25 korting · vanaf €100",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Deze uitgebreide fictieve voorwaarde beschrijft dat één reparatie per persoon mogelijk is, dat deze aanbieding niet met andere aanbiedingen gecombineerd kan worden en dat materialen en mogelijkheden vooraf met de winkel besproken moeten worden. Vraag de winkel naar de toepasselijke voorwaarden voordat je een keuze maakt.",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 175,
+          "scrollHeight": 175,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "Geldig t/m 31 december 2026",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Ferdinand Bolstraat 128, Amsterdam20 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Buurtbakker De Morgen",
+          "width": 184,
+          "scrollWidth": 184,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Nieuw: persoonlijk advies voor duurzaam onderhoud",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "Gratis advies",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Vraag in de winkel naar materialen en mogelijkheden.",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 35,
+          "scrollHeight": 35,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "Doorlopend nieuws · gepubliceerd 2 december 2026",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 35,
+          "scrollHeight": 35,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Albert Cuypstraat 42, Amsterdam140 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Studio Verhalen & Cultuur",
+          "width": 200,
+          "scrollWidth": 200,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Buurtworkshop: geef kleding een tweede leven",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€12 per persoon",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Reserveer vooraf bij de winkel. Maximaal 8 deelnemers.",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 35,
+          "scrollHeight": 35,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "12 december 2026 · 14:00–16:00",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Ceintuurbaan 209, Amsterdam260 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Bloemen aan het Plein",
+          "width": 171,
+          "scrollWidth": 171,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "€25 korting op een reparatie",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€25 korting · vanaf €100",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Eén reparatie per persoon. Niet combineerbaar.",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 35,
+          "scrollHeight": 35,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "Geldig t/m 31 december 2026",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Van Woustraat 87, Amsterdam340 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Bewegen in de Buurt",
+          "width": 160,
+          "scrollWidth": 160,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Buurtworkshop: geef kleding een tweede leven",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€12 per persoon",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Reserveer vooraf bij de winkel. Maximaal 8 deelnemers.",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 35,
+          "scrollHeight": 35,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "12 december 2026 · 14:00–16:00",
+          "width": 235,
+          "scrollWidth": 235,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Sarphatipark 16, Amsterdam480 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        }
+      ]
+    },
+    {
+      "caseId": "stress-nl-feed-side",
+      "name": "synthetic feed has no horizontal overflow",
+      "status": "PASS",
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "caseId": "stress-nl-feed-immersive",
+      "name": "synthetic long text preserves equal outer card dimensions",
+      "status": "PASS",
+      "details": [
+        {
+          "merchant": "m1",
+          "width": 362,
+          "height": 637
+        },
+        {
+          "merchant": "m2",
+          "width": 362,
+          "height": 637
+        },
+        {
+          "merchant": "m3",
+          "width": 362,
+          "height": 637
+        },
+        {
+          "merchant": "m4",
+          "width": 362,
+          "height": 637
+        },
+        {
+          "merchant": "m5",
+          "width": 362,
+          "height": 637
+        }
+      ]
+    },
+    {
+      "caseId": "stress-nl-feed-immersive",
+      "name": "synthetic essential text remains accessible without clipping",
+      "status": "PASS",
+      "details": [
+        {
+          "selector": "merchant-link",
+          "text": "Ambachtelijk kledingherstelatelier voor duurzame winterkleding en zorgvuldig hergebruik in de Amsterdamse buurt",
+          "width": 213,
+          "scrollWidth": 213,
+          "height": 92,
+          "scrollHeight": 94,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Uitgebreid persoonlijk onderhoudsadvies voor je favoriete winterkleding met aandacht voor bijzondere materialen en langdurig zorgvuldig hergebruik",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 108,
+          "scrollHeight": 108,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€25 korting · vanaf €100",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Deze uitgebreide fictieve voorwaarde beschrijft dat één reparatie per persoon mogelijk is, dat deze aanbieding niet met andere aanbiedingen gecombineerd kan worden en dat materialen en mogelijkheden vooraf met de winkel besproken moeten worden. Vraag de winkel naar de toepasselijke voorwaarden voordat je een keuze maakt.",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 140,
+          "scrollHeight": 140,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "Geldig t/m 31 december 2026",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Ferdinand Bolstraat 128, Amsterdam20 m vanaf de gescande winkel",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Buurtbakker De Morgen",
+          "width": 184,
+          "scrollWidth": 184,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Nieuw: persoonlijk advies voor duurzaam onderhoud",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "Gratis advies",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Vraag in de winkel naar materialen en mogelijkheden.",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "Doorlopend nieuws · gepubliceerd 2 december 2026",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Albert Cuypstraat 42, Amsterdam140 m vanaf de gescande winkel",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Studio Verhalen & Cultuur",
+          "width": 200,
+          "scrollWidth": 200,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Buurtworkshop: geef kleding een tweede leven",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€12 per persoon",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Reserveer vooraf bij de winkel. Maximaal 8 deelnemers.",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 35,
+          "scrollHeight": 35,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "12 december 2026 · 14:00–16:00",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Ceintuurbaan 209, Amsterdam260 m vanaf de gescande winkel",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Bloemen aan het Plein",
+          "width": 171,
+          "scrollWidth": 171,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "€25 korting op een reparatie",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 22,
+          "scrollHeight": 22,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€25 korting · vanaf €100",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Eén reparatie per persoon. Niet combineerbaar.",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "Geldig t/m 31 december 2026",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Van Woustraat 87, Amsterdam340 m vanaf de gescande winkel",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Bewegen in de Buurt",
+          "width": 160,
+          "scrollWidth": 160,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Buurtworkshop: geef kleding een tweede leven",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€12 per persoon",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Reserveer vooraf bij de winkel. Maximaal 8 deelnemers.",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 35,
+          "scrollHeight": 35,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "12 december 2026 · 14:00–16:00",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Sarphatipark 16, Amsterdam480 m vanaf de gescande winkel",
+          "width": 314,
+          "scrollWidth": 314,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        }
+      ]
+    },
+    {
+      "caseId": "stress-nl-feed-immersive",
+      "name": "synthetic feed has no horizontal overflow",
+      "status": "PASS",
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "caseId": "stress-nl-feed-info",
+      "name": "synthetic long text preserves equal outer card dimensions",
+      "status": "PASS",
+      "details": [
+        {
+          "merchant": "m1",
+          "width": 362,
+          "height": 622
+        },
+        {
+          "merchant": "m2",
+          "width": 362,
+          "height": 622
+        },
+        {
+          "merchant": "m3",
+          "width": 362,
+          "height": 622
+        },
+        {
+          "merchant": "m4",
+          "width": 362,
+          "height": 622
+        },
+        {
+          "merchant": "m5",
+          "width": 362,
+          "height": 622
+        }
+      ]
+    },
+    {
+      "caseId": "stress-nl-feed-info",
+      "name": "synthetic essential text remains accessible without clipping",
+      "status": "PASS",
+      "details": [
+        {
+          "selector": "merchant-link",
+          "text": "Ambachtelijk kledingherstelatelier voor duurzame winterkleding en zorgvuldig hergebruik in de Amsterdamse buurt",
+          "width": 231,
+          "scrollWidth": 231,
+          "height": 92,
+          "scrollHeight": 94,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Uitgebreid persoonlijk onderhoudsadvies voor je favoriete winterkleding met aandacht voor bijzondere materialen en langdurig zorgvuldig hergebruik",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 108,
+          "scrollHeight": 108,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€25 korting · vanaf €100",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Deze uitgebreide fictieve voorwaarde beschrijft dat één reparatie per persoon mogelijk is, dat deze aanbieding niet met andere aanbiedingen gecombineerd kan worden en dat materialen en mogelijkheden vooraf met de winkel besproken moeten worden. Vraag de winkel naar de toepasselijke voorwaarden voordat je een keuze maakt.",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 123,
+          "scrollHeight": 123,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "Geldig t/m 31 december 2026",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Ferdinand Bolstraat 128, Amsterdam20 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Buurtbakker De Morgen",
+          "width": 184,
+          "scrollWidth": 184,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Nieuw: persoonlijk advies voor duurzaam onderhoud",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "Gratis advies",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Vraag in de winkel naar materialen en mogelijkheden.",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "Doorlopend nieuws · gepubliceerd 2 december 2026",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Albert Cuypstraat 42, Amsterdam140 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Studio Verhalen & Cultuur",
+          "width": 200,
+          "scrollWidth": 200,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Buurtworkshop: geef kleding een tweede leven",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€12 per persoon",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Reserveer vooraf bij de winkel. Maximaal 8 deelnemers.",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "12 december 2026 · 14:00–16:00",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Ceintuurbaan 209, Amsterdam260 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Bloemen aan het Plein",
+          "width": 171,
+          "scrollWidth": 171,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "€25 korting op een reparatie",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 22,
+          "scrollHeight": 22,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€25 korting · vanaf €100",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Eén reparatie per persoon. Niet combineerbaar.",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "Geldig t/m 31 december 2026",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Van Woustraat 87, Amsterdam340 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Bewegen in de Buurt",
+          "width": 160,
+          "scrollWidth": 160,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Buurtworkshop: geef kleding een tweede leven",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€12 per persoon",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Reserveer vooraf bij de winkel. Maximaal 8 deelnemers.",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "12 december 2026 · 14:00–16:00",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Sarphatipark 16, Amsterdam480 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        }
+      ]
+    },
+    {
+      "caseId": "stress-nl-feed-info",
+      "name": "synthetic feed has no horizontal overflow",
+      "status": "PASS",
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "caseId": "stress-nl-feed-structured",
+      "name": "synthetic long text preserves equal outer card dimensions",
+      "status": "PASS",
+      "details": [
+        {
+          "merchant": "m1",
+          "width": 362,
+          "height": 644
+        },
+        {
+          "merchant": "m2",
+          "width": 362,
+          "height": 644
+        },
+        {
+          "merchant": "m3",
+          "width": 362,
+          "height": 644
+        },
+        {
+          "merchant": "m4",
+          "width": 362,
+          "height": 644
+        },
+        {
+          "merchant": "m5",
+          "width": 362,
+          "height": 644
+        }
+      ]
+    },
+    {
+      "caseId": "stress-nl-feed-structured",
+      "name": "synthetic essential text remains accessible without clipping",
+      "status": "PASS",
+      "details": [
+        {
+          "selector": "merchant-link",
+          "text": "Ambachtelijk kledingherstelatelier voor duurzame winterkleding en zorgvuldig hergebruik in de Amsterdamse buurt",
+          "width": 218,
+          "scrollWidth": 218,
+          "height": 92,
+          "scrollHeight": 94,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Uitgebreid persoonlijk onderhoudsadvies voor je favoriete winterkleding met aandacht voor bijzondere materialen en langdurig zorgvuldig hergebruik",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 130,
+          "scrollHeight": 130,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€25 korting · vanaf €100",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Deze uitgebreide fictieve voorwaarde beschrijft dat één reparatie per persoon mogelijk is, dat deze aanbieding niet met andere aanbiedingen gecombineerd kan worden en dat materialen en mogelijkheden vooraf met de winkel besproken moeten worden. Vraag de winkel naar de toepasselijke voorwaarden voordat je een keuze maakt.",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 158,
+          "scrollHeight": 158,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "Geldig t/m 31 december 2026",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Ferdinand Bolstraat 128, Amsterdam20 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Buurtbakker De Morgen",
+          "width": 184,
+          "scrollWidth": 184,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Nieuw: persoonlijk advies voor duurzaam onderhoud",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "Gratis advies",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Vraag in de winkel naar materialen en mogelijkheden.",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 35,
+          "scrollHeight": 35,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "Doorlopend nieuws · gepubliceerd 2 december 2026",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 35,
+          "scrollHeight": 35,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Albert Cuypstraat 42, Amsterdam140 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Studio Verhalen & Cultuur",
+          "width": 200,
+          "scrollWidth": 200,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Buurtworkshop: geef kleding een tweede leven",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€12 per persoon",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Reserveer vooraf bij de winkel. Maximaal 8 deelnemers.",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 35,
+          "scrollHeight": 35,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "12 december 2026 · 14:00–16:00",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Ceintuurbaan 209, Amsterdam260 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Bloemen aan het Plein",
+          "width": 171,
+          "scrollWidth": 171,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "€25 korting op een reparatie",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 22,
+          "scrollHeight": 22,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€25 korting · vanaf €100",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Eén reparatie per persoon. Niet combineerbaar.",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 35,
+          "scrollHeight": 35,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "Geldig t/m 31 december 2026",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Van Woustraat 87, Amsterdam340 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "merchant-link",
+          "text": "Bewegen in de Buurt",
+          "width": 160,
+          "scrollWidth": 160,
+          "height": 44,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "post-title",
+          "text": "Buurtworkshop: geef kleding een tweede leven",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 43,
+          "scrollHeight": 44,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "value",
+          "text": "€12 per persoon",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 23,
+          "scrollHeight": 23,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "terms",
+          "text": "Reserveer vooraf bij de winkel. Maximaal 8 deelnemers.",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 35,
+          "scrollHeight": 35,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "date",
+          "text": "12 december 2026 · 14:00–16:00",
+          "width": 256,
+          "scrollWidth": 256,
+          "height": 18,
+          "scrollHeight": 18,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        },
+        {
+          "selector": "address",
+          "text": "Sarphatipark 16, Amsterdam480 m vanaf de gescande winkel",
+          "width": 332,
+          "scrollWidth": 332,
+          "height": 32,
+          "scrollHeight": 32,
+          "overflowX": "visible",
+          "overflowY": "visible",
+          "outside": false,
+          "inkOutsideCard": false
+        }
+      ]
+    },
+    {
+      "caseId": "stress-nl-feed-structured",
+      "name": "synthetic feed has no horizontal overflow",
+      "status": "PASS",
+      "details": {
+        "width": 390
+      }
+    },
+    {
+      "caseId": "stress-nl-popup-single",
+      "name": "synthetic popup has vertical scroll and no horizontal overflow",
+      "status": "PASS",
+      "details": {
+        "width": 352,
+        "scrollWidth": 352,
+        "height": 816,
+        "scrollHeight": 995,
+        "documentWidth": 390
+      }
+    },
+    {
+      "caseId": "stress-nl-popup-single",
+      "name": "cross stays reachable after synthetic long content",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "caseId": "stress-nl-popup-vertical",
+      "name": "synthetic popup has vertical scroll and no horizontal overflow",
+      "status": "PASS",
+      "details": {
+        "width": 352,
+        "scrollWidth": 352,
+        "height": 816,
+        "scrollHeight": 5546,
+        "documentWidth": 390
+      }
+    },
+    {
+      "caseId": "stress-nl-popup-vertical",
+      "name": "cross stays reachable after synthetic long content",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "caseId": "stress-nl-popup-horizontal",
+      "name": "synthetic popup has vertical scroll and no horizontal overflow",
+      "status": "PASS",
+      "details": {
+        "width": 352,
+        "scrollWidth": 352,
+        "height": 816,
+        "scrollHeight": 1049,
+        "documentWidth": 390
+      }
+    },
+    {
+      "caseId": "stress-nl-popup-horizontal",
+      "name": "cross stays reachable after synthetic long content",
+      "status": "PASS",
+      "details": {}
+    },
+    {
+      "caseId": "stress-nl-popup-index",
+      "name": "synthetic popup has vertical scroll and no horizontal overflow",
+      "status": "PASS",
+      "details": {
+        "width": 352,
+        "scrollWidth": 352,
+        "height": 816,
+        "scrollHeight": 1051,
+        "documentWidth": 390
+      }
+    },
+    {
+      "caseId": "stress-nl-popup-index",
+      "name": "cross stays reachable after synthetic long content",
+      "status": "PASS",
+      "details": {}
+    }
+  ],
+  "errors": [],
+  "finished": "2026-12-03T14:33:57.203Z",
+  "sourceDataAfterSHA256": "4bd27e0904a5e0b0144236a7607d3ee7ac289ff3a4f30385290d50f7fb83b179",
+  "summary": {
+    "PASS": 23
+  }
+}
