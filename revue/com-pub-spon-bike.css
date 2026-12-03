@@ -75,6 +75,11 @@ body [data-band="extended"] { --band: #ff9f43; }
 }
 .map-label-layout .radius-choice { box-sizing: border-box; }
 
+/* The glyph stays the same pixel size while Leaflet scales the territory. */
+.selection-points-zooming .radius-choice { visibility: hidden; }
+
+.map-label-layout .radius-choice-extended:not(.is-selected):not(.is-selection-point) { background: #ff9f43; }
+
 .map-label-layout .radius-choice.is-selection-point {
   border-color: transparent;
   background: transparent;
@@ -104,6 +109,8 @@ body [data-band="extended"] { --band: #ff9f43; }
   background: #fff;
   pointer-events: none;
 }
+.map-label-layout .radius-choice-extended.is-selection-point::after { background: #ff9f43; }
+
 .map-label-layout .radius-choice.is-selection-point.is-selected::after {
   border-color: #FB0153;
   background: #FB0153;
