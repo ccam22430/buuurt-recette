@@ -149,7 +149,47 @@ function extraBikeTerritories() {
   return eligibleBikeSelection([...selected], bands);
 }
 
+function yellowBikeIds() {
+  return Object.keys(bands || {}).filter(id => bands[id] === "direct");
+}
+
+function syncAllYellowButton() {
+  const button = bikeElement("select-all-yellow");
+  const ids = yellowBikeIds();
+  const available = !bikeLocked && Boolean(view && selected && ids.length);
+  const all = available && ids.every(id => selected.has(id));
+  const copy = {
+    fr: ["Sélectionner toutes les zones jaunes", "Désélectionner toutes les zones jaunes"],
+    nl: ["Selecteer alle gele zones", "Deselecteer alle gele zones"],
+    en: ["Select all yellow zones", "Deselect all yellow zones"]
+  };
+  button.hidden = !available;
+  button.disabled = !available;
+  button.dataset.all = String(all);
+  button.querySelector("span").textContent = (copy[bikeLanguage.value] || copy.nl)[all ? 1 : 0];
+}
+
+function toggleAllYellow() {
+  if (bikeLocked || !view || !selected) return;
+  refreshExtensionRights();
+  const ids = yellowBikeIds();
+  if (!ids.length) return;
+  const all = ids.every(id => selected.has(id));
+  for (const id of ids) {
+    if (all) selected.delete(id);
+    else selected.add(id);
+    const control = checkboxControls.get(id);
+    if (control) syncBikeControl(control.button, control.icon, id);
+  }
+  view.setSelection(selected);
+  updateTerritoryGate();
+  if (!persistBikeDraft()) bikeElement("message").textContent = bikeWords().storageError;
+}
+
+bikeElement("select-all-yellow").onclick = toggleAllYellow;
+
 function updateTerritoryGate() {
+  syncAllYellowButton();
   const count = extraBikeTerritories().length;
   bikeElement("territory-count").textContent = bikeWords().territoryCount + " : " + count;
   bikeElement("territory-required").hidden = count > 0 || Boolean(bikeLocked);
