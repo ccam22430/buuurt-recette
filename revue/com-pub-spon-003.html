@@ -35,7 +35,33 @@
 <p id="map-status" role="status"></p>
 <div class="levels-layout">
 <div>
-<style>#select-all-yellow{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;box-sizing:border-box;min-height:48px;margin:0 0 12px;padding:10px 12px;border:1.5px solid #eab308;border-radius:12px;background:#ffe9a1;color:#614300;font:inherit;font-weight:800;cursor:pointer;text-align:center}#select-all-yellow[hidden]{display:none}#select-all-yellow[data-all="true"]{background:#fbe4eb;border-color:#d62957;color:#ac2047}#select-all-yellow:focus-visible{outline:2px solid currentColor;outline-offset:3px}#select-all-yellow svg{width:24px;height:24px;flex:none}</style>
+<style>
+#select-all-yellow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+  box-sizing: border-box;
+  height: 48px;
+  margin: 0 0 12px;
+  padding: 4px 12px;
+  border: 1.5px solid #eab308;
+  border-radius: 12px;
+  background: #ffe9a1;
+  color: #614300;
+  font: inherit;
+  font-size: .875em;
+  font-weight: 800;
+  line-height: 1.2;
+  cursor: pointer;
+  text-align: center;
+}
+#select-all-yellow[hidden]{display:none}
+#select-all-yellow[data-all="true"]{background:#fbe4eb;border-color:#d62957;color:#ac2047}
+#select-all-yellow:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+#select-all-yellow svg{width:24px;height:24px;flex:none}
+</style>
 <button type="button" id="select-all-yellow" data-all="false" hidden disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true"><path d="m12 3 10 5-10 5L2 8l10-5ZM2 12l10 5 10-5M2 16l10 5 10-5"/></svg><span>Selecteer alle gele zones</span></button>
 <div class="map-wrap" id="map-frame">
 <div id="campaign-map" class="map" role="region" aria-labelledby="territory-title"></div>
