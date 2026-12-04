@@ -1,0 +1,63 @@
+.review-library header, .review-library aside, .review-library nav,
+.review-embedded :is(.phone,.welcome-brand,.status,.head,.header,.body) {
+  background: var(--review-bg);
+  color: var(--review-text);
+  border-color: var(--review-line);
+  box-shadow: none;
+}
+.review-library :is(header p,#screenCodes) { color: var(--review-muted); }
+.review-library header { position: relative; padding-right: 68px; }
+.review-library header [data-review-theme] { position: absolute; top: 10px; right: 12px; }
+.review-library :is(#nav button,select,#prev,#next) {
+  background: var(--review-bg);
+  color: var(--review-text);
+  border-color: var(--review-line);
+}
+.review-library #nav button.active { outline: 1px solid var(--review-accent); }
+.review-embedded :is(.card,.box,.panel,.tile,.welcome-install-card) { box-shadow: none; border-color: var(--review-line); }
+:root[data-refonte-dark] .review-embedded :is(.card,.box,.panel,.tile,.welcome-install-card,input,select,textarea) {
+  background: var(--review-bg);
+  color: var(--review-text);
+}
+
+.review-library [data-review-theme] {
+  min-width: 44px;
+  min-height: 44px;
+  background: var(--review-bg);
+  color: var(--review-accent);
+  border: 1px solid var(--review-control-line);
+  border-radius: 8px;
+}
+.review-embedded { background: var(--review-bg); color: var(--review-text); }
+.review-embedded .phone { background: var(--review-bg); color: var(--review-text); }
+.review-embedded :is(.muted,.label,.reference) { color: var(--review-muted); }
+.review-embedded :is(.row,.tabs,.area) { border-color: var(--review-line); }
+.review-embedded :is(.info,.photo,.details,.tabs,.buuurt-bottom-nav,.area,.check) {
+  background: var(--review-hover);
+  color: var(--review-text);
+  border-color: var(--review-line);
+  box-shadow: none;
+}
+.review-embedded .welcome-brand { background: var(--review-bg); }
+.review-embedded .welcome-hero::before, .review-embedded .welcome-hero::after { background: var(--review-bg); }
+.review-embedded .welcome-line { background: var(--buuurt-pink); }
+.review-embedded :is(.button,.welcome-action) {
+  background: var(--review-bg);
+  color: var(--review-accent);
+  border: 1px solid var(--review-control-line);
+  text-shadow: none;
+}
+.review-embedded :is(.heart,.buuurt-nav-item:first-child,.buuurt-nav-item:first-child .buuurt-nav-icon) { color: var(--review-accent); }
+.review-embedded :is(.buuurt-nav-item:not(:first-child),.buuurt-nav-icon) { color: var(--review-text); }
+.review-embedded .tabs > :first-child { color: var(--review-accent); }
+.review-embedded .tabs > :is(span,button) {
+  background: var(--review-bg);
+  color: var(--review-text);
+  border: 1px solid var(--review-control-line);
+}
+.review-embedded .tabs > :is(span,button):first-child {
+  background: var(--review-hover);
+  color: var(--review-accent);
+  box-shadow: inset 0 -2px var(--review-accent);
+}
+.review-embedded .card .details { background: transparent; }

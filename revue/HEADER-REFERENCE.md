@@ -11,6 +11,24 @@ Utiliser une balise `<img src="assets/buuurt-logo-light.png" alt="BUUURT" data-b
 
 [Captures et contrôles](../diagnostics/logo-dual-2026-12-04/README.md)
 
+## Signature graphique — décision CIO du 4 décembre 2026
+
+Les deux PNG officiels et leurs proportions sont conservés. [Décision précédente sur les logos Light et Dark](../diagnostics/logo-dual-2026-12-04/README.md)
+
+La feuille commune [buuurt-identite.css](buuurt-identite.css) fournit les accents, les fonds neutres, les couleurs de texte, les bordures de contrôle et le focus pour les deux thèmes. Les valeurs brutes proviennent du PNG Light officiel. Les variantes plus sombres en Light et plus lumineuses en Dark améliorent le contraste sans recoloration du logo.
+
+| Couleur source | Valeur | Usage |
+| --- | --- | --- |
+| Rose | `#FA0259` | Favoris, actions, chevrons, sélections et notifications |
+| Bleu | `#006CDA` | Calendrier et éléments contextuels |
+| Vert | `#6BC101` | Boussole et confirmations existantes |
+| Jaune | `#FCCF01` | Jeu et progression |
+| Turquoise | `#00C6D5` | Segment terminal de la ligne |
+
+La ligne multicolore de 2 px occupe le séparateur existant sous le quartier. Le [motif](assets/buuurt-motif.png) conserve les pixels des trois traits roses de l’original, découpés dans un cadre de 320 × 379 px. Il est réservé à certains titres, dont l’accueil, le tableau de bord et l’identité du commerce dans le pop-up. Les titres d’annonces restent neutres. Les pictogrammes complètent les libellés existants. Les annonces sponsorisées gardent leur libellé et leur traitement neutre. Les couleurs des données géographiques et des états commerciaux restent définies par leurs composants.
+
+[Scénarios et résultats](../diagnostics/identite-2026-12-04/README.md)
+
 ## Contrat obligatoire
 
 - Menu : trois traits SVG indépendants, de même longueur et épaisseur, centrés ; bouton arrondi 37 × 37 px, liseré gris clair ; cliquable.

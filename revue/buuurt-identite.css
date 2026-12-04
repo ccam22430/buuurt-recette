@@ -1,0 +1,144 @@
+/* BUUURT V1 — raw colors sampled from the official transparent PNG. */
+:root {
+  --buuurt-pink: #fa0259;
+  --buuurt-blue: #006cda;
+  --buuurt-green: #6bc101;
+  --buuurt-yellow: #fccf01;
+  --buuurt-cyan: #00c6d5;
+  --buuurt-signature: linear-gradient(90deg,
+    var(--buuurt-pink) 0 54%, var(--buuurt-blue) 54% 70%,
+    var(--buuurt-green) 70% 82%, var(--buuurt-yellow) 82% 94%, var(--buuurt-cyan) 94% 100%);
+  --buuurt-notification: color-mix(in srgb, var(--buuurt-pink) 75%, black);
+  color-scheme: light;
+  --review-bg: #fff;
+  --review-text: #222124;
+  --review-muted: #565258;
+  --review-line: #dedade;
+  --review-hover: #f5f3f5;
+  --review-control-line: #8b828b;
+  --review-accent: color-mix(in srgb, var(--buuurt-pink) 70%, black);
+  --review-event: color-mix(in srgb, var(--buuurt-blue) 90%, black);
+  --review-discovery: color-mix(in srgb, var(--buuurt-green) 52%, black);
+  --review-game: color-mix(in srgb, var(--buuurt-yellow) 46%, black);
+}
+:root[data-refonte-dark] {
+  color-scheme: dark;
+  --review-bg: #171619;
+  --review-text: #f4f1f3;
+  --review-muted: #c8c0c5;
+  --review-line: #474148;
+  --review-hover: #29262b;
+  --review-control-line: #817581;
+  --review-accent: color-mix(in srgb, var(--buuurt-pink) 52%, white);
+  --review-event: color-mix(in srgb, var(--buuurt-blue) 60%, white);
+  --review-discovery: var(--buuurt-green);
+  --review-game: var(--buuurt-yellow);
+}
+[data-buuurt-motif]::after {
+  content: "";
+  display: inline-block;
+  inline-size: .85em;
+  block-size: 1em;
+  margin-inline-start: .35em;
+  vertical-align: -.1em;
+  background: url("assets/buuurt-motif.png") center / contain no-repeat;
+}
+.buuurt-signature {
+  border-block-end-color: transparent !important;
+  background-image: var(--buuurt-signature) !important;
+  background-position: left bottom !important;
+  background-size: 100% 2px !important;
+  background-repeat: no-repeat !important;
+}
+.refonte :focus-visible,
+.review-library :focus-visible {
+  outline: 2px solid var(--review-accent);
+  outline-offset: 2px;
+}
+.refonte .buuurt-official-head :is(.buuurt-official-menu,.buuurt-official-bell) svg {
+  color: var(--review-accent);
+}
+.buuurt-official-head .buuurt-official-count {
+  background: var(--buuurt-notification) !important;
+  color: white !important;
+}
+.refonte :is(.categories,.language-tabs,.screen-language) :is(button[aria-pressed=true],a[aria-current=true]),
+.review-library #nav button.active {
+  background: var(--review-hover);
+  color: var(--review-accent);
+  box-shadow: inset 0 -2px var(--review-accent);
+}
+.refonte :is(.review-control,[data-review-theme]) {
+  -webkit-tap-highlight-color: transparent;
+  border-color: var(--review-control-line);
+}
+.refonte [data-review-theme] { color: var(--review-accent); }
+.refonte [data-review-theme]:active { background: var(--review-hover); }
+
+/* Surfaces of the pre-existing review screens. Map fills and business statuses stay local. */
+body.refonte.review-legacy {
+  background: var(--review-bg);
+  color: var(--review-text);
+}
+.review-legacy :is(.phone,.phone .head,.phone .header,.phone main,.phone .body,.screen .content) {
+  background-color: var(--review-bg);
+  color: var(--review-text);
+  border-color: var(--review-line);
+}
+.review-legacy [data-review-theme] {
+  flex: 0 0 44px;
+  min-height: 44px;
+  background: var(--review-bg);
+  color: var(--review-accent);
+  border: 1px solid var(--review-control-line);
+  border-radius: 8px;
+  cursor: pointer;
+}
+.review-legacy .buuurt-official-head :is(.buuurt-official-language,.buuurt-official-menu,.buuurt-official-bell),
+.review-legacy .buuurt-official-head .buuurt-official-language select {
+  color: var(--review-text) !important;
+  background: var(--review-bg) !important;
+  border-color: var(--review-control-line) !important;
+}
+:root[data-refonte-dark] .review-legacy :is(.card,.panel,.tile,.nav,.tabs,.status,.contact-card,.hours-panel,.review) {
+  background-color: var(--review-hover);
+  color: var(--review-text);
+  border-color: var(--review-line);
+}
+:root[data-refonte-dark] .review-legacy :is(.intro,.help,.muted,.subtitle,label small) { color: var(--review-muted); }
+:root[data-refonte-dark] .review-legacy :is(select,textarea,input:not([type=checkbox],[type=radio],[type=range],[type=file])):not([aria-invalid=true]) {
+  background-color: var(--review-bg);
+  color: var(--review-text);
+  border-color: var(--review-control-line);
+}
+
+/* Quiet primary actions on the application screens, without taking over map states. */
+body.refonte :is(button.primary,a.primary,button.button,a.button,button.cta,a.cta):not(:disabled,[aria-disabled=true]) {
+  color: var(--review-accent);
+  background-color: var(--review-bg);
+  border-color: var(--review-control-line);
+  box-shadow: inset 0 0 0 1px var(--review-control-line);
+}
+body.refonte :is(button.primary,a.primary,button.button,a.button,button.cta,a.cta):active {
+  background-color: var(--review-hover);
+}
+
+.review-catalogue {
+  background: var(--review-bg);
+  color: var(--review-text);
+}
+.review-catalogue :is(header,.card,.note,.empty) {
+  background-color: var(--review-bg);
+  color: var(--review-text);
+  border-color: var(--review-line);
+  box-shadow: none;
+}
+.review-catalogue .note { border-inline-start-color: var(--review-accent); }
+.review-catalogue :is(.id,.sub,footer) { color: var(--review-muted); }
+.review-catalogue a { color: var(--review-accent); }
+.review-catalogue header { position: relative; padding-inline-end: max(75px, calc((100vw - 940px) / 2)); }
+.review-catalogue header [data-review-theme] {
+  position: absolute;
+  inset-block-start: 18px;
+  inset-inline-end: max(20px, calc((100vw - 1050px) / 2));
+}

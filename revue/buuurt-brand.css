@@ -1,3 +1,4 @@
+@import url("buuurt-identite.css");
 /* Marque BUUURT, réservée à l'en-tête et à l'accueil. */
 :root body img[data-buuurt-logo][src$="/buuurt-logo-light.png"] {
   width: min(116px, 100%) !important;

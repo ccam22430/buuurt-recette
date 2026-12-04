@@ -1,17 +1,3 @@
-:root {
-  color-scheme: light;
-  --review-bg: #fff;
-  --review-text: #222124;
-  --review-muted: #565258;
-  --review-line: #dedade;
-}
-:root[data-refonte-dark] {
-  color-scheme: dark;
-  --review-bg: #171619;
-  --review-text: #f4f1f3;
-  --review-muted: #c8c0c5;
-  --review-line: #474148;
-}
 body.refonte {
   --ink: var(--review-text);
   --line: var(--review-line);
