@@ -1,0 +1,60 @@
+:root {
+  color-scheme: light;
+  --review-bg: #fff;
+  --review-text: #222124;
+  --review-muted: #565258;
+  --review-line: #dedade;
+}
+:root[data-refonte-dark] {
+  color-scheme: dark;
+  --review-bg: #171619;
+  --review-text: #f4f1f3;
+  --review-muted: #c8c0c5;
+  --review-line: #474148;
+}
+body.refonte {
+  --ink: var(--review-text);
+  --line: var(--review-line);
+  background: var(--review-bg);
+  color: var(--review-text);
+}
+.refonte .buuurt-official-head :is(.buuurt-official-language,.buuurt-official-bell,.buuurt-official-menu),
+.refonte .buuurt-official-head .buuurt-official-language select {
+  color: var(--review-text) !important;
+  background: var(--review-bg) !important;
+  border-color: var(--review-line) !important;
+}
+.refonte .review-control {
+  min-width: 44px;
+  min-height: 44px;
+  padding: 4px;
+  border: 1px solid var(--review-line);
+  border-radius: 8px;
+  background: var(--review-bg);
+  color: var(--review-text);
+  font: inherit;
+  cursor: pointer;
+}
+.refonte :is(.intro,.campaign-name,#territory-count,#territory-required,.bike-note) { color: var(--review-muted); }
+.refonte :is(.phone,.body,.head,.step-actions,.map-tools button,.map-wrap.is-expanded) { background: var(--review-bg); }
+.refonte :is(#zone-list,.level-switch,#district-list details) {
+  background: var(--review-bg);
+  border-color: var(--review-line);
+  color: var(--review-text);
+}
+.refonte [data-band="home"] { --band: #528769; }
+.refonte [data-band="direct"] { --band: #C5AD62; }
+.refonte [data-band="other"] { --band: #363636; }
+.refonte #select-all-yellow:not([data-all="true"]) {
+  border-color: #C5AD62;
+  background: color-mix(in srgb,#C5AD62 34%,var(--review-bg));
+  color: var(--review-text);
+}
+.refonte .territory-outline,
+.refonte .area-outline { stroke-linejoin: round; }
+.refonte .district-marker > span:not(.home-district-label) { text-shadow: 0 0 2px #fff,0 0 3px #fff; }
+:root[data-refonte-dark] .refonte dialog {
+  background: var(--review-bg) !important;
+  color: var(--review-text) !important;
+  border: 1px solid var(--review-line);
+}
