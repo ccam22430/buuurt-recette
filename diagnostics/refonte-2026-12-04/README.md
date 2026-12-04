@@ -17,3 +17,7 @@ Démarrer un serveur HTTP local à la racine du dépôt. Exécuter avec Playwrig
 ```sh
 BUUURT_RECETTE_URL='http://127.0.0.1:8765/revue/com-pub-spon-003.html?lang=nl' python diagnostics/refonte-2026-12-04/recette_carte.py
 ```
+
+## Logo officiel transparent
+
+[Décision du 4 décembre et recette graphique](../logo-2026-12-04/README.md).

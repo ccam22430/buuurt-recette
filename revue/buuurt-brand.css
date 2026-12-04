@@ -1,0 +1,20 @@
+/* Marque BUUURT, réservée à l'en-tête et à l'accueil. */
+:root body img[data-buuurt-logo][src$="/buuurt-logo-officiel.png"] {
+  width: min(116px, 100%) !important;
+  max-width: min(116px, 100%) !important;
+  height: auto !important;
+  object-fit: contain !important;
+  vertical-align: middle;
+}
+img[data-buuurt-logo],
+a.logo:has(> img[data-buuurt-logo]),
+.welcome-brand:has(> img[data-buuurt-logo]) {
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+:root body .welcome-brand img[data-buuurt-logo] {
+  width: min(150px, 100%) !important;
+  max-width: min(150px, 100%) !important;
+}

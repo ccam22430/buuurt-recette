@@ -2,6 +2,14 @@
 
 Référence visuelle et fonctionnelle validée par le fondateur : `hab-fiche-001.html` (menu SVG corrigé, commit `ef697ad`).
 
+## Logo officiel transparent — décision CIO du 4 décembre 2026
+
+Le fichier commun est [`assets/buuurt-logo-officiel.png`](assets/buuurt-logo-officiel.png). Il reprend à l’octet près le PNG de 1774 × 887 px issu de Google Drive. Empreinte SHA-256 `5e95d603d5833674b073ce2ecd62e1edb2e7e564f733d6e2f12e1d6b91d60c74`. [Source officielle](https://drive.google.com/file/d/1mcXqyqOCTQiksDUGSAZMEIKw22ImTiIB/view)
+
+Utiliser une balise `<img src="assets/buuurt-logo-officiel.png" alt="BUUURT" data-buuurt-logo>` et charger `buuurt-brand.css`. Le style réserve un emplacement proportionné au rapport 2:1, sans fond, contour ni ombre derrière la marque. La bibliothèque embarquée utilise le même fichier avec le chemin relatif depuis sa racine.
+
+Le lettrage noir du fichier officiel présente un faible contraste sur le thème sombre. Les couleurs, les pixels et les proportions de la source ont été conservés. [Captures et recette](../diagnostics/logo-2026-12-04/README.md)
+
 ## Contrat obligatoire
 
 - Menu : trois traits SVG indépendants, de même longueur et épaisseur, centrés ; bouton arrondi 37 × 37 px, liseré gris clair ; cliquable.

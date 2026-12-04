@@ -1,0 +1,28 @@
+{"screen": "adm-geo-003.html", "headerPx": 75, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair", "sombre"]}
+{"screen": "com-001.html", "headerPx": 76, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "com-auth-001.html", "headerPx": 87, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "com-auth-002.html", "headerPx": 87, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "com-auth-003.html", "headerPx": 87, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "com-ins-001.html", "headerPx": 76, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "com-ins-002.html", "headerPx": 87, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "com-ins-003.html", "headerPx": 76, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "com-ins-004.html", "headerPx": 76, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "com-ins-005.html", "headerPx": 76, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "com-pub-002.html", "headerPx": 76, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "com-pub-003.html", "headerPx": 76, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "com-pub-apercu-001.html", "headerPx": 76, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "com-pub-spon-001.html", "headerPx": 75, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "com-pub-spon-002.html", "headerPx": 75, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "com-pub-spon-003.html", "headerPx": 76, "viewport": 390, "scrollWidth": 390, "logoWidth": 107, "theme": ["clair", "sombre"]}
+{"screen": "com-pub-spon-commercial.html", "headerPx": 76, "viewport": 390, "scrollWidth": 390, "logoWidth": 107, "theme": ["clair", "sombre"]}
+{"screen": "com-pub-spon-extension.html", "headerPx": 76, "viewport": 390, "scrollWidth": 390, "logoWidth": 107, "theme": ["clair", "sombre"]}
+{"screen": "com-pub-spon-package.html", "headerPx": 76, "viewport": 390, "scrollWidth": 390, "logoWidth": 107, "theme": ["clair", "sombre"]}
+{"screen": "com-pub-spon-requests.html", "headerPx": 76, "viewport": 390, "scrollWidth": 390, "logoWidth": 107, "theme": ["clair", "sombre"]}
+{"screen": "creer-nouveaute-preview.html", "headerPx": 83, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "creer-offre-preview.html", "headerPx": 76, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "hab-fiche-001.html", "headerPx": 87, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "hab-notif-001.html", "headerPx": 91, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "hab-suivi-002.html", "headerPx": 91, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "hab-suivi-003.html", "headerPx": 91, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"screen": "hab-vit-001.html", "headerPx": 78, "viewport": 390, "scrollWidth": 390, "logoWidth": 116, "theme": ["clair"]}
+{"library": ["USR-WEB-001 \u00b7 HAB-SIT-001", "USR-SEL-001 \u00b7 HAB-MAN-001", "USR-SEL-002 \u00b7 HAB-MAN-002", "USR-AUT-001 \u00b7 HAB-AUT-001", "USR-SEL-003 \u00b7 HAB-MAN-003", "USR-STR-001 \u00b7 HAB-RUE-001", "USR-STO-001 \u00b7 HAB-VIT-001", "USR-POS-001 \u00b7 HAB-CAI-001", "USR-LOC-001 \u00b7 HAB-LOC-001", "USR-LOC-002 \u00b7 HAB-LOC-002", "USR-DIR-001 \u00b7 HAB-DIR-001", "USR-FAV-001 \u00b7 HAB-FAV-001", "MER-001 \u00b7 COM-001", "MER-002 \u00b7 COM-002", "MER-003 \u00b7 COM-003", "MER-004 \u00b7 COM-004", "MER-005 \u00b7 COM-005", "MER-006 \u00b7 COM-006", "MER-007 \u00b7 COM-007", "MER-008 \u00b7 COM-008"], "scrollWidth": 390}
