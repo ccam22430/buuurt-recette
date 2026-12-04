@@ -1,0 +1,6 @@
+COM-PUB-SPON-003 : 110 polygones, palette, 390 px, zoom tactile, plein écran, niveaux et persistance OK.
+com-pub-spon-requests : ouverture à 390 px et activation du thème sombre OK.
+adm-geo-003 : ouverture à 390 px et activation du thème sombre OK.
+com-pub-spon-commercial : ouverture à 390 px et activation du thème sombre OK.
+com-pub-spon-extension : ouverture à 390 px et activation du thème sombre OK.
+com-pub-spon-package : ouverture à 390 px et activation du thème sombre OK.

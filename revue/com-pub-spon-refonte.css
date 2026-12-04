@@ -58,3 +58,15 @@ body.refonte {
   color: var(--review-text) !important;
   border: 1px solid var(--review-line);
 }
+.refonte :is(.requests-page,.commercial-panel,.extension-page,.request-list,.request-row,.commercial-card) {
+  color: var(--review-text);
+  border-color: var(--review-line);
+}
+:root[data-refonte-dark] .refonte :is(
+  .request-list,.request-row,.commercial-card,.extension-page,.extension-panel,.tile,.panel,.form-card
+) { background: var(--review-bg); color: var(--review-text); }
+:root[data-refonte-dark] .refonte :is(select,input:not([type=checkbox],[type=radio],[type=range]),textarea) {
+  background: var(--review-bg);
+  color: var(--review-text);
+  border-color: var(--review-line);
+}
