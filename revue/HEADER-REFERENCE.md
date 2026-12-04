@@ -2,13 +2,14 @@
 
 Référence visuelle et fonctionnelle validée par le fondateur : `hab-fiche-001.html` (menu SVG corrigé, commit `ef697ad`).
 
-## Logo officiel transparent — décision CIO du 4 décembre 2026
+## Logos Light et Dark — décision CIO du 4 décembre 2026
 
-Le fichier commun est [`assets/buuurt-logo-officiel.png`](assets/buuurt-logo-officiel.png). Il reprend à l’octet près le PNG de 1774 × 887 px issu de Google Drive. Empreinte SHA-256 `5e95d603d5833674b073ce2ecd62e1edb2e7e564f733d6e2f12e1d6b91d60c74`. [Source officielle](https://drive.google.com/file/d/1mcXqyqOCTQiksDUGSAZMEIKw22ImTiIB/view)
+- [Logo Light](assets/buuurt-logo-light.png) · lettrage noir, PNG officiel de 1774 × 887 px, identique au [fichier Google Drive](https://drive.google.com/file/d/1mcXqyqOCTQiksDUGSAZMEIKw22ImTiIB/view).
+- [Logo Dark](assets/buuurt-logo-dark.png) · les six lettres sont blanches. L’image conserve le canal alpha du fichier officiel, la silhouette, les maisons, l’arbre, le soulignement et les éléments décoratifs.
 
-Utiliser une balise `<img src="assets/buuurt-logo-officiel.png" alt="BUUURT" data-buuurt-logo>` et charger `buuurt-brand.css`. Le style réserve un emplacement proportionné au rapport 2:1, sans fond, contour ni ombre derrière la marque. La bibliothèque embarquée utilise le même fichier avec le chemin relatif depuis sa racine.
+Utiliser une balise `<img src="assets/buuurt-logo-light.png" alt="BUUURT" data-buuurt-logo>`. Charger `buuurt-brand.css` et précharger le PNG Dark. La feuille commune applique le logo Dark lorsque la racine porte `data-refonte-dark`. La largeur, la hauteur, l’emplacement, le texte alternatif et le fond transparent sont communs aux deux variantes. Le changement de thème ne reconstruit pas l’écran.
 
-Le lettrage noir du fichier officiel présente un faible contraste sur le thème sombre. Les couleurs, les pixels et les proportions de la source ont été conservés. [Captures et recette](../diagnostics/logo-2026-12-04/README.md)
+[Captures et contrôles](../diagnostics/logo-dual-2026-12-04/README.md)
 
 ## Contrat obligatoire
 

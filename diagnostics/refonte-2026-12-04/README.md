@@ -21,3 +21,7 @@ BUUURT_RECETTE_URL='http://127.0.0.1:8765/revue/com-pub-spon-003.html?lang=nl' p
 ## Logo officiel transparent
 
 [Décision du 4 décembre et recette graphique](../logo-2026-12-04/README.md).
+
+## Complément du 4 décembre
+
+La branche de recette vérifie [les deux logos par thème](../logo-dual-2026-12-04/README.md), y compris sur la carte de sponsorisation. [La recette du pop-up rouvert](https://github.com/ccam22430/buuurt-maquettes/tree/refonte/2026-12-04/diagnostics/refonte-2026-12-04) se joue sur le fil universel de la branche maquettes. La version antérieure de HAB-VIT-001 reste disponible dans ce dépôt.

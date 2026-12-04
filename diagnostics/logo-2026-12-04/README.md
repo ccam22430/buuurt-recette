@@ -44,3 +44,5 @@ Le lettrage noir reste peu contrasté sur le fond sombre, comme le montre la cap
 ## Rejouer
 
 Servir le dépôt en HTTP, puis exécuter `BUUURT_URL=http://127.0.0.1:8766 python diagnostics/logo-2026-12-04/recette_logo.py` depuis sa racine avec Playwright, Chromium et Pillow. Les vérifications sont réalisées en émulation tactile.
+
+La recette ci-dessus correspond à la première livraison mono-logo. Pour le code actuel, utiliser [la recette Light et Dark](../logo-dual-2026-12-04/README.md).
