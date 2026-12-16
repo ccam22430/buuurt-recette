@@ -73,7 +73,7 @@ for (const group of groups) {
   const params=new URLSearchParams({"profile-media":kind});
   if (profileDemo) params.set("demo","1");
   if (editing) params.set("profile-edit","1");
-  link.href="com-pub-003.html?"+params+"#"+screen.lang+"-MER-PUB-003";
+  link.href="../../gov-2026-001/revue/com-pub-003.html?"+params+"#"+screen.lang+"-MER-PUB-003";
   group.querySelector(".media-reset").before(link);
   const input=group.querySelector("input");
   input.addEventListener("change",async()=>{
@@ -105,4 +105,4 @@ function scrollToEditTarget() {
 }
 window.addEventListener('hashchange', scrollToEditTarget);
 requestAnimationFrame(scrollToEditTarget);
-</script><script src="buuurt-theme.js"></script><script>document.querySelectorAll('.head select.lang').forEach(el=>el.addEventListener('change',()=>{location.hash=el.value+'-MER-REG-002';el.value=el.closest('.screen').lang}));</script><script src="buuurt-shared-header.js"></script><script>document.querySelectorAll('.head .hamb').forEach(b=>b.addEventListener('click',()=>{const d=document.createElement('dialog');d.className='buuurt-official-modal';const a=document.createElement('a');a.href='index.html';a.textContent='BUUURT';const c=document.createElement('button');c.textContent='×';c.onclick=()=>d.close();d.append(a,c);document.body.append(d);d.addEventListener('close',()=>d.remove(),{once:true});d.showModal()}));</script></body></html>
+</script><script src="buuurt-theme.js"></script><script>document.querySelectorAll('.head select.lang').forEach(el=>el.addEventListener('change',()=>{location.hash=el.value+'-MER-REG-002';el.value=el.closest('.screen').lang}));</script><script src="buuurt-shared-header.js"></script><script>document.querySelectorAll('.head .hamb').forEach(b=>b.addEventListener('click',()=>{const d=document.createElement('dialog');d.className='buuurt-official-modal';const a=document.createElement('a');a.href='../index.html';a.textContent='BUUURT';const c=document.createElement('button');c.textContent='×';c.onclick=()=>d.close();d.append(a,c);document.body.append(d);d.addEventListener('close',()=>d.remove(),{once:true});d.showModal()}));</script></body></html>
